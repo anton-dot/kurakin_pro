@@ -1,20 +1,20 @@
 {
     "schemaVersion":  1,
-    "publishedAtUtc":  "2026-11-30T19:19:06.1170032Z",
+    "publishedAtUtc":  "2026-11-30T20:12:49.7497604Z",
     "releases":  {
                      "web":  {
-                                 "version":  "0.15.21",
-                                 "build":  50,
+                                 "version":  "0.15.22",
+                                 "build":  51,
                                  "available":  true,
                                  "url":  "https://b-maker.kurakin.pro/"
                              },
                      "windows":  {
-                                     "version":  "0.15.21",
-                                     "build":  50,
+                                     "version":  "0.15.22",
+                                     "build":  51,
                                      "available":  true,
                                      "url":  "https://kurakin.pro/downloads/bmaker/B-Maker-Setup-win.zip",
-                                     "sha256":  "25ebc5924f5f16727ea49bae79ca2b6e5f2acb1858de34aa40f15a8645173478",
-                                     "sizeBytes":  31370871
+                                     "sha256":  "5bd7ff25b34de36d88f1708219b6cd38e6728197269dcf8cd0791fd82276931b",
+                                     "sizeBytes":  31364848
                                  },
                      "macos":  {
                                    "version":  "0.15.16",
