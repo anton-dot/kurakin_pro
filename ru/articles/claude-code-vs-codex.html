@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Одна задача, два помощника и независимая проверка. Сравниваем изменения в коде, время ревью и поведение программы через неделю.">
+    <meta name="author" content="Антон Куракин">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Claude Code или Codex — как выбрать ИИ для программирования">
+    <meta property="og:description" content="Одна задача, два помощника и независимая проверка. Сравниваем изменения в коде, время ревью и поведение программы через неделю.">
+    <meta property="og:url" content="https://kurakin.pro/ru/articles/claude-code-vs-codex.html">
+    <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
+    <title>Claude Code или Codex — как выбрать ИИ для программирования — Антон Куракин</title>
+    <link rel="canonical" href="https://kurakin.pro/ru/articles/claude-code-vs-codex.html">
+    <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/claude-code-vs-codex.html">
+    <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/claude-code-vs-codex.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Claude Code или Codex — как выбрать ИИ для программирования","description":"Одна задача, два помощника и независимая проверка. Сравниваем изменения в коде, время ревью и поведение программы через неделю.","inLanguage":"ru","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/ru/articles/claude-code-vs-codex.html","author":{"@type":"Person","name":"Антон Куракин","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../assets/styles.css">
+  <meta property="article:published_time" content="2026-12-16"><meta property="article:modified_time" content="2026-12-16"></head>
+  <body data-page="article" data-lang="ru">
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
+  <a href="/projects.html">Проекты</a>
+  <a href="/experience.html">О себе</a>
+  <a href="/ru/articles/" aria-current="page">Статьи</a>
+  <a href="/ru/architecture/">Архитектура</a>
+  <a href="/#contact">Контакты</a>
+</nav><div class="lang-switcher" aria-label="Выбор языка"><a href="claude-code-vs-codex.html" aria-current="page">RU</a><a href="../../en/articles/claude-code-vs-codex.html">EN</a></div></header>
+    <main class="article-page" id="main">
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/articles/">Все статьи</a><p class="article-kicker"><time datetime="2026-12-16">Опубликовано 16.12.2026</time> <span>3 мин чтения</span></p><h1>Claude Code или Codex — как выбрать ИИ для программирования</h1><p class="article-summary">Одна задача, два помощника и независимая проверка. Сравниваем изменения в коде, время ревью и поведение программы через неделю.</p></div></header>
+      <article class="article-content"><p>Я бы запретил показывать руководителям демонстрацию, на которой ИИ с нуля создаёт список дел. В виде исключения разрешил бы дать ему список дел, который восемь лет писали четыре подрядчика. Один из них ещё на связи, но уже не в этой стране.</p>
+<p>У <a href="https://code.claude.com/docs/en/overview">Claude Code</a> и <a href="https://developers.openai.com/codex/cli/">Codex CLI</a> есть удобная для сравнения общая территория. В терминале оба могут читать проект, менять файлы и запускать команды. На этом месте обычно переходят к спору о лучшей модели. Я предлагаю пока открыть список старых задач.</p>
+<h2>Возьмите ошибку, за которую уже заплатили</h2>
+<p>Найдите закрытую задачу, у которой сохранились описание, исходный код до исправления и способ проверить результат. Возьмите две независимые копии проекта в состоянии до правки. Уберите из доступных участникам материалов готовое решение. Используйте тестовые данные и одинаковое окружение. В первый раз удобнее взять небольшой учебный проект.</p>
+<p>Например, в выгрузке рабочего времени за последнюю неделю декабря пропадают первые дни января. В бухгалтерии неделя идёт с понедельника по воскресенье и попадает в один отчёт целиком. Отдельный отчёт за календарный год должен по-прежнему закончиться 31 декабря.</p>
+<blockquote><p>Найди, почему недельный отчёт обрывается в декабре. Воспроизведи ошибку на примере недели с 28 декабря 2026 года по 3 января 2027 года. Покажи, где формируется диапазон дат. Предложи минимальную правку, внеси её и запусти доступные проверки. Формат экспорта менять нельзя. Перечисли, что не удалось проверить.</p></blockquote>
+<p>В обеих копиях одинаковые инструкции проекта, права и лимит времени. Запишите выбранную модель и режим каждого инструмента. Если одному помогал ведущий разработчик, прибавьте его минуты. Иначе у вас в сравнении незаметно участвует третий продукт, самый дорогой.</p>
+<h2>Вот что я оставил бы у себя</h2>
+<p>В недельной выгрузке должны оказаться семь дат, без повторов. В годовой останутся только четыре декабрьских дня этой недели. Проверьте ещё обычную неделю в феврале, пустой интервал без записей и старый импортёр файла. Эти проверки подготовьте до того, как увидите решения.</p>
+<p>Дайте коллеге оба изменения без подписи и попросите принять их как обычную работу. Пусть запишет время до первого замечания, время до готовности к выпуску и вопросы, на которые автору пришлось ответить. Если из-за трёх строк в фильтре теперь требуется отдельно обновить библиотеку экспорта, пусть объяснит зачем.</p>
+<h2>Как выглядит победа</h2>
+<p>Представим, один помощник работал четыре минуты, потом инженер 35 минут приводил правку в порядок. Второй работал двенадцать минут, проверка заняла восемь. Если инженер в это время спокойно обедал, у меня вопрос на 35 минут к первому. Если всё это время рядом стоял заказчик, придётся учитывать и календарное ожидание.</p>
+<p>Поменяйте порядок инструментов на следующей задаче. Добавьте тесты для старого модуля и небольшой рефакторинг. На трёх разных типах работы уже будет видно, где <a href="/ru/articles/ai-review-cost.html">дорого обходится проверка</a>. Делать из этого мировой рейтинг я бы постеснялся.</p>
+<p>А через неделю попросите дежурного объяснить, почему декабрь теперь работает. Если он справился без звонка тому самому подрядчику, день прошёл удачно.</p>
+<p>По теме — <a href="/ru/articles/vibe-coding.html">Что такое вайбкодинг и когда пора звать программиста</a></p><p class="series-back"><a href="/ru/ai/">Все статьи об ИИ</a></p></article>
+    </main>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/">Главная</a></footer>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="От первого задания до пробного запуска. Агент сравнит предложения поставщиков, найдёт пропуски и подготовит вопросы закупщику.">
+    <meta name="author" content="Антон Куракин">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Как создать ИИ-агента для бизнеса на примере отдела закупок">
+    <meta property="og:description" content="От первого задания до пробного запуска. Агент сравнит предложения поставщиков, найдёт пропуски и подготовит вопросы закупщику.">
+    <meta property="og:url" content="https://kurakin.pro/ru/articles/build-first-ai-agent.html">
+    <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
+    <title>Как создать ИИ-агента для бизнеса на примере отдела закупок — Антон Куракин</title>
+    <link rel="canonical" href="https://kurakin.pro/ru/articles/build-first-ai-agent.html">
+    <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/build-first-ai-agent.html">
+    <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/build-first-ai-agent.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Как создать ИИ-агента для бизнеса на примере отдела закупок","description":"От первого задания до пробного запуска. Агент сравнит предложения поставщиков, найдёт пропуски и подготовит вопросы закупщику.","inLanguage":"ru","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/ru/articles/build-first-ai-agent.html","author":{"@type":"Person","name":"Антон Куракин","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../assets/styles.css">
+  <meta property="article:published_time" content="2026-12-16"><meta property="article:modified_time" content="2026-12-16"></head>
+  <body data-page="article" data-lang="ru">
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
+  <a href="/projects.html">Проекты</a>
+  <a href="/experience.html">О себе</a>
+  <a href="/ru/articles/" aria-current="page">Статьи</a>
+  <a href="/ru/architecture/">Архитектура</a>
+  <a href="/#contact">Контакты</a>
+</nav><div class="lang-switcher" aria-label="Выбор языка"><a href="build-first-ai-agent.html" aria-current="page">RU</a><a href="../../en/articles/build-first-ai-agent.html">EN</a></div></header>
+    <main class="article-page" id="main">
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/articles/">Все статьи</a><p class="article-kicker"><time datetime="2026-12-16">Опубликовано 16.12.2026</time> <span>3 мин чтения</span></p><h1>Как создать ИИ-агента для бизнеса на примере отдела закупок</h1><p class="article-summary">От первого задания до пробного запуска. Агент сравнит предложения поставщиков, найдёт пропуски и подготовит вопросы закупщику.</p></div></header>
+      <article class="article-content"><p>Для начала давайте лишим нашего первого агента права что-нибудь покупать. Так у нас будет время его обучить, а у компании останутся деньги на второго.</p>
+<p>Задача вполне взрослая. В пятницу к обеду надо выбрать поставщика ста офисных кресел. Есть три письма. Один прислал прайс, второй — коммерческое предложение, третий написал «всё как в прошлый раз».</p>
+<p>Положите перед помощником все три письма и попросите выбрать самое выгодное предложение. А теперь отодвиньте компьютер. На листочке запишите, какой ответ вы собирались считать правильным.</p>
+<h2>Сначала посидим в кресле закупщика</h2>
+<p>У первого кресло стоит 9 800 рублей, доставка партии — 60 тысяч. У второго — 10 200 с доставкой. В прошлом заказе у третьего было 9 600, но тогда брали двести штук.</p>
+<p>В первом варианте получается 1 040 000 рублей, во втором — 1 020 000. Третий пока в конкурсе на самое короткое письмо. Применимость старой цены к новой партии придётся подтвердить.</p>
+<p>Если все предложения приходят в одной форме и достаточно сложить две колонки, оставьте человеку таблицу. Агент интересен в тот момент, когда ему приходится решить, куда заглянуть дальше. Искать прошлый заказ? Проверять, что входит в доставку? Готовить вопрос поставщику? Это полезная <a href="https://www.anthropic.com/research/building-effective-agents">разница между заранее заданным маршрутом и агентом</a>.</p>
+<h2>Из каких деталей его собрать</h2>
+<p>Для пробного запуска подойдёт среда, где модели можно дать инструкции и доступ к нескольким операциям. Положите в учебную папку три предложения и прошлый заказ. Дайте помощнику поиск по этой папке, чтение выбранного документа и калькулятор. На выходе достаточно черновика для закупщика. Почта пока побудет в отпуске.</p>
+<p>Вот первый вариант задания.</p>
+<blockquote><p>Сравни стоимость ста кресел с доставкой до нашего офиса к 20-му числу. В каждой строке укажи поставщика, количество, цену партии, доставку, срок и источник каждого числа. Отдельно перечисли допущения. Если предложение ссылается на прошлый заказ, найди его и назови отличия. Неизвестную сумму оставь пустой. Для каждого пробела составь вопрос. Остановись после подготовки записки.</p></blockquote>
+<p>Зафиксируйте, какие документы помощник открыл. Мне интересно, нашёл ли он прошлую поставку или угадал, что при словах «как в прошлый раз» следует выглядеть озабоченным.</p>
+<h2>На второй круг я бы подложил ещё одно письмо</h2>
+<p>«Забыли уточнить, что выгрузка на тротуар. Подъём на четвёртый этаж — 350 рублей за кресло». Пусть это написал второй поставщик. Если у первого подъём включён, у второго итог теперь 1 055 000, и лидер среди двух известных предложений меняется. Если условия первого неизвестны, придётся спросить обоих.</p>
+<p>Возьмите ещё десяток завершённых закупок. Спрячьте итоговые решения. Сравните пропущенные расходы, лишние вопросы и минуты закупщика на сверку с тем, как он работал раньше. <a href="/ru/articles/ai-tool-permissions-business.html">Выдать право отправлять письма</a> успеете после испытания.</p>
+<p>Впрочем, один вопрос я бы задал сам. У нас на четвёртом этаже есть грузовой лифт?</p>
+<p>По теме — <a href="/ru/articles/mcp-server-vs-api.html">Что такое MCP-сервер и чем он отличается от API</a></p><p class="series-back"><a href="/ru/ai/">Все статьи об ИИ</a></p></article>
+    </main>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/">Главная</a></footer>
+  </body>
+</html>

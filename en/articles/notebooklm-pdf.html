@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Use Gemini Notebook to compare two travel policies, find a missing exception and check whether the source supports the answer.">
+    <meta name="author" content="Anton Kurakin">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How to compare PDFs in NotebookLM and verify the citations">
+    <meta property="og:description" content="Use Gemini Notebook to compare two travel policies, find a missing exception and check whether the source supports the answer.">
+    <meta property="og:url" content="https://kurakin.pro/en/articles/notebooklm-pdf.html">
+    <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
+    <title>How to compare PDFs in NotebookLM and verify the citations — Anton Kurakin</title>
+    <link rel="canonical" href="https://kurakin.pro/en/articles/notebooklm-pdf.html">
+    <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/notebooklm-pdf.html">
+    <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/notebooklm-pdf.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to compare PDFs in NotebookLM and verify the citations","description":"Use Gemini Notebook to compare two travel policies, find a missing exception and check whether the source supports the answer.","inLanguage":"en","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/en/articles/notebooklm-pdf.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../assets/styles.css">
+  <meta property="article:published_time" content="2026-12-16"><meta property="article:modified_time" content="2026-12-16"></head>
+  <body data-page="article" data-lang="en">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
+  <a href="/en/projects.html">Projects</a>
+  <a href="/en/experience.html">About</a>
+  <a href="/en/articles/" aria-current="page">Writing</a>
+  <a href="/en/architecture/">Architecture</a>
+  <a href="/en/#contact">Contact</a>
+</nav><div class="lang-switcher" aria-label="Language switcher"><a href="../../ru/articles/notebooklm-pdf.html">RU</a><a href="notebooklm-pdf.html" aria-current="page">EN</a></div></header>
+    <main class="article-page" id="main">
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/articles/">All articles</a><p class="article-kicker"><time datetime="2026-12-16">Published Dec 16, 2026</time> <span>2 min read</span></p><h1>How to compare PDFs in NotebookLM and verify the citations</h1><p class="article-summary">Use Gemini Notebook to compare two travel policies, find a missing exception and check whether the source supports the answer.</p></div></header>
+      <article class="article-content"><p>Send ten colleagues a file called “Travel policy. Final.” Ask for it back a year later. You’ll have an impressive collection of final versions.</p>
+<p>Try that collection in NotebookLM, called <a href="https://support.google.com/gemininotebook/answer/16164461?hl=en">Gemini Notebook in Google’s current help centre</a>. You can add PDFs, select sources and follow inline citations to source passages.</p>
+<h2>Begin with two files</h2>
+<p>Consider two fictional policies. January says, “The assistant books tickets at the manager’s request.” June says, “The employee purchases tickets once the request is approved.” A note on page two adds “For domestic travel.”</p>
+<p>Label the files by edition and scope. Check the originals to establish which provision the note qualifies. A filename can be more persuasive than page two.</p>
+<p>Select one source at a time and ask each the same question.</p>
+<blockquote><p>Who buys the ticket, who approves the trip and which journeys does this rule cover? Quote a short passage for each answer. Leave a gap where the document says nothing.</p></blockquote>
+<p>January has a trap. The manager requests the ticket. Those words don’t tell us who grants approval. Respect for seniority can lead to an entirely imaginary promotion.</p>
+<h2>Select both sources</h2>
+<blockquote><p>Compare trips from Moscow to Kazan and to Yerevan. List conflicts. For every conclusion name the document and quote the passage defining its scope. List the missing information needed for a firm decision.</p></blockquote>
+<p>The June clarification is relevant to Kazan. For Yerevan, check whether January still applies and whether there is a separate international travel policy. File dates alone cannot tell you that.</p>
+<h2>Follow the little number</h2>
+<p>Open the cited passage and read around it. Does it say the employee purchases the ticket? Does it include the domestic restriction? Check page two yourself, especially with scans, long tables and notes.</p>
+<p>Confirm the edition in the notebook. <a href="https://support.google.com/gemininotebook/answer/16215270?hl=en">Google’s import guide</a> distinguishes copies from synchronised sources. Replacing a file elsewhere may leave you reading another version. <a href="/en/articles/rag-business.html">Enterprise retrieval systems</a> have similar problems.</p>
+<p>Only then ask for a short guide. Ideally before both the assistant and the employee book tickets, each following the rules from opposite ends of the plane.</p>
+<p>Related — <a href="/en/articles/ai-presentation.html">How to make an AI presentation when the director wants three slides</a></p><p class="series-back"><a href="/en/ai/">All articles on AI</a></p></article>
+    </main>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/">Home</a></footer>
+  </body>
+</html>

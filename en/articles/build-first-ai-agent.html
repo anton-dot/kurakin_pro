@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Give an agent three supplier quotes, a previous order and a calculator. Test whether it can spot a missing cost before anyone places an order.">
+    <meta name="author" content="Anton Kurakin">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How to build a first AI agent for a purchasing team">
+    <meta property="og:description" content="Give an agent three supplier quotes, a previous order and a calculator. Test whether it can spot a missing cost before anyone places an order.">
+    <meta property="og:url" content="https://kurakin.pro/en/articles/build-first-ai-agent.html">
+    <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
+    <title>How to build a first AI agent for a purchasing team — Anton Kurakin</title>
+    <link rel="canonical" href="https://kurakin.pro/en/articles/build-first-ai-agent.html">
+    <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/build-first-ai-agent.html">
+    <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/build-first-ai-agent.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to build a first AI agent for a purchasing team","description":"Give an agent three supplier quotes, a previous order and a calculator. Test whether it can spot a missing cost before anyone places an order.","inLanguage":"en","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/en/articles/build-first-ai-agent.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../assets/styles.css">
+  <meta property="article:published_time" content="2026-12-16"><meta property="article:modified_time" content="2026-12-16"></head>
+  <body data-page="article" data-lang="en">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
+  <a href="/en/projects.html">Projects</a>
+  <a href="/en/experience.html">About</a>
+  <a href="/en/articles/" aria-current="page">Writing</a>
+  <a href="/en/architecture/">Architecture</a>
+  <a href="/en/#contact">Contact</a>
+</nav><div class="lang-switcher" aria-label="Language switcher"><a href="../../ru/articles/build-first-ai-agent.html">RU</a><a href="build-first-ai-agent.html" aria-current="page">EN</a></div></header>
+    <main class="article-page" id="main">
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/articles/">All articles</a><p class="article-kicker"><time datetime="2026-12-16">Published Dec 16, 2026</time> <span>2 min read</span></p><h1>How to build a first AI agent for a purchasing team</h1><p class="article-summary">Give an agent three supplier quotes, a previous order and a calculator. Test whether it can spot a missing cost before anyone places an order.</p></div></header>
+      <article class="article-content"><p>I’d start by taking away my first agent’s ability to buy anything. That gives us time to teach it and leaves the company enough money for a second one.</p>
+<p>By Friday we need a supplier for a hundred office chairs. One sends a price list, another a formal quote and the third writes “same as last time.” Before touching the computer, write down what you would accept as a correct answer.</p>
+<h2>Take the buyer’s seat</h2>
+<p>Supplier A charges 9,800 rubles per chair plus 60,000 for delivery. B quotes 10,200 delivered. C charged 9,600 last time, for two hundred chairs.</p>
+<p>A totals 1,040,000. B totals 1,020,000. C currently leads the competition for shortest email. Someone needs to confirm whether the price still applies.</p>
+<p>A spreadsheet works if every quote follows one format. An agent earns its keep when it must decide whether to retrieve an old order, check delivery terms or draft a question. Anthropic describes the <a href="https://www.anthropic.com/research/building-effective-agents">distinction between workflows and agents</a>.</p>
+<h2>Assemble a small working trial</h2>
+<p>Use an environment where the model can call a few tools. Give it a folder containing the three quotes and the old order, search and read access to that folder, and a calculator. The deliverable is a note to the buyer. Leave email disconnected.</p>
+<blockquote><p>Compare one hundred chairs delivered to our office by the 20th. Show supplier, quantity, batch price, delivery, lead time and a source for each number. List assumptions separately. Retrieve any previous order a supplier mentions and identify differences. Leave unknown amounts blank. Draft a question for each gap. Stop after the note.</p></blockquote>
+<p>Record which files it opened. Did the agent really look up last time?</p>
+<h2>Add a late email</h2>
+<p>B writes, “Delivery is kerbside. Carrying each chair upstairs costs another 350.” That puts B at 1,055,000. A moves ahead if its price includes carrying the chairs upstairs. If that detail is missing, ask A too.</p>
+<p>Replay ten completed purchases without the final decisions. Compare missed charges, unnecessary questions and the buyer’s review time. <a href="/en/articles/ai-tool-permissions-business.html">Email permissions</a> can wait.</p>
+<p>I would ask one question myself. Does our fourth floor have a freight lift?</p>
+<p>Related — <a href="/en/articles/mcp-server-vs-api.html">What is an MCP server, and how does it differ from an API?</a></p><p class="series-back"><a href="/en/ai/">All articles on AI</a></p></article>
+    </main>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/">Home</a></footer>
+  </body>
+</html>

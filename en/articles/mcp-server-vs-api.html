@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A warehouse already has an API. Follow a sales question through Model Context Protocol and find out where the stock calculation belongs.">
+    <meta name="author" content="Anton Kurakin">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="What is an MCP server, and how does it differ from an API?">
+    <meta property="og:description" content="A warehouse already has an API. Follow a sales question through Model Context Protocol and find out where the stock calculation belongs.">
+    <meta property="og:url" content="https://kurakin.pro/en/articles/mcp-server-vs-api.html">
+    <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
+    <title>What is an MCP server, and how does it differ from an API? — Anton Kurakin</title>
+    <link rel="canonical" href="https://kurakin.pro/en/articles/mcp-server-vs-api.html">
+    <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/mcp-server-vs-api.html">
+    <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/mcp-server-vs-api.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What is an MCP server, and how does it differ from an API?","description":"A warehouse already has an API. Follow a sales question through Model Context Protocol and find out where the stock calculation belongs.","inLanguage":"en","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/en/articles/mcp-server-vs-api.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../assets/styles.css">
+  <meta property="article:published_time" content="2026-12-16"><meta property="article:modified_time" content="2026-12-16"></head>
+  <body data-page="article" data-lang="en">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
+  <a href="/en/projects.html">Projects</a>
+  <a href="/en/experience.html">About</a>
+  <a href="/en/articles/" aria-current="page">Writing</a>
+  <a href="/en/architecture/">Architecture</a>
+  <a href="/en/#contact">Contact</a>
+</nav><div class="lang-switcher" aria-label="Language switcher"><a href="../../ru/articles/mcp-server-vs-api.html">RU</a><a href="mcp-server-vs-api.html" aria-current="page">EN</a></div></header>
+    <main class="article-page" id="main">
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/articles/">All articles</a><p class="article-kicker"><time datetime="2026-12-16">Published Dec 16, 2026</time> <span>2 min read</span></p><h1>What is an MCP server, and how does it differ from an API?</h1><p class="article-summary">A warehouse already has an API. Follow a sales question through Model Context Protocol and find out where the stock calculation belongs.</p></div></header>
+      <article class="article-content"><p>“Do we have an API?” “Yes.” “Then why am I buying another server?”</p>
+<p>A sensible opening for an architecture meeting, particularly from the person paying for both.</p>
+<p>Model Context Protocol gives an AI application a common way to discover and use tools and data sources. An MCP server exposes those capabilities. Behind it may sit the warehouse API you already paid for.</p>
+<h2>How many is ten in stock?</h2>
+<p>Sales wants to promise eight coffee machines by morning. Ten sit on the shelf. Six belong to another customer and two await inspection after a return. Assuming those two groups are separate and included in the ten, only two units are available. We still know nothing about tomorrow’s truck.</p>
+<p>A tool called Get Stock might truthfully report ten with an impeccable warehouse reference. The protocol worked perfectly. Good luck finding the other machines.</p>
+<h2>Who talks to whom?</h2>
+<p>The <a href="https://modelcontextprotocol.io/docs/learn/architecture">MCP architecture guide</a> describes a host, client and server. Here the sales application hosts a client that negotiates capabilities with the server. The server can offer a tool to check available units, a resource describing dispatch rules and a reusable prompt template.</p>
+<p>I would call the tool Check Quantity Available for Sale. Give it a SKU and warehouse. Return quantity, unit, calculation time and any restriction. Keep the calculation in the warehouse system where the online store can use it too.</p>
+<p>Check the next departure separately. Discuss <a href="/en/articles/ai-tool-permissions-business.html">booking permissions</a> when someone actually needs to make a reservation. A question about availability leaves the shelf alone.</p>
+<h2>When a direct call will do</h2>
+<p>For a single button in one application I’d call the existing API. Once several assistants need a common set of operations, estimate the integration work you can share and the cost of maintaining descriptions, compatibility and uptime.</p>
+<p>Ask the warehouse supervisor for three cases where stock is positive but sales must decline. Keep them in the meeting after the demo. They also know the coffee machines come in pairs.</p>
+<p>Related — <a href="/en/articles/build-first-ai-agent.html">How to build a first AI agent for a purchasing team</a></p><p class="series-back"><a href="/en/ai/">All articles on AI</a></p></article>
+    </main>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/">Home</a></footer>
+  </body>
+</html>

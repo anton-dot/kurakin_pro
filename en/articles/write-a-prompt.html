@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Turn “analyse customer complaints” into a reusable brief with three sample messages and an answer key.">
+    <meta name="author" content="Anton Kurakin">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How to write an AI prompt you can actually check">
+    <meta property="og:description" content="Turn “analyse customer complaints” into a reusable brief with three sample messages and an answer key.">
+    <meta property="og:url" content="https://kurakin.pro/en/articles/write-a-prompt.html">
+    <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
+    <title>How to write an AI prompt you can actually check — Anton Kurakin</title>
+    <link rel="canonical" href="https://kurakin.pro/en/articles/write-a-prompt.html">
+    <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/write-a-prompt.html">
+    <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/write-a-prompt.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to write an AI prompt you can actually check","description":"Turn “analyse customer complaints” into a reusable brief with three sample messages and an answer key.","inLanguage":"en","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/en/articles/write-a-prompt.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../assets/styles.css">
+  <meta property="article:published_time" content="2026-12-16"><meta property="article:modified_time" content="2026-12-16"></head>
+  <body data-page="article" data-lang="en">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
+  <a href="/en/projects.html">Projects</a>
+  <a href="/en/experience.html">About</a>
+  <a href="/en/articles/" aria-current="page">Writing</a>
+  <a href="/en/architecture/">Architecture</a>
+  <a href="/en/#contact">Contact</a>
+</nav><div class="lang-switcher" aria-label="Language switcher"><a href="../../ru/articles/write-a-prompt.html">RU</a><a href="write-a-prompt.html" aria-current="page">EN</a></div></header>
+    <main class="article-page" id="main">
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/articles/">All articles</a><p class="article-kicker"><time datetime="2026-12-16">Published Dec 16, 2026</time> <span>2 min read</span></p><h1>How to write an AI prompt you can actually check</h1><p class="article-summary">Turn “analyse customer complaints” into a reusable brief with three sample messages and an answer key.</p></div></header>
+      <article class="article-content"><p>“You are the world’s foremost customer experience analyst with twenty years at leading international firms.”</p>
+<p>What a career this model has had today. Intern at nine, consulting partner by lunch and teaching fractions by dinner. Let’s skip the promotion and find out why customers come back to support.</p>
+<h2>Three lines that expose a vague request</h2>
+<p>Ask for a complaint analysis and proposed solutions. You’ll probably get “improve communication.” Hard to argue with that. Try these fictional messages.</p>
+<blockquote><p>17. Order 52. “You delivered a green chair instead of a blue one.”</p>
+<p>18. Order 52. “You promised to call yesterday about the replacement. Still waiting.”</p>
+<p>19. Order 77. “Can’t get through. Another twenty minutes of music.”</p></blockquote>
+<p>If we want fewer repeat contacts, one pair matters here. Replacing the music can wait.</p>
+<h2>A prompt to reuse</h2>
+<blockquote><p>Tomorrow the shift lead will choose one support rule to change. Group messages by order ID in arrival order. For orders with at least two messages, list the original issue and the reason for returning separately. Give row numbers and short quotations. Mark missing reasons unknown. Flag earlier contacts reported by a customer separately. Propose one change for the next shift and a way to evaluate it over a week. Never invent missing messages.</p></blockquote>
+<p>“Another” in row 19 suggests a previous attempt. That call isn’t in the export. Look it up for the individual complaint and leave it out of the observed pairs for now.</p>
+<p>The answer should identify order 52, the colour error and the missed callback. If the assistant reports two picking mistakes, ask for the evidence behind the second.</p>
+<h2>Delete one sentence</h2>
+<p>Remove the first sentence about the shift lead. Compare the recommendations. Restore it, then remove the quotation requirement. You’ll learn which instructions earn their place.</p>
+<p>Alongside <a href="https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt">OpenAI’s short prompting guide</a>, keep one example that defeated an earlier draft. When a colleague offers to halve the prompt, you have a <a href="/en/articles/ai-evaluation-business.html">regression test</a>.</p>
+<p>If you like the proposed callback rule, try it on order 52. Someone has been waiting since yesterday.</p>
+<p>Related — <a href="/en/articles/chatgpt-deepseek-claude-work.html">ChatGPT, DeepSeek or Claude for work? A three-email comparison</a></p><p class="series-back"><a href="/en/ai/">All articles on AI</a></p></article>
+    </main>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/">Home</a></footer>
+  </body>
+</html>

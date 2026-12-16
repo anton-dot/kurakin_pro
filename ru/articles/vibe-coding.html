@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="За вечер сделали приложение для бронирования переговорок. Наутро в одну комнату пришли два директора. Как принять работу, если вы не читаете код.">
+    <meta name="author" content="Антон Куракин">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Что такое вайбкодинг и когда пора звать программиста">
+    <meta property="og:description" content="За вечер сделали приложение для бронирования переговорок. Наутро в одну комнату пришли два директора. Как принять работу, если вы не читаете код.">
+    <meta property="og:url" content="https://kurakin.pro/ru/articles/vibe-coding.html">
+    <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
+    <title>Что такое вайбкодинг и когда пора звать программиста — Антон Куракин</title>
+    <link rel="canonical" href="https://kurakin.pro/ru/articles/vibe-coding.html">
+    <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/vibe-coding.html">
+    <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/vibe-coding.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Что такое вайбкодинг и когда пора звать программиста","description":"За вечер сделали приложение для бронирования переговорок. Наутро в одну комнату пришли два директора. Как принять работу, если вы не читаете код.","inLanguage":"ru","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/ru/articles/vibe-coding.html","author":{"@type":"Person","name":"Антон Куракин","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../assets/styles.css">
+  <meta property="article:published_time" content="2026-12-16"><meta property="article:modified_time" content="2026-12-16"></head>
+  <body data-page="article" data-lang="ru">
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
+  <a href="/projects.html">Проекты</a>
+  <a href="/experience.html">О себе</a>
+  <a href="/ru/articles/" aria-current="page">Статьи</a>
+  <a href="/ru/architecture/">Архитектура</a>
+  <a href="/#contact">Контакты</a>
+</nav><div class="lang-switcher" aria-label="Выбор языка"><a href="vibe-coding.html" aria-current="page">RU</a><a href="../../en/articles/vibe-coding.html">EN</a></div></header>
+    <main class="article-page" id="main">
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/articles/">Все статьи</a><p class="article-kicker"><time datetime="2026-12-16">Опубликовано 16.12.2026</time> <span>3 мин чтения</span></p><h1>Что такое вайбкодинг и когда пора звать программиста</h1><p class="article-summary">За вечер сделали приложение для бронирования переговорок. Наутро в одну комнату пришли два директора. Как принять работу, если вы не читаете код.</p></div></header>
+      <article class="article-content"><p>Вайбкодинг — это когда вы словами объясняете нейросети, какую программу хотите получить, пробуете результат и просите переделать то, что вам не понравилось. В самом вольном варианте код вы даже не открываете.</p>
+<p>У меня к такому способу разработки тёплое отношение. Наконец-то любой руководитель может лично убедиться, насколько исчерпывающе он ставит задачи.</p>
+<blockquote><p>Сделай простую систему бронирования переговорок. Чтобы было видно, где свободно, и можно было выбрать время. Ну, ты понял.</p></blockquote>
+<p>Она поняла. Через некоторое время на экране появился календарь. Вы забронировали большую переговорку на десять утра. Клеточка посинела. Вы отменили встречу. Клеточка побелела. Кажется, пора увольнять разработчиков.</p>
+<h2>Дайте мышку второму директору</h2>
+<p>Откройте календарь на двух компьютерах. Выберите одно и то же свободное время. Нажмите «Забронировать» с разницей в секунду. Оба получили подтверждение?</p>
+<p>Если да, у вас готов отличный демонстрационный стенд для объяснения <a href="/ru/articles/isolation-levels-business.html">конкурентного доступа к данным</a>. Проводить демонстрацию лучше до десяти утра.</p>
+<p>В следующем опыте пусть первый директор передумает и отменит бронь. Второй займёт его место. Теперь первый вернётся к старому письму и ещё раз нажмёт «Отменить». Какая встреча исчезла?</p>
+<p>В задаче было сказано «отменить бронь». Зачем вы удаляете всё, что сейчас стоит на десять утра? Согласен, я тоже не сразу догадался бы это уточнить.</p>
+<h2>Текст, с которого я начал бы вторую попытку</h2>
+<blockquote><p>Перед изменением программы составь примеры для двух организаторов и одной комнаты. Если два человека претендуют на один интервал, подтверждение получит только один. Старое письмо об отмене касается только исходной брони. Соседние встречи с 10 до 11 и с 11 до 12 разрешены. Покажи, как воспроизвести каждый случай, и добавь автоматические проверки.</p></blockquote>
+<p>После этого я бы самостоятельно попробовал забронировать с половины одиннадцатого до половины двенадцатого. Этот пример специально оставил за рамками задания. Приятно же хоть иногда иметь собственное мнение о работе программы.</p>
+<h2>Где я бы остановился</h2>
+<p>Для личного календаря мне достаточно знать, как выгрузить записи и вернуться ко вчерашней версии. Для общего календаря офиса я хочу увидеть, кто сможет восстановить данные, когда автор приложения уйдёт в отпуск. Попросите коллегу сделать это на копии. Засеките время.</p>
+<p>Программиста я бы позвал, как только появилась вторая копия одной и той же реальности. Два директора видят свободную комнату. Телефон и ноутбук показывают разные встречи. Письмо живёт дольше брони. Пусть инженер разберёт эти три ситуации, пока вы помните, зачем вообще всё затеяли.</p>
+<p>А увольнять его пока рано. В понедельник выяснится, что большую переговорку можно перегородить пополам.</p>
+<p>По теме — <a href="/ru/articles/claude-code-vs-codex.html">Claude Code или Codex — как выбрать ИИ для программирования</a></p><p class="series-back"><a href="/ru/ai/">Все статьи об ИИ</a></p></article>
+    </main>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/">Главная</a></footer>
+  </body>
+</html>

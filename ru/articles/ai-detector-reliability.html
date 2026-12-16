@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Как читать результат проверки текста на ИИ, откуда берутся ложные обвинения и что редактор может выяснить за десять минут.">
+    <meta name="author" content="Антон Куракин">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Можно ли верить детектору ИИ, если он показал 90 процентов?">
+    <meta property="og:description" content="Как читать результат проверки текста на ИИ, откуда берутся ложные обвинения и что редактор может выяснить за десять минут.">
+    <meta property="og:url" content="https://kurakin.pro/ru/articles/ai-detector-reliability.html">
+    <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
+    <title>Можно ли верить детектору ИИ, если он показал 90 процентов? — Антон Куракин</title>
+    <link rel="canonical" href="https://kurakin.pro/ru/articles/ai-detector-reliability.html">
+    <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ai-detector-reliability.html">
+    <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ai-detector-reliability.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Можно ли верить детектору ИИ, если он показал 90 процентов?","description":"Как читать результат проверки текста на ИИ, откуда берутся ложные обвинения и что редактор может выяснить за десять минут.","inLanguage":"ru","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/ru/articles/ai-detector-reliability.html","author":{"@type":"Person","name":"Антон Куракин","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../assets/styles.css">
+  <meta property="article:published_time" content="2026-12-16"><meta property="article:modified_time" content="2026-12-16"></head>
+  <body data-page="article" data-lang="ru">
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
+  <a href="/projects.html">Проекты</a>
+  <a href="/experience.html">О себе</a>
+  <a href="/ru/articles/" aria-current="page">Статьи</a>
+  <a href="/ru/architecture/">Архитектура</a>
+  <a href="/#contact">Контакты</a>
+</nav><div class="lang-switcher" aria-label="Выбор языка"><a href="ai-detector-reliability.html" aria-current="page">RU</a><a href="../../en/articles/ai-detector-reliability.html">EN</a></div></header>
+    <main class="article-page" id="main">
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/articles/">Все статьи</a><p class="article-kicker"><time datetime="2026-12-16">Опубликовано 16.12.2026</time> <span>3 мин чтения</span></p><h1>Можно ли верить детектору ИИ, если он показал 90 процентов?</h1><p class="article-summary">Как читать результат проверки текста на ИИ, откуда берутся ложные обвинения и что редактор может выяснить за десять минут.</p></div></header>
+      <article class="article-content"><blockquote><p>По результатам проведённого анализа были выявлены отдельные недостатки, в связи с чем принято решение о необходимости дальнейшего совершенствования процесса.</p></blockquote>
+<p>Мне хочется верить, что эту фразу написал искусственный интеллект. Потому что если её написал человек, то он потратил на это какую-то часть своей единственной жизни.</p>
+<p>Проверять авторство по стилю я бы тем не менее поостерёгся. Канцелярит у человечества был задолго до появления нейросетей. Почитайте протоколы совещаний за 2012 год. Только недолго.</p>
+<h2>Девяносто процентов чего?</h2>
+<p>Сначала откройте пояснение к результату конкретного сервиса. На шкале может стоять оценка классификатора или доля фрагментов, которые он отметил. Если девять предложений из десяти выделены цветом, вы знаете, сколько предложений выделил сервис. Вероятность того, что автор обманул редакцию, из этой дроби не следует.</p>
+<p>В июле 2023 года OpenAI <a href="https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/">сняла с публикации собственный классификатор</a>, указав на низкую точность. У него были отдельные ограничения по языку и длине текста. Это история одного продукта. При покупке другого я бы попросил результаты именно для русскоязычных материалов того жанра, который собираюсь проверять.</p>
+<h2>Небольшая редакция с большой проблемой</h2>
+<p>Возьмём вымышленный детектор. Пусть он замечает девять из десяти полностью сгенерированных статей и ошибочно отмечает каждую двадцатую человеческую. В редакцию пришла тысяча текстов. Двадцать целиком сгенерированы, остальные 980 написаны людьми.</p>
+<p>Детектор поймает 18 из 20. Ещё 49 авторов получат красный флажок по ошибке. Из 67 замечаний только 18 попадут по адресу. Если вы решили автоматически отправлять гневное письмо, на столе уже лежат 49 поводов завтра извиняться.</p>
+<p>Можно повторить расчёт со своей долей таких текстов и своими результатами проверки. Если редакция разрешает правку орфографии и запрещает придумывать интервью, заранее определите, к какой группе отнести вычитанную машиной авторскую статью. Иначе сначала придётся помирить между собой живых проверяющих.</p>
+<h2>Я бы начал с самого интересного абзаца</h2>
+<p>В статье утверждается, что после внедрения новой системы текучесть упала вдвое. Попросите исходные числа, период и способ расчёта. Возможно, из отдела в прошлом году ушли двое, а в этом один. Возможно, отдел за это время вообще продали.</p>
+<p>Попросите показать черновик, если он сохранился, и обсудите, от какой версии вывода автор отказался по дороге. Когда есть <a href="/projects/b-maker.html">история правок рукописи</a>, разговор получается особенно предметным. Отсутствие черновика само по себе ничего не доказывает.</p>
+<p>А первую фразу я бы вернул на доработку при любом результате проверки. У меня остался вопрос. Что сломалось и кто придёт чинить?</p>
+<p>По теме — <a href="/ru/articles/ai-resume.html">Как составить резюме с помощью ИИ и узнать себя на собеседовании</a></p><p class="series-back"><a href="/ru/ai/">Все статьи об ИИ</a></p></article>
+    </main>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/">Главная</a></footer>
+  </body>
+</html>

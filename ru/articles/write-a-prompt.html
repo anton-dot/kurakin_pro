@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Берём расплывчатую просьбу «разбери жалобы» и превращаем её в задание с проверяемым результатом. Внутри готовый промпт и контрольный пример.">
+    <meta name="author" content="Антон Куракин">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Как написать промпт для нейросети, чтобы не переписывать ответ">
+    <meta property="og:description" content="Берём расплывчатую просьбу «разбери жалобы» и превращаем её в задание с проверяемым результатом. Внутри готовый промпт и контрольный пример.">
+    <meta property="og:url" content="https://kurakin.pro/ru/articles/write-a-prompt.html">
+    <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
+    <title>Как написать промпт для нейросети, чтобы не переписывать ответ — Антон Куракин</title>
+    <link rel="canonical" href="https://kurakin.pro/ru/articles/write-a-prompt.html">
+    <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/write-a-prompt.html">
+    <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/write-a-prompt.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Как написать промпт для нейросети, чтобы не переписывать ответ","description":"Берём расплывчатую просьбу «разбери жалобы» и превращаем её в задание с проверяемым результатом. Внутри готовый промпт и контрольный пример.","inLanguage":"ru","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/ru/articles/write-a-prompt.html","author":{"@type":"Person","name":"Антон Куракин","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../assets/styles.css">
+  <meta property="article:published_time" content="2026-12-16"><meta property="article:modified_time" content="2026-12-16"></head>
+  <body data-page="article" data-lang="ru">
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
+  <a href="/projects.html">Проекты</a>
+  <a href="/experience.html">О себе</a>
+  <a href="/ru/articles/" aria-current="page">Статьи</a>
+  <a href="/ru/architecture/">Архитектура</a>
+  <a href="/#contact">Контакты</a>
+</nav><div class="lang-switcher" aria-label="Выбор языка"><a href="write-a-prompt.html" aria-current="page">RU</a><a href="../../en/articles/write-a-prompt.html">EN</a></div></header>
+    <main class="article-page" id="main">
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/articles/">Все статьи</a><p class="article-kicker"><time datetime="2026-12-16">Опубликовано 16.12.2026</time> <span>3 мин чтения</span></p><h1>Как написать промпт для нейросети, чтобы не переписывать ответ</h1><p class="article-summary">Берём расплывчатую просьбу «разбери жалобы» и превращаем её в задание с проверяемым результатом. Внутри готовый промпт и контрольный пример.</p></div></header>
+      <article class="article-content"><p>«Ты лучший в мире аналитик клиентского опыта с двадцатилетним стажем в крупнейших международных компаниях».</p>
+<p>Мне интересно, сколько раз за день одна и та же нейросеть успевает сделать головокружительную карьеру. В девять она стажёр, к обеду партнёр консалтинговой компании, вечером её просят объяснить дроби во втором классе.</p>
+<p>Предлагаю на этот раз обойтись без повышения. Нам нужно понять, из-за чего люди повторно обращаются в поддержку.</p>
+<h2>Что пойдёт не так с хорошей просьбой</h2>
+<p>Допустим, вы написали «Проанализируй жалобы клиентов, выдели основные проблемы и предложи решения». Я практически уверен, что в числе рекомендаций окажется «улучшить коммуникацию». И мне даже возразить нечего.</p>
+<p>Вот три строки, которые увидит помощник.</p>
+<blockquote><p>17. Заказ 52. «Привезли зелёное кресло вместо синего».  </p>
+<p>18. Заказ 52. «Вчера обещали перезвонить насчёт замены. Тишина».  </p>
+<p>19. Заказ 77. «Не могу дозвониться. Опять двадцать минут слушал музыку».</p></blockquote>
+<p>Чего здесь больше всего? Плохой связи, пересортицы, сорванных обещаний? Если мы хотим сократить повторные обращения, мне интересна ровно одна пара строк. Предложение заменить музыку я пока отложу.</p>
+<h2>Промпт, который можно забрать</h2>
+<blockquote><p>Завтра руководитель смены решает, какое правило работы поддержки поменять. Сгруппируй обращения по номеру заказа в порядке поступления. Для каждого заказа с двумя и более сообщениями выпиши причину первого обращения и отдельно причину возврата клиента. Укажи номера строк и короткие цитаты. Если причина не указана, напиши «неизвестно». Сведения о более ранних контактах со слов клиента пометь отдельно. В конце предложи одно изменение на следующую смену и способ проверить его за неделю. Не придумывай отсутствующие сообщения.</p></blockquote>
+<p>Обратите внимание на слово «повторно». В строке 19 есть «опять». Покупатель явно помнит предыдущий звонок. Мы его не видим. Для разбора отдельной жалобы это повод поискать историю. В расчёт пар по нашей выгрузке этот звонок пока не попадёт.</p>
+<p>Получив ответ, я бы проверил, что в нём есть заказ 52, исходная ошибка с цветом и несостоявшийся обратный звонок. Если вместо этого помощник отрапортовал о двух ошибках комплектовщика, верните ему ровно эти три строки и попросите показать основание для второй.</p>
+<h2>Уберите из промпта одно предложение</h2>
+<p>Удалите первую фразу про руководителя смены и сравните рекомендации. Потом верните её и уберите требование цитат. За две попытки вы узнаете о своём задании больше, чем за вечер коллекционирования чужих промптов.</p>
+<p>У <a href="https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt">OpenAI есть короткая памятка о постановке задач</a>. Я бы добавил к ней привычку хранить рядом с удачным запросом маленький пример, на котором прежняя версия ошибалась. Когда коллега предложит сократить промпт вдвое, у вас уже есть <a href="/ru/articles/ai-evaluation-business.html">проверка для новой версии</a>.</p>
+<p>А если вам понравится предложение назначить ответственного за обратный звонок, попробуйте сначала выполнить его по заказу 52. Там человек ждёт со вчерашнего дня.</p>
+<p>По теме — <a href="/ru/articles/chatgpt-deepseek-claude-work.html">ChatGPT, DeepSeek или Claude — какую нейросеть выбрать для работы</a></p><p class="series-back"><a href="/ru/ai/">Все статьи об ИИ</a></p></article>
+    </main>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/">Главная</a></footer>
+  </body>
+</html>

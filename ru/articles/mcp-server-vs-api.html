@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="У компании уже есть API склада. Разберём, что добавляет Model Context Protocol, на одном вопросе отдела продаж и двух похожих остатках.">
+    <meta name="author" content="Антон Куракин">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Что такое MCP-сервер и чем он отличается от API">
+    <meta property="og:description" content="У компании уже есть API склада. Разберём, что добавляет Model Context Protocol, на одном вопросе отдела продаж и двух похожих остатках.">
+    <meta property="og:url" content="https://kurakin.pro/ru/articles/mcp-server-vs-api.html">
+    <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
+    <title>Что такое MCP-сервер и чем он отличается от API — Антон Куракин</title>
+    <link rel="canonical" href="https://kurakin.pro/ru/articles/mcp-server-vs-api.html">
+    <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/mcp-server-vs-api.html">
+    <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/mcp-server-vs-api.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Что такое MCP-сервер и чем он отличается от API","description":"У компании уже есть API склада. Разберём, что добавляет Model Context Protocol, на одном вопросе отдела продаж и двух похожих остатках.","inLanguage":"ru","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/ru/articles/mcp-server-vs-api.html","author":{"@type":"Person","name":"Антон Куракин","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../assets/styles.css">
+  <meta property="article:published_time" content="2026-12-16"><meta property="article:modified_time" content="2026-12-16"></head>
+  <body data-page="article" data-lang="ru">
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
+  <a href="/projects.html">Проекты</a>
+  <a href="/experience.html">О себе</a>
+  <a href="/ru/articles/" aria-current="page">Статьи</a>
+  <a href="/ru/architecture/">Архитектура</a>
+  <a href="/#contact">Контакты</a>
+</nav><div class="lang-switcher" aria-label="Выбор языка"><a href="mcp-server-vs-api.html" aria-current="page">RU</a><a href="../../en/articles/mcp-server-vs-api.html">EN</a></div></header>
+    <main class="article-page" id="main">
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/articles/">Все статьи</a><p class="article-kicker"><time datetime="2026-12-16">Опубликовано 16.12.2026</time> <span>3 мин чтения</span></p><h1>Что такое MCP-сервер и чем он отличается от API</h1><p class="article-summary">У компании уже есть API склада. Разберём, что добавляет Model Context Protocol, на одном вопросе отдела продаж и двух похожих остатках.</p></div></header>
+      <article class="article-content"><p>— У нас есть API?</p>
+<p>— Есть.</p>
+<p>— Тогда зачем мне ещё один сервер?</p>
+<p>Хорошее начало архитектурного совета. Особенно если человек, который задал вопрос, собирается оплачивать оба.</p>
+<p>MCP, или Model Context Protocol, задаёт общий способ, которым приложение с ИИ может узнать о доступных инструментах и источниках данных и обратиться к ним. MCP-сервер предоставляет эти возможности. Внутри он вполне может вызвать то самое API склада, за которое вы уже заплатили.</p>
+<h2>«Осталось десять штук» — это сколько?</h2>
+<p>Менеджер спрашивает помощника, можно ли пообещать покупателю восемь кофемашин к утру. На полке десять. Шесть из них уже оплачены другим клиентом. Две стоят в зоне возвратов и ждут осмотра.</p>
+<p>Допустим, складское API возвращает остаток, резерв и количество на проверке. Для простоты эти группы не пересекаются внутри общего остатка. Тогда к продаже доступны две штуки. Причём «доступны» ещё ничего не говорит о том, успеет ли машина к утру.</p>
+<p>Если дать помощнику инструмент с названием «Получить остаток», вполне можно получить ответ «десять» с убедительной ссылкой на склад. Протокол сработал безупречно. Восемь кофемашин теперь ищите сами.</p>
+<h2>Кто с кем разговаривает</h2>
+<p>В <a href="https://modelcontextprotocol.io/docs/learn/architecture">описании архитектуры MCP</a> есть приложение-хост, клиент и сервер. В нашем случае хостом служит рабочее приложение менеджера. Внутри него клиент договаривается с сервером о доступных возможностях. Сервер может предоставить инструмент для расчёта свободного количества, справочный ресурс с правилами отгрузки и шаблон запроса.</p>
+<p>Для рабочего примера я бы назвал инструмент «Узнать доступное к продаже количество». На входе артикул и склад. На выходе количество, единица измерения, время расчёта и причина ограничения. Расчёт оставил бы в складской системе. Там же им воспользуется интернет-магазин. Плохо, если у магазина две кофемашины, а у нашего словоохотливого коллеги десять.</p>
+<p>Отдельный инструмент может проверить ближайший выезд. <a href="/ru/articles/ai-tool-permissions-business.html">Право бронировать товар</a> обсудим тогда, когда менеджеру действительно понадобится бронь. Вопрос «можно ли» пока ничего на полке не меняет.</p>
+<h2>Когда хватит прямого вызова</h2>
+<p>Если в одном приложении есть одна кнопка «Показать доступное количество», я спокойно вызвал бы существующее API. При появлении второго помощника, другой среды разработки и набора общих операций уже интересно посчитать повторяющуюся работу по подключению. Кто будет поддерживать описания, совместимость и доступность сервера?</p>
+<p>Для приёмки попросите кладовщика назвать три случая, в которых он откажет продавцу при положительном остатке. Если помощник обрабатывает все три, можно переходить к обсуждению протоколов. Кладовщика после этого обычно отпускают. Зря. Он ещё знает, что кофемашины продаются комплектами.</p>
+<p>По теме — <a href="/ru/articles/build-first-ai-agent.html">Как создать ИИ-агента для бизнеса на примере отдела закупок</a></p><p class="series-back"><a href="/ru/ai/">Все статьи об ИИ</a></p></article>
+    </main>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/">Главная</a></footer>
+  </body>
+</html>

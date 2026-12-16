@@ -1508,4 +1508,28 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/vendor-risk-check.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/vendor-risk-check.html"/>
   </url>
+  <url>
+    <loc>https://kurakin.pro/ru/articles/build-first-ai-agent.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/build-first-ai-agent.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/build-first-ai-agent.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/articles/build-first-ai-agent.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/build-first-ai-agent.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/build-first-ai-agent.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/ru/articles/mcp-server-vs-api.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/mcp-server-vs-api.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/mcp-server-vs-api.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/articles/mcp-server-vs-api.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/mcp-server-vs-api.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/mcp-server-vs-api.html"/>
+  </url>
 </urlset>
