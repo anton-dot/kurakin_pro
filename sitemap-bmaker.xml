@@ -1,31 +1,556 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://kurakin.pro/projects/b-maker.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/b-maker.html"/></url>
-  <url><loc>https://kurakin.pro/en/projects/b-maker.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/b-maker.html"/></url>
-  <url><loc>https://kurakin.pro/projects/b-maker/guide.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/guide.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/guide.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/b-maker/guide.html"/></url>
-  <url><loc>https://kurakin.pro/en/projects/b-maker/guide.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/guide.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/guide.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/b-maker/guide.html"/></url>
-  <url><loc>https://kurakin.pro/projects/b-maker/compare/</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/b-maker/compare/"/></url>
-  <url><loc>https://kurakin.pro/en/projects/b-maker/compare/</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/b-maker/compare/"/></url>
-  <url><loc>https://kurakin.pro/projects/b-maker/compare/b-maker-vs-scrivener.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/b-maker-vs-scrivener.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-scrivener.html"/></url>
-  <url><loc>https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-scrivener.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/b-maker-vs-scrivener.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-scrivener.html"/></url>
-  <url><loc>https://kurakin.pro/projects/b-maker/compare/b-maker-vs-plottr.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/b-maker-vs-plottr.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-plottr.html"/></url>
-  <url><loc>https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-plottr.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/b-maker-vs-plottr.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-plottr.html"/></url>
-  <url><loc>https://kurakin.pro/projects/b-maker/compare/b-maker-vs-scapple.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/b-maker-vs-scapple.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-scapple.html"/></url>
-  <url><loc>https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-scapple.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/b-maker-vs-scapple.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-scapple.html"/></url>
-  <url><loc>https://kurakin.pro/projects/b-maker/compare/book-writing-software-for-mac.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/book-writing-software-for-mac.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-for-mac.html"/></url>
-  <url><loc>https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-for-mac.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/book-writing-software-for-mac.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-for-mac.html"/></url>
-  <url><loc>https://kurakin.pro/projects/b-maker/compare/book-writing-software-for-windows.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/book-writing-software-for-windows.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-for-windows.html"/></url>
-  <url><loc>https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-for-windows.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/book-writing-software-for-windows.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-for-windows.html"/></url>
-  <url><loc>https://kurakin.pro/projects/b-maker/compare/book-writing-software-with-ai.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/book-writing-software-with-ai.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-with-ai.html"/></url>
-  <url><loc>https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-with-ai.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/book-writing-software-with-ai.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-with-ai.html"/></url>
-  <url><loc>https://kurakin.pro/projects/b-maker/compare/cross-platform-writing-software.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/cross-platform-writing-software.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/cross-platform-writing-software.html"/></url>
-  <url><loc>https://kurakin.pro/en/projects/b-maker/compare/cross-platform-writing-software.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/cross-platform-writing-software.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/cross-platform-writing-software.html"/></url>
-  <url><loc>https://kurakin.pro/projects/b-maker/compare/local-first-writing-software.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/local-first-writing-software.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/local-first-writing-software.html"/></url>
-  <url><loc>https://kurakin.pro/en/projects/b-maker/compare/local-first-writing-software.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/local-first-writing-software.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/local-first-writing-software.html"/></url>
-  <url><loc>https://kurakin.pro/projects/b-maker/compare/novel-writing-software.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/novel-writing-software.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/novel-writing-software.html"/></url>
-  <url><loc>https://kurakin.pro/en/projects/b-maker/compare/novel-writing-software.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/novel-writing-software.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/novel-writing-software.html"/></url>
-  <url><loc>https://kurakin.pro/projects/b-maker/compare/nonfiction-writing-software.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/nonfiction-writing-software.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/nonfiction-writing-software.html"/></url>
-  <url><loc>https://kurakin.pro/en/projects/b-maker/compare/nonfiction-writing-software.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/nonfiction-writing-software.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/nonfiction-writing-software.html"/></url>
-  <url><loc>https://kurakin.pro/projects/b-maker/compare/writing-software-for-articles-and-books.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/writing-software-for-articles-and-books.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/writing-software-for-articles-and-books.html"/></url>
-  <url><loc>https://kurakin.pro/en/projects/b-maker/compare/writing-software-for-articles-and-books.html</loc><lastmod>2026-09-17</lastmod><xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/writing-software-for-articles-and-books.html"/><xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/writing-software-for-articles-and-books.html"/></url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/b-maker.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/b-maker.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/guide.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/b-maker/guide.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/guide.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/b-maker/guide.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/b-maker/compare/"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/b-maker/compare/"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/b-maker-vs-scrivener.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/b-maker-vs-scrivener.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-scrivener.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-scrivener.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/b-maker-vs-scrivener.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-scrivener.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/b-maker-vs-plottr.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/b-maker-vs-plottr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-plottr.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-plottr.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/b-maker-vs-plottr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-plottr.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/b-maker-vs-scapple.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/b-maker-vs-scapple.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-scapple.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-scapple.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/b-maker-vs-scapple.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/b-maker-vs-scapple.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/book-writing-software-for-mac.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/book-writing-software-for-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-for-mac.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-for-mac.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/book-writing-software-for-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-for-mac.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/book-writing-software-for-windows.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/book-writing-software-for-windows.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-for-windows.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-for-windows.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/book-writing-software-for-windows.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-for-windows.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/book-writing-software-with-ai.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/book-writing-software-with-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-with-ai.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-with-ai.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/book-writing-software-with-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/book-writing-software-with-ai.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/cross-platform-writing-software.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/cross-platform-writing-software.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/cross-platform-writing-software.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/cross-platform-writing-software.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/cross-platform-writing-software.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/cross-platform-writing-software.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/local-first-writing-software.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/local-first-writing-software.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/local-first-writing-software.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/local-first-writing-software.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/local-first-writing-software.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/local-first-writing-software.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/novel-writing-software.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/novel-writing-software.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/novel-writing-software.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/novel-writing-software.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/novel-writing-software.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/novel-writing-software.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/nonfiction-writing-software.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/nonfiction-writing-software.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/nonfiction-writing-software.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/nonfiction-writing-software.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/nonfiction-writing-software.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/nonfiction-writing-software.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/writing-software-for-articles-and-books.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/writing-software-for-articles-and-books.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/writing-software-for-articles-and-books.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/writing-software-for-articles-and-books.html</loc>
+    <lastmod>2026-09-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/writing-software-for-articles-and-books.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/writing-software-for-articles-and-books.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/ai-book-editor.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/ai-book-editor.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/ai-book-editor.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/ai-manuscript-analysis-for-writers.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/ai-manuscript-analysis-for-writers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/ai-manuscript-analysis-for-writers.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/listen-to-manuscript.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/listen-to-manuscript.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/listen-to-manuscript.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/publication-planning-software-for-writers.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/publication-planning-software-for-writers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/publication-planning-software-for-writers.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/scrivener-alternative.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/software-for-article-writing.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/software-for-article-writing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/software-for-article-writing.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/software-for-editing-a-novel.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/software-for-editing-a-novel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/software-for-editing-a-novel.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/software-for-planning-a-book.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/software-for-planning-a-book.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/software-for-planning-a-book.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/turn-articles-into-a-book.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/writing-software-for-bloggers-and-technical-writers.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/writing-software-for-ipad-android-tablets.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/writing-software-for-linux-chromebook.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/writing-software-with-idea-map.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/compare/writing-software-with-text-to-speech.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/writing-software-with-text-to-speech.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/writing-software-with-text-to-speech.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/b-maker/explained/"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/ai-with-versions.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/collections-vs-saved-search.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/comments-vs-notes.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/focus-mode-vs-split-view.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/manuscript-tree-vs-board.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/note-vs-planning-card-vs-chapter.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/preview-vs-export.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/rich-editor-vs-portable-markdown.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/version-vs-backup.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-ai-in-bmaker.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-ai-is-optional.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-ai-is-optional.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-ai-is-optional.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-ai-manuscript-and-audience-analysis.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-ai-manuscript-and-audience-analysis.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-ai-manuscript-and-audience-analysis.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-ai-use-declaration.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-ai-use-declaration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-ai-use-declaration.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-characters-relationships-arc-points.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-characters-relationships-arc-points.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-characters-relationships-arc-points.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-compare-versions.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-compare-versions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-compare-versions.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-convert-idea-to-manuscript.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-editorial-checks.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-export-one-section.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-export-one-section.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-export-one-section.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-full-manuscript-view.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-goals-and-sessions.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-goals-and-sessions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-goals-and-sessions.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-hide-or-exclude-sections.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-hide-or-exclude-sections.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-hide-or-exclude-sections.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-idea-map.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-import-docx.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-import-docx.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-import-docx.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-integrity-check.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-integrity-check.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-integrity-check.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-local-first.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-locations.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-locations.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-locations.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-lock-a-version.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-lock-a-version.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-lock-a-version.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-multiple-idea-maps.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-multiple-idea-maps.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-multiple-idea-maps.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-page-breaks.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-page-breaks.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-page-breaks.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-plotlines.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-plotlines.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-plotlines.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-point-of-view-stream.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-point-of-view-stream.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-point-of-view-stream.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-project-assets.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-project-atmosphere.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-project-atmosphere.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-project-atmosphere.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-project-aware-idea-map.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-publication-plan-and-wizards.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-publication-plan-and-wizards.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-publication-plan-and-wizards.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-read-aloud-and-audio-export.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-read-aloud-and-audio-export.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-read-aloud-and-audio-export.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-several-safety-layers.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-story-grid.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-text-versions.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/explained/why-writing-metrics.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-writing-metrics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-writing-metrics.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/support.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/b-maker/terms.html</loc>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/ai-book-editor.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/ai-book-editor.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/ai-book-editor.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/ai-manuscript-analysis-for-writers.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/ai-manuscript-analysis-for-writers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/ai-manuscript-analysis-for-writers.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/listen-to-manuscript.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/listen-to-manuscript.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/listen-to-manuscript.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/publication-planning-software-for-writers.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/publication-planning-software-for-writers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/publication-planning-software-for-writers.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/software-for-article-writing.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/software-for-article-writing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/software-for-article-writing.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/software-for-editing-a-novel.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/software-for-editing-a-novel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/software-for-editing-a-novel.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/software-for-planning-a-book.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/software-for-planning-a-book.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/software-for-planning-a-book.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/compare/writing-software-with-text-to-speech.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/compare/writing-software-with-text-to-speech.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/compare/writing-software-with-text-to-speech.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/b-maker/explained/"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-ai-is-optional.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-ai-is-optional.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-ai-is-optional.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-ai-manuscript-and-audience-analysis.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-ai-manuscript-and-audience-analysis.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-ai-manuscript-and-audience-analysis.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-ai-use-declaration.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-ai-use-declaration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-ai-use-declaration.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-characters-relationships-arc-points.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-characters-relationships-arc-points.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-characters-relationships-arc-points.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-compare-versions.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-compare-versions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-compare-versions.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-export-one-section.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-export-one-section.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-export-one-section.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-goals-and-sessions.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-goals-and-sessions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-goals-and-sessions.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-hide-or-exclude-sections.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-hide-or-exclude-sections.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-hide-or-exclude-sections.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-import-docx.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-import-docx.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-import-docx.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-integrity-check.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-integrity-check.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-integrity-check.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-locations.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-locations.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-locations.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-lock-a-version.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-lock-a-version.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-lock-a-version.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-multiple-idea-maps.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-multiple-idea-maps.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-multiple-idea-maps.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-page-breaks.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-page-breaks.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-page-breaks.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-plotlines.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-plotlines.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-plotlines.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-point-of-view-stream.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-point-of-view-stream.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-point-of-view-stream.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-project-atmosphere.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-project-atmosphere.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-project-atmosphere.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-publication-plan-and-wizards.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-publication-plan-and-wizards.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-publication-plan-and-wizards.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-read-aloud-and-audio-export.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-read-aloud-and-audio-export.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-read-aloud-and-audio-export.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/projects/b-maker/explained/why-writing-metrics.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/b-maker/explained/why-writing-metrics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/b-maker/explained/why-writing-metrics.html"/>
+  </url>
 </urlset>

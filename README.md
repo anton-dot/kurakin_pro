@@ -12,8 +12,8 @@ Personal static website for GitHub Pages with Russian and English content. No si
 - `ru/articles/<slug>.html` and `en/articles/<slug>.html` - internal article pages.
 - `.nojekyll` - disables Jekyll processing on GitHub Pages.
 - `assets/styles.css` - responsive visual design.
-- `assets/script.js` - editable language data and rendering source.
-- `assets/script.min.js` - minified production script loaded by the HTML pages.
+- `assets/script.js` - legacy language data for older pages.
+- `assets/script.min.js` - legacy minified script.
 - `assets/img/` - local images and placeholders. `source-home-hero.png` is migrated from the previous site homepage.
 - `assets/img/experience-portrait.jpg` - migrated from the previous About page.
 - `assets/img/logo-icon.svg` - current header, favicon, and social icon.
@@ -22,14 +22,9 @@ Personal static website for GitHub Pages with Russian and English content. No si
 
 ## Editing Content
 
-Most editable text lives in `assets/script.js` inside the `languages` object.
-To add another language, copy the `ru` or `en` object, change the key, and add translated content.
+Home, experience and project pages contain their content and metadata directly in each language's HTML. Edit both versions. The small assets/language-links.js file remembers a visitor’s language selection. Content and links work with JavaScript off.
 
-After changing `assets/script.js`, regenerate the production file:
-
-```powershell
-npx --yes terser@5 assets/script.js --compress --mangle --output assets/script.min.js
-```
+The AI topic indexes live at /ru/ai/ and /en/ai/. Retain the original datePublished on edits. For substantial revisions synchronise visible update times, article:modified_time, JSON-LD dateModified, index cards and the matching sitemap lastmod. Do not change editorial dates for navigation-only edits.
 
 Article content is stored in:
 
@@ -37,7 +32,7 @@ Article content is stored in:
 - `en/articles/index.html` - English cards and their destinations.
 - `ru/articles/<slug>.html` and `en/articles/<slug>.html` - article body and page metadata.
 
-Article cards are edited directly in the two index pages. External publications use ordinary external links; no shared article registry is required.
+Update cards in the relevant article and architecture indexes. For the AI collection also update the matching language topic index. External publications use ordinary external links; no shared article registry is required.
 
 Published contact links:
 

@@ -2060,3 +2060,23 @@ h3 {
     flex-direction: column;
   }
 }
+
+/* Topic pages and revision dates */
+.series-nav, .topic-jump, .tool-reading { margin: 1.4rem auto; max-width: 1180px; }
+.series-nav, .tool-reading { padding: 0 6%; display: flex; gap: .8rem 1.5rem; flex-wrap: wrap; }
+.series-nav a, .series-back a, .topic-jump a, .competency-item-content a {
+  color: var(--teal-dark); text-decoration: underline; text-decoration-thickness: 1px;
+  text-underline-offset: .19em;
+}
+.series-back { padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.article-content .series-back { margin-top: 2rem; }
+.publication-meta { align-content: start; flex-wrap: wrap; }
+.publication-meta time.updated { color: var(--rust); font-weight: 700; }
+.publication-meta time { overflow-wrap: normal; }
+.article-kicker time { display: inline-block; }
+.article-kicker .updated::before { content: "· "; }
+@media (max-width: 700px) {
+  .publication-meta { gap: .3rem 1rem; }
+  .article-kicker { row-gap: .25rem; }
+  .article-kicker .updated::before { content: none; }
+}
