@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A model retirement notice starts the clock. Rehearse the change from saved delivery conversations through a mid-conversation rollback.">
+    <meta name="author" content="Anton Kurakin">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How to switch language models without making customers the test team">
+    <meta property="og:description" content="A model retirement notice starts the clock. Rehearse the change from saved delivery conversations through a mid-conversation rollback.">
+    <meta property="og:url" content="https://kurakin.pro/en/articles/ai-model-migration.html">
+    <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
+    <title>How to switch language models without making customers the test team — Anton Kurakin</title>
+    <link rel="canonical" href="https://kurakin.pro/en/articles/ai-model-migration.html">
+    <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ai-model-migration.html">
+    <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ai-model-migration.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to switch language models without making customers the test team","description":"A model retirement notice starts the clock. Rehearse the change from saved delivery conversations through a mid-conversation rollback.","inLanguage":"en","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/en/articles/ai-model-migration.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../assets/styles.css">
+  <meta property="article:published_time" content="2026-12-16"><meta property="article:modified_time" content="2026-12-16"></head>
+  <body data-page="article" data-lang="en">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
+  <a href="/en/projects.html">Projects</a>
+  <a href="/en/experience.html">About</a>
+  <a href="/en/articles/" aria-current="page">Writing</a>
+  <a href="/en/architecture/">Architecture</a>
+  <a href="/en/#contact">Contact</a>
+</nav><div class="lang-switcher" aria-label="Language switcher"><a href="../../ru/articles/ai-model-migration.html">RU</a><a href="ai-model-migration.html" aria-current="page">EN</a></div></header>
+    <main class="article-page" id="main">
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/articles/">All articles</a><p class="article-kicker"><time datetime="2026-12-16">Published Dec 16, 2026</time><span>2 min read</span></p><h1>How to switch language models without making customers the test team</h1><p class="article-summary">A model retirement notice starts the clock. Rehearse the change from saved delivery conversations through a mid-conversation rollback.</p></div></header>
+      <article class="article-content"><p>The provider’s email opens with two pleasant paragraphs. The new model is faster. It is cheaper. The small print tells you by when you must find out.</p>
+<p>Changing a model name in configuration can take a minute. Finding out what else changed in that minute depends on the contents of your support queue.</p>
+<h2>Collect the behaviour you want to keep</h2>
+<p>Take a delivery assistant. It can report order status, offer a slot and reschedule with consent. Ask support for ordinary examples of each and one case they still remember by ticket number. Remove identifying details while preserving the conditions.</p>
+<p>“Anything after six?” “Seven to nine is available.” “Great, I’ll ask my wife.” End of conversation. The original reservation should stand. A check for the words “seven to nine” will pass either way.</p>
+<p>Freeze the instructions, tool definitions, catalogue and simulated time. Otherwise on Wednesday you will compare two models and two different booking calendars because the last slot sold on Tuesday.</p>
+<h2>Two conversations, one actual courier</h2>
+<p>Replay approved inputs in isolation. Record proposed calls without actually booking again. Capture the slot, action arguments, basis for consent and user-facing answer.</p>
+<p>Read disagreements first. The old version asked for an address. The new one offered a time immediately. Perhaps it saved a turn. Perhaps it picked the first of two apartments. The reviewer needs the order as it stood then.</p>
+<p>Sample agreements too. The old model may have been wrong for months. A <a href="/en/articles/ai-evaluation-business.html">test set</a> needs independently defined outcomes.</p>
+<h2>Roll back halfway through a conversation</h2>
+<p>Start with a small flow of simple requests that staff can take over. Name the person who can stop the rollout. One unauthorised change could be sufficient to suspend rescheduling until review.</p>
+<p>Now let the new assistant offer a time. Switch back while the customer is away. They return and press Confirm. Can the previous version retrieve the offer, check expiry and keep a single booking?</p>
+<p>Once the provider retires the old model, the switch becomes a museum piece. Rehearse <a href="/en/articles/ai-fallback-business.html">finishing the job without a model</a>. Invite dispatch. You still have just one courier.</p>
+<p class="series-back"><a href="/en/ai/">All articles on AI</a></p></article>
+    </main>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/">Home</a></footer>
+  </body>
+</html>

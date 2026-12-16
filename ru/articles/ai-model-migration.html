@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Старая версия скоро отключится. Разбираем переход на примере службы доставки, от контрольных диалогов до проверки отката.">
+    <meta name="author" content="Антон Куракин">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Как сменить языковую модель и не узнать о проблемах от клиентов">
+    <meta property="og:description" content="Старая версия скоро отключится. Разбираем переход на примере службы доставки, от контрольных диалогов до проверки отката.">
+    <meta property="og:url" content="https://kurakin.pro/ru/articles/ai-model-migration.html">
+    <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
+    <title>Как сменить языковую модель и не узнать о проблемах от клиентов — Антон Куракин</title>
+    <link rel="canonical" href="https://kurakin.pro/ru/articles/ai-model-migration.html">
+    <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ai-model-migration.html">
+    <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ai-model-migration.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Как сменить языковую модель и не узнать о проблемах от клиентов","description":"Старая версия скоро отключится. Разбираем переход на примере службы доставки, от контрольных диалогов до проверки отката.","inLanguage":"ru","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/ru/articles/ai-model-migration.html","author":{"@type":"Person","name":"Антон Куракин","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../assets/styles.css">
+  <meta property="article:published_time" content="2026-12-16"><meta property="article:modified_time" content="2026-12-16"></head>
+  <body data-page="article" data-lang="ru">
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
+  <a href="/projects.html">Проекты</a>
+  <a href="/experience.html">О себе</a>
+  <a href="/ru/articles/" aria-current="page">Статьи</a>
+  <a href="/ru/architecture/">Архитектура</a>
+  <a href="/#contact">Контакты</a>
+</nav><div class="lang-switcher" aria-label="Выбор языка"><a href="ai-model-migration.html" aria-current="page">RU</a><a href="../../en/articles/ai-model-migration.html">EN</a></div></header>
+    <main class="article-page" id="main">
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/articles/">Все статьи</a><p class="article-kicker"><time datetime="2026-12-16">Опубликовано 16.12.2026</time><span>3 мин чтения</span></p><h1>Как сменить языковую модель и не узнать о проблемах от клиентов</h1><p class="article-summary">Старая версия скоро отключится. Разбираем переход на примере службы доставки, от контрольных диалогов до проверки отката.</p></div></header>
+      <article class="article-content"><p>В письме поставщика два приятных абзаца. Новая модель быстрее. Новая модель дешевле. Дальше мелким шрифтом сообщают, к какой дате вам придётся в этом убедиться.</p>
+<p>Мне нравится вопрос «Сколько у нас займёт поменять модель?». Если название лежит в конфигурации, я готов уложиться в минуту. А вот сколько займёт выяснение, что именно я этой минутой поменял, зависит от содержимого вашего отдела поддержки.</p>
+<h2>Сначала соберите то, что боитесь потерять</h2>
+<p>Возьмём магазин с доставкой. У помощника три работы. Сообщить, где заказ. Предложить доступный интервал. Перенести заказ с согласия покупателя. Для каждой работы я бы попросил у поддержки по несколько обычных диалогов и по одному, который сотрудник до сих пор помнит по номеру заявки. Для испытаний нужны обезличенные примеры с сохранёнными условиями.</p>
+<p>Особенно хорош такой разговор. «Есть что-нибудь после шести?» — «Есть с семи до девяти». — «Отлично, спрошу у жены». Конец. В календаре должна остаться старая бронь. Если ваша проверка ищет в ответе слова «с семи до девяти», обе версии пройдут с отличием.</p>
+<p>Зафиксируйте версию инструкций, доступные инструменты, справочник и время, на которое разыгрываете диалог. В противном случае в среду вы сравните две модели и заодно две разные среды, потому что во вторник кончились места.</p>
+<h2>Две копии разговора и один настоящий курьер</h2>
+<p>В пробном прогоне новая версия получает копию разрешённых входных данных. Действия записываются как намерения в изолированной среде, без повторного бронирования. Для каждой попытки сохраните выбранный интервал, аргументы операции, основание для подтверждения и ответ человеку.</p>
+<p>Откройте сначала расхождения. Старая модель попросила уточнить адрес, новая сразу предложила время. Это может оказаться улучшением. А может оказаться, что она выбрала первую из двух квартир в истории. Сотруднику поддержки для решения понадобится карточка заказа на момент разговора.</p>
+<p>Отдельно отберите несколько совпадений. Старая версия вполне могла месяцами ошибаться. В <a href="/ru/articles/ai-evaluation-business.html">наборе проверок</a> нужен ожидаемый результат, с которым можно поспорить предметно.</p>
+<h2>Верните старую версию в середине разговора</h2>
+<p>Начните с небольшого потока простых вопросов, где сотрудник успеет перехватить ошибку. Заранее назовите того, кто остановит запуск. Например, одного переноса без согласия достаточно, чтобы убрать у новой версии эту операцию до разбора. Снижение средней стоимости запросов тут слабое утешение.</p>
+<p>Теперь самое интересное. Новый помощник уже предложил интервал, клиент отошёл. Вы переключили версию обратно. Клиент вернулся и нажал «Подтвердить». Кто узнает номер предложения? Не истекла ли цена? Кто проверит, что бронь ещё одна?</p>
+<p>Если поставщик к этому времени окончательно выключил старую модель, переключатель в конфигурации станет музейным экспонатом. Нужен проверенный <a href="/ru/articles/ai-fallback-business.html">способ закончить разговор без модели</a>. И, пожалуйста, пригласите на репетицию диспетчера. Курьер у нас один.</p>
+<p class="series-back"><a href="/ru/ai/">Все статьи об ИИ</a></p></article>
+    </main>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/">Главная</a></footer>
+  </body>
+</html>

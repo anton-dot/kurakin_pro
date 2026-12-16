@@ -2,27 +2,26 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Как проектировать подтверждения AI-действий, какие решения требуют человека и почему формальное одобрение может быть не менее опасно, чем автономность.">
+<meta name="description" content="Посчитаем нагрузку на сотрудника, которому поручили подтверждать возвраты. Что он успеет заметить за смену и что сможет остановить?">
 <meta name="author" content="Антон Куракин"><meta name="color-scheme" content="light">
-<meta property="og:type" content="article"><meta property="og:title" content="Human-in-the-Loop: зачем человеку право остановить AI"><meta property="og:description" content="Как проектировать подтверждения AI-действий, какие решения требуют человека и почему формальное одобрение может быть не менее опасно, чем автономность."><meta property="og:url" content="https://kurakin.pro/ru/articles/human-in-loop-ai.html"><meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png"><meta property="article:published_time" content="2026-08-12"><meta property="article:modified_time" content="2026-10-24">
-<title>Human-in-the-Loop: зачем человеку право остановить AI - Антон Куракин</title>
+<meta property="og:type" content="article"><meta property="og:title" content="Человек проверяет решения ИИ. Сколько у него на это секунд?"><meta property="og:description" content="Посчитаем нагрузку на сотрудника, которому поручили подтверждать возвраты. Что он успеет заметить за смену и что сможет остановить?"><meta property="og:url" content="https://kurakin.pro/ru/articles/human-in-loop-ai.html"><meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png"><meta property="article:published_time" content="2026-08-12"><meta property="article:modified_time" content="2026-12-16">
+<title>Человек проверяет решения ИИ. Сколько у него на это секунд? — Антон Куракин</title>
 <link rel="canonical" href="https://kurakin.pro/ru/articles/human-in-loop-ai.html"><link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/human-in-loop-ai.html"><link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/human-in-loop-ai.html">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Human-in-the-Loop: зачем человеку право остановить AI","description":"Как проектировать подтверждения AI-действий, какие решения требуют человека и почему формальное одобрение может быть не менее опасно, чем автономность.","inLanguage":"ru","datePublished":"2026-08-12","dateModified":"2026-10-24","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/ru/articles/human-in-loop-ai.html"},"author":{"@type":"Person","name":"Антон Куракин","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Человек проверяет решения ИИ. Сколько у него на это секунд?","description":"Посчитаем нагрузку на сотрудника, которому поручили подтверждать возвраты. Что он успеет заметить за смену и что сможет остановить?","inLanguage":"ru","datePublished":"2026-08-12","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/ru/articles/human-in-loop-ai.html","author":{"@type":"Person","name":"Антон Куракин","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
 <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/styles.css">
 </head>
 <body data-page="article" data-lang="ru"><a class="skip-link" href="#main">Перейти к содержанию</a>
-<header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+<header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="human-in-loop-ai.html" aria-current="page">RU</a><a href="../../en/articles/human-in-loop-ai.html">EN</a></div></header>
-<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#ai">AI-архитектура</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Human-in-the-Loop: зачем человеку право остановить AI</h1><p class="article-summary">AI подготовил возврат денег клиенту. Что должен увидеть сотрудник перед подтверждением — и можно ли считать его проверку настоящей?</p></div></header>
-<article class="article-content">
-<p>AI подготовил возврат денег клиенту. В карточке есть сумма, получатель и основание. Сотрудник нажимает «Подтвердить». Но если он видит только общую фразу «операция согласована системой», это уже почти автономный платёж: человек присутствует формально, а проверять ему нечего.</p>
-<p>Human-in-the-Loop нужен там, где цена самостоятельной ошибки AI выше выгоды от полной автоматизации. При этом задача не в том, чтобы вставить человека после каждого ответа модели. Задача — дать ему возможность изменить или остановить конкретное действие в правильный момент.</p>
+<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#ai">AI-архитектура</a><p class="article-kicker"><time datetime="2026-08-12">Опубликовано 12.08.2026</time><time class="updated" datetime="2026-12-16">Обновлено 16.12.2026</time><span>3 мин чтения</span></p><h1>Человек проверяет решения ИИ. Сколько у него на это секунд?</h1><p class="article-summary">Посчитаем нагрузку на сотрудника, которому поручили подтверждать возвраты. Что он успеет заметить за смену и что сможет остановить?</p></div></header>
+<article class="article-content"><p>На схеме между помощником и возвратом денег нарисован человечек. Он улыбается. У него, судя по схеме, нет обеда, отпуска, телефонных звонков и других схем, на которых он тоже нарисован.</p>
+<p>Я бы для начала поинтересовался его расписанием.</p>
 <h2>Не каждый шаг требует согласования</h2>
 <p>Подготовить сводку, отсортировать обращения и предложить письмо — относительно обратимые задачи. Изменение платёжных реквизитов, прав доступа или условий договора уже затрагивает деньги и обязательства.</p>
 <p>Полезно разделять операции по последствиям, а не только по субъективной «уверенности модели». Высокая уверенность не доказывает корректность реквизитов. У важного действия должен быть понятный предел автономности.</p>
@@ -35,5 +34,9 @@
 <h2>Когда проверка начинает тормозить весь бизнес</h2>
 <p>Если на человека отправляется каждая мелочь, очередь согласований быстро съедает выгоду автоматизации. Стоит выбирать точки, где человеческий контроль действительно снижает значимый риск, а остальные задачи ограничивать правилами в коде и мониторингом.</p>
 <p><strong>Human-in-the-Loop не равен человеку на диаграмме. Он работает, только когда у проверяющего есть нужная информация, реальное право отказать и время принять решение.</strong></p>
-</article></main>
-<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer></body></html>
+<h2>Сколько стоит одна подпись</h2>
+<p>Предположим, за смену приходит 480 заявок. На сверку основания и реквизитов нужно полторы минуты. Получается двенадцать часов чистой работы. Если у сотрудника после остальных обязанностей остаются четыре, на заявку есть ровно тридцать секунд. Это ещё при условии, что все клиенты сговорились обращаться равномерно.</p>
+<p>Посадите рядом двух проверяющих. Одному покажите исходные сведения, второму ещё и готовую рекомендацию. Попросите независимо разобрать одинаковые учебные случаи. На каких примерах люди спорят? Чего не видно на экране? Сколько времени отнимает обоснованный отказ?</p>
+<p>Пока ответов нет, я бы уменьшил объём запуска. Заодно посмотрите, <a href="/ru/articles/ai-agent-accountability.html">что происходит с отклонённой заявкой</a>. Если через минуту она появляется в общей очереди у следующего проверяющего, вы организовали конкурс на самого сговорчивого.</p>
+<p class="series-back"><a href="/ru/ai/">Все статьи об ИИ</a></p></article></main>
+<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer></body></html>

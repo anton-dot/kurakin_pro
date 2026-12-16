@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Чат пообещал бесплатную доставку. Восстанавливаем события, ищем других покупателей с той же проблемой и делаем проверку для следующего релиза.">
+    <meta name="author" content="Антон Куракин">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Как разбирать ошибки ИИ, когда обещание клиенту уже отправлено">
+    <meta property="og:description" content="Чат пообещал бесплатную доставку. Восстанавливаем события, ищем других покупателей с той же проблемой и делаем проверку для следующего релиза.">
+    <meta property="og:url" content="https://kurakin.pro/ru/articles/ai-incident-review.html">
+    <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
+    <title>Как разбирать ошибки ИИ, когда обещание клиенту уже отправлено — Антон Куракин</title>
+    <link rel="canonical" href="https://kurakin.pro/ru/articles/ai-incident-review.html">
+    <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ai-incident-review.html">
+    <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ai-incident-review.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Как разбирать ошибки ИИ, когда обещание клиенту уже отправлено","description":"Чат пообещал бесплатную доставку. Восстанавливаем события, ищем других покупателей с той же проблемой и делаем проверку для следующего релиза.","inLanguage":"ru","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/ru/articles/ai-incident-review.html","author":{"@type":"Person","name":"Антон Куракин","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../assets/styles.css">
+  <meta property="article:published_time" content="2026-12-16"><meta property="article:modified_time" content="2026-12-16"></head>
+  <body data-page="article" data-lang="ru">
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
+  <a href="/projects.html">Проекты</a>
+  <a href="/experience.html">О себе</a>
+  <a href="/ru/articles/" aria-current="page">Статьи</a>
+  <a href="/ru/architecture/">Архитектура</a>
+  <a href="/#contact">Контакты</a>
+</nav><div class="lang-switcher" aria-label="Выбор языка"><a href="ai-incident-review.html" aria-current="page">RU</a><a href="../../en/articles/ai-incident-review.html">EN</a></div></header>
+    <main class="article-page" id="main">
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/articles/">Все статьи</a><p class="article-kicker"><time datetime="2026-12-16">Опубликовано 16.12.2026</time><span>3 мин чтения</span></p><h1>Как разбирать ошибки ИИ, когда обещание клиенту уже отправлено</h1><p class="article-summary">Чат пообещал бесплатную доставку. Восстанавливаем события, ищем других покупателей с той же проблемой и делаем проверку для следующего релиза.</p></div></header>
+      <article class="article-content"><p>Покупатель прислал скриншот. В чате написано «Доставка бесплатная». В корзине — 870 рублей. Сотрудник поддержки повторил вопрос и получил правильный ответ. Разработчик повторил ещё три раза. Тоже правильный.</p>
+<p>На этом месте в задаче появляется опасная надпись «Не воспроизводится». У покупателя, между прочим, скриншот воспроизводится прекрасно.</p>
+<h2>Отдайте заказ тому, кто может его закончить</h2>
+<p>Пока инженеры выясняют причину, один сотрудник берёт разговор с клиентом на себя. Ему нужны номер заказа, текст обещания, полномочия на решение в рамках правил магазина и срок следующего контакта. Клиенту совершенно незачем повторять эксперимент с моделью.</p>
+<p>Уберите возможность обещать цену без расчёта. Если калькулятор недоступен, оставьте покупателю понятный способ уточнить стоимость. Для поиска других случаев запишите момент, с которого начало действовать ограничение.</p>
+<h2>Как выглядел мир в 14 часов 07 минут</h2>
+<p>В учебном примере в 14:06 сотрудник обновил зоны доставки. В 14:07 сервис расчёта для нового района вернул статус «требует уточнения» и пустое поле цены. В 14:08 помощник пообещал бесплатную доставку. В 14:20 таблица тарифов загрузилась полностью. В 14:25 инженер честно получил 870 рублей.</p>
+<p>Повтор вопроса в 14:25 проверил совсем другую систему. Нужны версия справочника, результат вызова в момент заказа и правило, по которому приложение заполнило пустое поле. Полезно положить рядом удачный расчёт с реальным нулём. Где впервые две разные ситуации стали одной?</p>
+<p>В нашем примере при подготовке данных для модели пропал статус. Пустую цену заменили нулём. Поменять текст инструкции можно хоть сегодня, но хотелось бы ещё вернуть статус в <a href="/ru/articles/structured-output-business.html">схему ответа</a>.</p>
+<h2>Сколько осталось скриншотов</h2>
+<p>За время обновления отберите заказы с неопределённой ценой. Из них выделите те, где сообщение уже отправлено, и проверьте, кто успел оформить покупку. Отдельно назначьте сотрудника, который свяжется с затронутыми людьми. Совпадение по времени даёт список для проверки, а не готовый список пострадавших.</p>
+<p>На выходе я хочу увидеть две проверки. При явном нуле и подтверждённом тарифе можно сообщить о бесплатной доставке. При неизвестной цене нужно запросить расчёт. Покажите оба результата в чате и в корзине. Проведите те же проверки при следующей смене модели.</p>
+<p>Оставьте <a href="/projects/postmortem-builder.html">хронологию и задачи разбора</a> без личных данных клиента. И запишите, кто проверит выполнение через неделю. Очень легко закрыть задачу в тот момент, когда инженеру снова показывают 870 рублей. Именно с этого у нас всё и началось.</p>
+<p class="series-back"><a href="/ru/ai/">Все статьи об ИИ</a></p></article>
+    </main>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/">Главная</a></footer>
+  </body>
+</html>
