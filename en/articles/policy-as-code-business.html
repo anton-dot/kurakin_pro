@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/policy-as-code-business.html">RU</a><a href="policy-as-code-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#security">Security</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-10-31">31 October 2026</time></span></p><h1>Policy as Code: Why Security Rules Should Not Live Only in Documents</h1><p class="article-summary">A pipeline rejected public storage, but an administrator enabled it through the console. Where must policy run, and what proves that it is being enforced?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#security">Security</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-10-31">31 October 2026</time></span></p><h1>Policy as Code: Why Security Rules Should Not Live Only in Documents</h1><p class="article-summary">A pipeline rejected public storage, but an administrator enabled it through the console. Where must policy run, and what proves that it is being enforced?</p></div></header>
       <article class="article-content">
 <p>During an infrastructure review, an engineer is reminded that customer-document storage must not be public. The setting is fixed and the check passes. A month later, someone enables public access directly in the cloud console. The rule exists, the test exists, and the documents are exposed anyway.</p>
 <p>Policy as Code expresses a requirement in a form software can evaluate. Its value depends on where evaluation happens. Reviewing a file before deployment, preventing a live change and finding an existing violation are different capabilities. One should not be presented as evidence of all three.</p>
@@ -63,8 +63,9 @@
 <h2>What counts as a result?</h2>
 <p>For the first rule, demonstrate that the recurring violation is caught on the relevant change paths, ordinary releases still work and the denial tells an engineer how to fix the problem. Then inspect existing resources. Green new builds should not hide an old public document store.</p>
 <p>Policies reduce coordination only while people can understand and maintain them. Weekly exceptions for ordinary work suggest a faulty requirement or implementation. The number of rules is not a useful measure of control quality. The company should be able to identify the risk addressed, the coverage achieved and the routes still outside enforcement.</p>
+<p class="series-back">Related reading · <a href="/en/articles/least-privilege-business.html">Least Privilege: Why a System Should Not Get More Access Than It Actually Needs</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

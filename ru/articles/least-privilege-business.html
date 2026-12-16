@@ -23,16 +23,16 @@
 </head>
 <body data-page="article" data-lang="ru">
 <a class="skip-link" href="#main">Перейти к содержанию</a>
-<header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+<header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="least-privilege-business.html" aria-current="page">RU</a><a href="../../en/articles/least-privilege-business.html">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#security">Безопасность</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>5 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-10-31">31 октября 2026</time></span></p><h1>Least Privilege: почему системе не нужно давать больше прав, чем ей действительно нужно</h1><p class="article-summary">Ночная выгрузка не должна уметь удалять базу. Как определить необходимый доступ, не забыть редкие операции и проверить, что временные полномочия действительно закончились.</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#security">Безопасность</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>5 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-10-31">31 октября 2026</time></span></p><h1>Least Privilege: почему системе не нужно давать больше прав, чем ей действительно нужно</h1><p class="article-summary">Ночная выгрузка не должна уметь удалять базу. Как определить необходимый доступ, не забыть редкие операции и проверить, что временные полномочия действительно закончились.</p></div></header>
 <article class="article-content">
 <p>Для ночной выгрузки остатков сервису выдали административный доступ к базе. Так быстрее: не нужно выяснять, каких разрешений не хватает. Через несколько месяцев никто уже не помнит причину, а учётная запись по-прежнему может удалить таблицы и изменить доступ другим пользователям. Выгрузка работает исправно. Избыточные полномочия не создают ошибок, которые удобно заметить на графике.</p>
 <p>Least Privilege предлагает ограничивать доступ необходимой работой. Вопрос не в том, насколько коротким получился список разрешений. Нужно установить, что процесс обязан делать, с какими данными и при каких условиях. После этого станет понятно, какие последствия ошибки или захвата учётной записи можно исключить.</p>
@@ -58,6 +58,7 @@
 <p>Испытание должно включать обе стороны: выгрузка формируется, а запись в чужой каталог, изменение таблицы и чтение ненужных данных отклоняются. Добавьте перезапуск, смену учётных данных и завершение незаконченного задания. Проверка только тёплого процесса иногда пропускает права, необходимые при новом подключении.</p>
 <p>При сбое поддержке нужны имя процесса, операция, ресурс и причина отказа, но не секрет или содержимое закрытой записи. Полезное восстановление возвращает конкретное недостающее разрешение после проверки. Откат к «разрешить всё» делает первую же неудобную ситуацию концом всей инициативы.</p>
 <p>Завершённым результатом будет работающая выгрузка с понятной областью доступа, владельцем и проверкой после изменения задачи. Счётчик удалённых разрешений для этого недостаточен: можно сократить список и оставить один путь, через который процесс по-прежнему получает всё.</p>
+<p class="series-back">По теме · <a href="/ru/articles/ai-tool-permissions-business.html">От чьего имени действует ИИ-агент, когда сотрудник уже ушёл</a></p>
 </article></main>
-<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
 </body></html>

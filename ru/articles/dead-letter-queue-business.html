@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="dead-letter-queue-business.html" aria-current="page">RU</a><a href="../../en/articles/dead-letter-queue-business.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">События и очереди</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Dead Letter Queue: сообщение не обработано — кто это заметит?</h1><p class="article-summary">Сообщение ушло в отдельную очередь. Это ещё не решение проблемы клиента — скорее начало расследования.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#events">События и очереди</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Dead Letter Queue: сообщение не обработано — кто это заметит?</h1><p class="article-summary">Сообщение ушло в отдельную очередь. Это ещё не решение проблемы клиента — скорее начало расследования.</p></div></header>
       <article class="article-content">
 <p>Заказ попал в очередь, но склад его не обработал: в сообщении оказались данные, которых текущая версия системы не понимает. Автоматическая повторная попытка закончилась тем же. Потом ещё раз. Если продолжать бесконечно, можно загрузить обработчик бесполезной работой и задержать остальные заказы.</p>
 <p>Dead Letter Queue, или DLQ, отделяет сообщения, которые обычный поток не сумел обработать. Однако назвать это «обработкой ошибки» было бы слишком оптимистично. Мы всего лишь перестали мешать остальным и сохранили проблему для решения.</p>
@@ -53,8 +53,9 @@
 <h2>Когда отдельная очередь не нужна</h2>
 <p>Для простого синхронного приложения без брокера DLQ ничего не даёт. Если ошибки обрабатываются непосредственно вызывающей стороной и процесс не может продолжаться без ответа, отдельное хранилище проблемных сообщений может лишь скрыть сбой.</p>
 <p><strong>DLQ полезна, когда позволяет остальной работе двигаться дальше. Но у каждого сообщения в ней должно быть продолжение истории: кто разбирает, что решает и как узнает клиент.</strong></p>
+<p class="series-back">По теме · <a href="/ru/articles/retry-backoff-business.html">Retry with Backoff: почему повторять запрос сразу — иногда худшее решение</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

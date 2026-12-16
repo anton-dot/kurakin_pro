@@ -23,15 +23,15 @@
 </head>
 <body data-page="article" data-lang="en">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+<header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/parallel-run-migration.html">RU</a><a href="parallel-run-migration.html" aria-current="page">EN</a></div></header>
-<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#legacy">Legacy & migration</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>4 min read</span><span>·</span><span>Updated <time datetime="2026-11-04">4 November 2026</time></span></p><h1>Parallel Run: Compare Two Systems Without Charging Twice</h1><p class="article-summary">Most successful comparisons match, but what happened to the commissions that produced no comparison at all? They matter before the cutover.</p></div></header>
+<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#legacy">Legacy & migration</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>4 min read</span><span>·</span><span>Updated <time datetime="2026-11-04">4 November 2026</time></span></p><h1>Parallel Run: Compare Two Systems Without Charging Twice</h1><p class="article-summary">Most successful comparisons match, but what happened to the commissions that produced no comparison at all? They matter before the cutover.</p></div></header>
 <article class="article-content">
 <p>The finance team is replacing a partner commission engine. The new implementation is easier to maintain and performs well in testing. It produces almost the same amounts as the old one. Unfortunately, the legacy application contains special contracts, date-based exceptions and rounding conventions that few people fully understand.</p>
 <p>Switching actual payments to the replacement overnight is risky. Parallel Run lets both implementations calculate on comparable inputs for a period, so differences can be investigated before the final cutover. Done poorly, however, it can create a second payment or give the company misplaced confidence.</p>
@@ -55,6 +55,7 @@
 <p>Before switching authority, agree on acceptable differences, the treatment of critical unexplained cases, the ownership of unfinished work and how actual payouts will be monitored. The replacement is about to execute real actions for the first time. Check its permissions and idempotent payment handling; matching shadow calculations did not prove either.</p>
 <p>Rolling back may also have a boundary. The new engine may have created financial state that the old one cannot interpret. Decide in advance when correction forward or manual reconciliation is required. <a href="https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/" target="_blank" rel="noopener noreferrer">Amazon Builders' Library</a> explains why data compatibility limits safe rollback.</p>
 <p>The Parallel Run is finished when the replacement correctly calculates and pays, missing cases are accounted for, differences are explainable and the older engine has actually stopped executing. Until then, supporting both systems is a deliberate cost of reducing migration risk.</p>
+<p class="series-back">Related reading · <a href="/en/articles/expand-contract-migration.html">Expand–Contract: Change Data While Old Code Is Still Running</a></p>
 </article></main>
-<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body></html>

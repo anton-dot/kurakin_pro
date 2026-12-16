@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="hexagonal-architecture-business.html" aria-current="page">RU</a><a href="../../en/articles/hexagonal-architecture-business.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#foundations">Архитектурные основы</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Hexagonal Architecture: бизнес-правила не должны жить в базе данных</h1><p class="article-summary">Поменяли платёжного провайдера — сломали расчёт скидки. Когда полезно держать бизнес-логику независимо от инфраструктуры.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#foundations">Архитектурные основы</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Hexagonal Architecture: бизнес-правила не должны жить в базе данных</h1><p class="article-summary">Поменяли платёжного провайдера — сломали расчёт скидки. Когда полезно держать бизнес-логику независимо от инфраструктуры.</p></div></header>
       <article class="article-content">
 <p>Компания меняет платёжного провайдера. Команда ожидала заменить интеграцию, но обнаружила, что в обработчике внешнего API заодно живут правила расчёта скидок, порядок подтверждения заказа и часть логики возврата. В результате техническая замена превращается в продуктовый риск.</p>
 <p>Hexagonal Architecture, или Ports & Adapters, пытается убрать эту зависимость. В центре находятся бизнес-правила, а база данных, HTTP, очереди и внешние партнёры подключаются через заранее определённые границы.</p>
@@ -56,6 +56,6 @@
 <p><strong>Ports & Adapters оправданы, когда бизнес-правила должны жить дольше выбранной сегодня инфраструктуры. Ради этого стоит делать явные границы, но не создавать абстракции на всякий случай.</strong></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

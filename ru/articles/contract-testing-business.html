@@ -11,15 +11,15 @@
 <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/styles.css">
 </head>
 <body data-page="article" data-lang="ru"><a class="skip-link" href="#main">Перейти к содержанию</a>
-<header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+<header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="contract-testing-business.html" aria-current="page">RU</a><a href="../../en/articles/contract-testing-business.html">EN</a></div></header>
-<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#api">API и интеграции</a><p class="article-kicker"><span>3 мин чтения</span> · <time datetime="2026-10-25">Обновлено 25 октября 2026</time></p><h1>Contract Testing: два зелёных сервиса ещё не означают работающий заказ</h1><p class="article-summary">Команда заказов изменила ответ, команда оплаты не обновилась. Оба сервиса прошли собственные тесты — покупатель всё равно не смог завершить покупку.</p></div></header>
+<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#api">API и интеграции</a><p class="article-kicker"><span>3 мин чтения</span> · <time datetime="2026-10-25">Обновлено 25 октября 2026</time></p><h1>Contract Testing: два зелёных сервиса ещё не означают работающий заказ</h1><p class="article-summary">Команда заказов изменила ответ, команда оплаты не обновилась. Оба сервиса прошли собственные тесты — покупатель всё равно не смог завершить покупку.</p></div></header>
 <article class="article-content">
 <p>Сервис заказов выпустил новую версию. Его тесты прошли. У сервиса оплаты тоже всё зелёное. Только покупатель теперь не может завершить оформление: потребитель ожидал статус в одном виде, а поставщик начал возвращать его иначе.</p>
 <p>Оба приложения технически исправны по отдельности. Но их общий договор оказался нарушен. Contract Testing нужен, чтобы обнаруживать такие несовместимости до релиза — без необходимости каждый раз поднимать всю систему и собирать на проверку все команды.</p>
@@ -44,5 +44,6 @@
 <p>Я бы начал не с закупки платформы тестирования, а с последней реальной интеграционной аварии. Какая несовместимость её вызвала? Мог бы тест потребителя обнаружить её раньше? Сколько независимых команд регулярно меняют эти контракты?</p>
 <p>Если интерфейс меняется синхронно одной маленькой командой, отдельная сложная инфраструктура может оказаться лишней. Но когда релизы независимы и цена поломки высокая, проверяемый контракт снижает стоимость согласований.</p>
 <p><strong>Контрактные тесты позволяют командам выпускаться самостоятельно. Но они гарантируют лишь то, что мы действительно проверили, а не то, что весь бизнес-процесс стал безопасным.</strong></p>
+<p class="series-back">По теме · <a href="/ru/articles/api-versioning-business.html">API Versioning: кто оплатит поддержку старого контракта?</a></p>
 </article></main>
-<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer></body></html>
+<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer></body></html>

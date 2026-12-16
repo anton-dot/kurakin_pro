@@ -24,21 +24,21 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-        <a href="../index.html">Home</a>
+        <a href="/en/">Home</a>
         <a href="../projects.html">Projects</a>
         <a href="../experience.html">About</a>
-        <a href="index.html">Writing</a>
-        <a href="../architecture/index.html" aria-current="page">Architecture</a>
-        <a href="../index.html#contact">Contact</a>
+        <a href="/en/articles/">Writing</a>
+        <a href="/en/architecture/" aria-current="page">Architecture</a>
+        <a href="/en/#contact">Contact</a>
       </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/event-sourcing-business.html">RU</a><a href="event-sourcing-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
       <header class="article-hero">
         <div class="article-hero-copy">
-          <a class="article-back-link" href="../architecture/index.html#events">Events and messaging</a>
+          <a class="article-back-link" href="/en/architecture/#events">Events and messaging</a>
           <p class="article-kicker"><span>3 min read</span><span>·</span><span>Published <time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>Updated <time datetime="2026-10-25">25 October 2026</time></span></p>
           <h1>Event Sourcing: When the History Matters More Than the Latest Row</h1>
           <p class="article-summary">Keeping a history does not automatically require Event Sourcing. The stronger requirement is rebuilding state from events while preserving their meaning over time.</p>
@@ -67,6 +67,6 @@
 <p>Before committing to the design, run a small experiment in one domain: discard a derived view in a test environment, reconstruct it and compare the result. Include historical event versions and verify that no external actions repeat. If the business does not need that capability and mainly wants to investigate changes, start by assessing audit logging and record versioning instead. They need not change how the entire application works.</p>
       </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

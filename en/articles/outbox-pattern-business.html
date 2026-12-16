@@ -23,16 +23,16 @@
   </head>
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header"><a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+    <header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/outbox-pattern-business.html">RU</a><a href="outbox-pattern-business.html" aria-current="page">EN</a></div></header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">Events and messaging</a><p class="article-kicker"><span>3 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Transactional Outbox: The Order Was Saved, but the Event Disappeared</h1><p class="article-summary">Checkout succeeded, but the warehouse never received the order. How to close a small but dangerous gap between the database and the message broker.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#events">Events and messaging</a><p class="article-kicker"><span>3 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Transactional Outbox: The Order Was Saved, but the Event Disappeared</h1><p class="article-summary">Checkout succeeded, but the warehouse never received the order. How to close a small but dangerous gap between the database and the message broker.</p></div></header>
       <article class="article-content">
 <p>The customer places an order and sees a confirmation. The warehouse never receives the work. The order service is running; its database contains the order. The event simply did not reach the other systems. Each component may even be reporting healthy status.</p>
 <p>The failure lives between two distinct operations: committing a business change and publishing a message. An application can crash in between. Transactional Outbox is designed to stop that small technical gap from becoming a broken promise to the customer.</p>
@@ -55,8 +55,9 @@
 <p>Outbox is useful when a lost notification about a committed business fact would break an important workflow.</p>
 <p><strong>It helps prevent missing events; it does not remove duplicates or the need for operational ownership. “Published reliably” is still not the same as “processed exactly once”.</strong></p>
 <p>The <a href="https://microservices.io/patterns/data/transactional-outbox.html" target="_blank" rel="noopener noreferrer">Transactional Outbox pattern</a> and <a href="https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html" target="_blank" rel="noopener noreferrer">AWS Prescriptive Guidance</a> describe implementation options and their trade-offs.</p>
+<p class="series-back">Related reading · <a href="/en/articles/transactional-inbox-business.html">Transactional Inbox: Two Deliveries, One Business Effect</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

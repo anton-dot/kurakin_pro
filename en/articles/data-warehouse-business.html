@@ -23,16 +23,16 @@
   </head>
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header"><a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+    <header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/data-warehouse-business.html">RU</a><a href="data-warehouse-business.html" aria-current="page">EN</a></div></header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#analytics">Data and analytics</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-11-04">4 November 2026</time></span></p><h1>Data Warehouse: Why Analytics Should Not Compete With the Production System</h1><p class="article-summary">Labour, parts and site visits live in different systems. The cost report looks complete but counts some expenses twice. How do we make the number traceable?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#analytics">Data and analytics</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-11-04">4 November 2026</time></span></p><h1>Data Warehouse: Why Analytics Should Not Compete With the Production System</h1><p class="article-summary">Labour, parts and site visits live in different systems. The cost report looks complete but counts some expenses twice. How do we make the number traceable?</p></div></header>
       <article class="article-content">
 <p>A service director wants the true cost of a field repair. Work orders live in one system, spare parts in another and technicians' time in a third. Analysts join the tables and get a total. The problem appears later: a job with two visits and three material lines has multiplied some of its costs.</p>
 <p>A data warehouse can help, but merely creating a separate database will not repair a wrong number. It gives the company a place to combine and verify information without forcing production systems to serve heavy reports. People still have to agree on what counts as a cost of a job.</p>
@@ -56,8 +56,9 @@
 <p>Take a few normal and difficult jobs: a return visit, a moved part, a cancellation and work completed across month-end. Reconstruct their costs from source records. Compare them with the warehouse and determine whether differences follow an agreed rule or an accidental join.</p>
 <p>Then inspect the broader reconciliation. Track not only loaded row counts but missing keys, duplicates, source lag and changes to historical periods. If a total stops matching, the responsible team should be able to find the specific work and replay the transformation without manually rewriting an unexplained figure.</p>
 <p>A warehouse pays off not merely when a dashboard opens quickly, but when a manager can use its number and, if challenged, follow it back to the actual business operations that produced it.</p>
+<p class="series-back">Related reading · <a href="/en/articles/oltp-vs-olap-business.html">OLTP vs OLAP: Why Operational Systems and Analytics Want Different Data Architecture</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

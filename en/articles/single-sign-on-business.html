@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/single-sign-on-business.html">RU</a><a href="single-sign-on-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#security">Security</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-10-31">31 October 2026</time></span></p><h1>Single Sign-On: Why One Login Is Better Than Ten Independent Passwords</h1><p class="article-summary">A successful login does not complete the migration. Existing accounts, changing permissions, active sessions and provider failures all need their own treatment.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#security">Security</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-10-31">31 October 2026</time></span></p><h1>Single Sign-On: Why One Login Is Better Than Ten Independent Passwords</h1><p class="article-summary">A successful login does not complete the migration. Existing accounts, changing permissions, active sessions and provider failures all need their own treatment.</p></div></header>
       <article class="article-content">
 <p>After single sign-on is enabled, an employee opens the travel-expenses system and finds an empty history. The old reports still exist: the application has simply created another profile. The login demonstration passed, but the employee now has to establish that the previous account belongs to them too.</p>
 <p>Single Sign-On makes moving between applications easier by reusing a trusted authentication result. The project extends beyond a new button. Existing accounts must be linked, correct permissions preserved, and changes of role or employment translated into actual application access.</p>
@@ -63,8 +63,9 @@
 <h2>Connect a few applications completely</h2>
 <p>Choose a pilot with different applications: a modern one, one with historical accounts and an external service. Walk through an ordinary working day, an email change, a transfer and offboarding with sessions still open. Check both the interface and other client paths actually used.</p>
 <p>The cost includes integration, licences, maintenance and remaining manual tasks. An existing provider's service may be sufficient; building a separate identity platform is not mandatory. For every application, establish a revocation time, a permissions-change process and an exception owner. Then “one sign-in” describes usable access under control rather than an identical page in front of several unrelated account problems.</p>
+<p class="series-back">Related reading · <a href="/en/articles/oauth-access-business.html">OAuth 2.0: Why Partners Should Not Get Your System Password</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

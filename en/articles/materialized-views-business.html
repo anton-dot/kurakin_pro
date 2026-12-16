@@ -23,16 +23,16 @@
 </head>
 <body data-page="article" data-lang="en">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+<header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/materialized-views-business.html">RU</a><a href="materialized-views-business.html" aria-current="page">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#data">Data and databases</a><p class="article-kicker"><span>5 min read</span> · <span>Published <time datetime="2026-08-12">12 August 2026</time></span> · <span>Updated <time datetime="2026-10-28">28 October 2026</time></span></p><h1>Materialized Views: When Precomputing the Answer Is Better Than Recalculating It Every Time</h1><p class="article-summary">A fast report is useful only when its data is understood. Precomputation, late corrections and what the product should do when refresh stops.</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#data">Data and databases</a><p class="article-kicker"><span>5 min read</span> · <span>Published <time datetime="2026-08-12">12 August 2026</time></span> · <span>Updated <time datetime="2026-10-28">28 October 2026</time></span></p><h1>Materialized Views: When Precomputing the Answer Is Better Than Recalculating It Every Time</h1><p class="article-summary">A fast report is useful only when its data is understood. Precomputation, late corrections and what the product should do when refresh stops.</p></div></header>
 <article class="article-content">
 <p>The sales report is opened at every management meeting, and each time the database joins purchases, refunds, categories and business units from scratch. A minute later, another manager opens the same summary and the work starts again. If the result barely changed between those reads, much of the computation serves repeated presentation rather than a new question.</p>
 <p>A materialized view stores a query's result. The application reads prepared data instead of rebuilding the report on demand. That can be valuable, but somebody now has to maintain the result and make clear which information it represents.</p>
@@ -64,5 +64,5 @@
 <p>The decision has a practical boundary. Frequent reads, a reasonably stable shape and a defined tolerance for delay can make precomputation worthwhile. For mostly unique requests or work requiring current information without lag, compare maintenance costs with other options, from query improvements to a separate <a href="data-warehouse-business.html">analytics store</a>. Speeding up one screen should not quietly create another reporting system that nobody owns.</p>
 <aside class="article-source"><p>Implementation references: PostgreSQL's <a href="https://www.postgresql.org/docs/18/rules-materializedviews.html" target="_blank" rel="noopener noreferrer">materialized views</a> and <a href="https://www.postgresql.org/docs/18/sql-refreshmaterializedview.html" target="_blank" rel="noopener noreferrer">REFRESH CONCURRENTLY requirements</a>; SQL Server's <a href="https://learn.microsoft.com/en-us/sql/relational-databases/views/create-indexed-views?view=sql-server-ver17" target="_blank" rel="noopener noreferrer">indexed views</a>; and the <a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view" target="_blank" rel="noopener noreferrer">Azure Architecture Center pattern</a>.</p></aside>
 </article></main>
-<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body></html>

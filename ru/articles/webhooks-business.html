@@ -23,16 +23,16 @@
   </head>
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
-    <header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="webhooks-business.html" aria-current="page">RU</a><a href="../../en/articles/webhooks-business.html">EN</a></div></header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#api">API и интеграции</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Webhooks: партнёр сообщил об изменении — можно ли ему верить?</h1><p class="article-summary">Внешний сервис сообщает, что оплата прошла. Почему получить вебхук ещё не значит безопасно завершить заказ?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#api">API и интеграции</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Webhooks: партнёр сообщил об изменении — можно ли ему верить?</h1><p class="article-summary">Внешний сервис сообщает, что оплата прошла. Почему получить вебхук ещё не значит безопасно завершить заказ?</p></div></header>
       <article class="article-content">
 <p>Платёжный провайдер отправил уведомление об успешной оплате. Компания может сразу обновить заказ, отправить чек и передать его на сборку. Но что произойдёт, если уведомление придёт дважды? Если злоумышленник отправит похожий запрос? Если получатель окажется недоступен?</p>
 <p>Webhook — способ сообщать об изменении, не заставляя партнёра постоянно спрашивать API, произошло ли что-нибудь новое. Идея простая. Реализация становится серьёзной, когда на таком сообщении начинают держаться деньги и клиентские обещания.</p>
@@ -49,8 +49,9 @@
 <p>Важен контроль не только успешных HTTP-ответов, но и завершения бизнес-сценария. Если оплата принята, а заказ не получил корректный статус, мониторинг должен обнаружить расхождение и позволить восстановить его по авторитетному источнику.</p>
 <p>Для редкого изменения, которое легко узнать обычным запросом, собственная инфраструктура вебхуков может быть избыточной. Но для интеграции с высокой ценой задержки или большим числом событий она способна окупиться.</p>
 <p><strong>Webhook сокращает путь от события до реакции. Он не отменяет проверку подлинности, защиту от дублей и ответственность за итоговое состояние заказа.</strong></p>
+<p class="series-back">По теме · <a href="/ru/articles/idempotency-business.html">Idempotency: повторили запрос — не повторяйте платёж</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

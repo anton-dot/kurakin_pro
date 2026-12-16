@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="rate-limiting-business.html" aria-current="page">RU</a><a href="../../en/articles/rate-limiting-business.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#api">API и интеграции</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Rate Limiting: как отказать одному запросу и сохранить сервис остальным</h1><p class="article-summary">Один клиент отправил слишком много запросов. Когда ограничение защищает всех остальных, а когда ломает обещания платящему партнёру?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#api">API и интеграции</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Rate Limiting: как отказать одному запросу и сохранить сервис остальным</h1><p class="article-summary">Один клиент отправил слишком много запросов. Когда ограничение защищает всех остальных, а когда ломает обещания платящему партнёру?</p></div></header>
       <article class="article-content">
 <p>У партнёра сломался цикл повторов, и его интеграция начала отправлять запросы без остановки. С точки зрения сервера запросы выглядят настоящими. Если обслужить их все, остальные клиенты могут получить медленный сервис или недоступность именно тогда, когда пытаются работать.</p>
 <p>Rate Limiting позволяет остановить часть нагрузки до того, как один потребитель использует общие ресурсы. Но лимит — не просто техническая защита. Для клиентов он становится частью правил продукта.</p>
@@ -53,8 +53,9 @@
 <p>Я бы начал с вопроса: что именно страдает от слишком активного потребителя и сколько ресурсов занимает каждый тип операции? Затем согласовал бы правила с продуктом: общие, тарифные, партнёрские, временные исключения для легитимных пиков.</p>
 <p>Метрика успеха — не количество ответов 429, а качество сервиса для остальных и понятность ограничений для того, кто в них упёрся.</p>
 <p><strong>Rate Limiting полезен, если компания умеет сказать «сейчас слишком много» одному клиенту, не нарушая обещаний всем остальным.</strong></p>
+<p class="series-back">По теме · <a href="/ru/articles/backpressure-business.html">Backpressure: почему система должна уметь замедлять поток, а не только обрабатывать быстрее</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

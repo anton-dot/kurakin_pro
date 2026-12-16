@@ -23,16 +23,16 @@
 </head>
 <body data-page="article" data-lang="en">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+<header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/timeouts-deadlines-business.html">RU</a><a href="timeouts-deadlines-business.html" aria-current="page">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#scale">Scaling and reliability</a><p class="article-kicker"><time datetime="2026-08-12">12 August 2026</time><span aria-hidden="true">·</span><span>Updated <time datetime="2026-10-28">28 October 2026</time></span><span aria-hidden="true">·</span><span>4 min read</span></p><h1>Timeouts and Deadlines: Why a Service Should Never Wait Forever</h1><p class="article-summary">The screen stopped waiting, but the server may still be working. Set deadlines for the complete journey and handle cancellation and unknown outcomes explicitly.</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#scale">Scaling and reliability</a><p class="article-kicker"><time datetime="2026-08-12">12 August 2026</time><span aria-hidden="true">·</span><span>Updated <time datetime="2026-10-28">28 October 2026</time></span><span aria-hidden="true">·</span><span>4 min read</span></p><h1>Timeouts and Deadlines: Why a Service Should Never Wait Forever</h1><p class="article-summary">The screen stopped waiting, but the server may still be working. Set deadlines for the complete journey and handle cancellation and unknown outcomes explicitly.</p></div></header>
 <article class="article-content">
 <p>The delivery-rate service is slow, and checkout keeps waiting. The server is running and reports few errors. Customers see a spinner while new requests occupy connections and memory before earlier ones have finished. Everything is technically alive; very little is usable.</p>
 <p>A timeout limits waiting. The product also needs a limit for the complete journey, an outcome when it expires and a policy for work whose caller has left.</p>
@@ -67,6 +67,6 @@
 <aside class="article-source" aria-label="Technical references"><p>Technical references: gRPC guides to <a href="https://grpc.io/docs/guides/deadlines/" target="_blank" rel="noopener noreferrer">deadlines</a> and <a href="https://grpc.io/docs/guides/cancellation/" target="_blank" rel="noopener noreferrer">cancellation</a>, and <a href="https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/" target="_blank" rel="noopener noreferrer">timeout selection in the AWS Builders’ Library</a>.</p></aside>
 </article>
 </main>
-<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body>
 </html>

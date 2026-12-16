@@ -12,15 +12,15 @@
 <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/styles.css">
 </head>
 <body data-page="article" data-lang="en"><a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+<header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/message-ordering-business.html">RU</a><a href="message-ordering-business.html" aria-current="page">EN</a></div></header>
-<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">Events and messaging</a><p class="article-kicker"><span>2 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Message Ordering: What If Cancellation Arrives Before Creation?</h1><p class="article-summary">An order was created, then cancelled. The consumer saw the events in reverse. Where ordering matters and what it costs.</p></div></header>
+<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#events">Events and messaging</a><p class="article-kicker"><span>2 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Message Ordering: What If Cancellation Arrives Before Creation?</h1><p class="article-summary">An order was created, then cancelled. The consumer saw the events in reverse. Where ordering matters and what it costs.</p></div></header>
 <article class="article-content">
 <p>An order is created and then cancelled. Both events are published correctly. Yet the shipping system receives the cancellation before the creation event. If it blindly applies events in arrival order, an order that was cancelled may appear active again.</p>
 <p>In distributed systems, event occurrence, publication and processing are distinct moments. The order that seems obvious to a human is therefore something the architecture must define and protect.</p>
@@ -36,4 +36,5 @@
 <h2>Start with the business mistake</h2>
 <p>Before requesting strict ordering, I would ask for the bad outcome we are trying to prevent: a cancelled order reactivated, stock released twice or an incorrect account state. Then we can decide whether per-entity order and consumer-side version checks are enough.</p>
 <p><strong>Ordering is not valuable because events ought to look tidy. It is valuable when the wrong sequence changes a real business outcome.</strong></p>
-</article></main><footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer></body></html>
+<p class="series-back">Related reading · <a href="/en/articles/event-partitioning-business.html">Partitioning: How to Process Events in Parallel Without Losing the Order That Matters</a></p>
+</article></main><footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer></body></html>

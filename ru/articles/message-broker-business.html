@@ -23,16 +23,16 @@
   </head>
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
-    <header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="message-broker-business.html" aria-current="page">RU</a><a href="../../en/articles/message-broker-business.html">EN</a></div></header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">События и очереди</a><p class="article-kicker"><span>3 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Message Broker: очередь между системами не отменяет ответственность</h1><p class="article-summary">Отправитель передал сообщение и пошёл дальше. Кто теперь следит, чтобы склад действительно начал собирать заказ?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#events">События и очереди</a><p class="article-kicker"><span>3 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Message Broker: очередь между системами не отменяет ответственность</h1><p class="article-summary">Отправитель передал сообщение и пошёл дальше. Кто теперь следит, чтобы склад действительно начал собирать заказ?</p></div></header>
       <article class="article-content">
 <p>Система заказов отдала сообщение в брокер и получила подтверждение. Звучит как успех. Но склад ещё не создал задачу на сборку, а в службе поддержки клиент уже спрашивает, где его покупка. Подтверждение приёма сообщения не равно выполненному бизнес-действию.</p>
 <p>Message Broker нужен там, где отправитель и получатель должны работать с разной скоростью или быть временно недоступны друг другу. Он уменьшает прямую связанность, но не делает весь процесс автоматом надёжным.</p>
@@ -52,6 +52,6 @@
 <p><strong>Брокер оправдан, когда разрыв по времени и нагрузке между системами действительно мешает продукту. Он переносит ответственность за завершение работы, но не отменяет её.</strong></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

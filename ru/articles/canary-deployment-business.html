@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="canary-deployment-business.html" aria-current="page">RU</a><a href="../../en/articles/canary-deployment-business.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#cloud">Cloud и инфраструктура</a><p class="article-kicker"><time datetime="2026-08-12">12 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-29">29 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>Canary Deployment: зачем выпускать новую версию сначала на небольшую часть трафика</h1><p class="article-summary">Небольшая группа без ошибок ещё не доказывает безопасность версии. Важно, какие сценарии она прошла, что измерили и не затронула ли общие данные.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#cloud">Cloud и инфраструктура</a><p class="article-kicker"><time datetime="2026-08-12">12 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-29">29 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>Canary Deployment: зачем выпускать новую версию сначала на небольшую часть трафика</h1><p class="article-summary">Небольшая группа без ошибок ещё не доказывает безопасность версии. Важно, какие сценарии она прошла, что измерили и не затронула ли общие данные.</p></div></header>
       <article class="article-content">
 <p>Новую версию системы назначения выездов включили для небольшой группы. Ошибок нет, среднее время ответа хорошее. Решили продолжать выпуск. Позже обнаружили, что новая логика не учитывает одно ограничение рабочего графика. В первой группе просто не оказалось ни одного сотрудника с таким расписанием.</p>
 <p>Canary Deployment даёт возможность оценить изменение на ограниченной части реальной работы до полного выпуска. Но малая аудитория сама по себе ничего не проверяет. Нужно понимать, какую работу новая версия уже выполнила, с чем её сравнили и какое ухудшение команда успеет заметить.</p>
@@ -66,6 +66,6 @@
 <p>В системе назначения выездов решение о полном выпуске стоит принимать после проверки нужных типов расписания и завершённых назначений. Тогда при словах «первая группа прошла» понятно, что именно прошло, а не просто сколько минут никто не позвонил в поддержку.</p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

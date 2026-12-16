@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="grpc-business.html" aria-current="page">RU</a><a href="../../en/articles/grpc-business.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#api">API и интеграции</a><p class="article-kicker"><span>3 мин чтения</span> · <time datetime="2026-10-25">Обновлено 25 октября 2026</time></p><h1>gRPC: строгий контракт не спасёт от плохой интеграции</h1><p class="article-summary">Сервисы перестали понимать друг друга после очередного релиза. Поможет ли gRPC или проблему всё равно придётся решать договорённостями команд?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#api">API и интеграции</a><p class="article-kicker"><span>3 мин чтения</span> · <time datetime="2026-10-25">Обновлено 25 октября 2026</time></p><h1>gRPC: строгий контракт не спасёт от плохой интеграции</h1><p class="article-summary">Сервисы перестали понимать друг друга после очередного релиза. Поможет ли gRPC или проблему всё равно придётся решать договорённостями команд?</p></div></header>
       <article class="article-content">
 <p>Один сервис передаёт статус заказа, другой его принимает. Поле переименовали, тип уточнили, тесты по отдельности прошли. После релиза склад перестал понимать часть сообщений. На архитектурной встрече появляется предложение: перейти на gRPC, чтобы контракты больше не ломались.</p>
 <p>Идея выглядит разумно. gRPC позволяет заранее описать методы и сообщения, часто с помощью Protocol Buffers, и сгенерировать типизированные интерфейсы для клиентов и серверов. Только типизация не означает, что все участники всегда будут совместимы.</p>
@@ -61,6 +61,6 @@
 <p><strong>gRPC полезен там, где явные внутренние контракты и особенности обмена действительно уменьшают стоимость изменений. Но он не избавляет команды от ответственности за совместимость, ошибки сети и результат операции.</strong></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

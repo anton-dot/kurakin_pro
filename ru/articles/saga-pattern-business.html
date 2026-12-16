@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="saga-pattern-business.html" aria-current="page">RU</a><a href="../../en/articles/saga-pattern-business.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">События и очереди</a><p class="article-kicker"><span>4 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-10-23">23 октября 2026</time></span></p><h1>Saga: почему отмена заказа сложнее отката транзакции</h1><p class="article-summary">Заказ оплачен, а доставка сорвалась. Разбираемся, почему несколько систем нельзя откатить как одну базу и кто отвечает за компенсации.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#events">События и очереди</a><p class="article-kicker"><span>4 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-10-23">23 октября 2026</time></span></p><h1>Saga: почему отмена заказа сложнее отката транзакции</h1><p class="article-summary">Заказ оплачен, а доставка сорвалась. Разбираемся, почему несколько систем нельзя откатить как одну базу и кто отвечает за компенсации.</p></div></header>
       <article class="article-content">
 <p>Покупатель оплатил заказ, склад подтвердил резерв, а доставка так и не оформилась. С точки зрения клиента операция одна: он нажал «Оформить». Для компании это уже несколько самостоятельных действий, и часть из них необратима простым нажатием «отменить».</p>
 <p>Такой разрыв возникает, когда заказ, остатки, платежи и логистика работают в отдельных системах. Saga — способ провести один бизнес-процесс через эти границы, заранее предусмотрев не только успешный результат, но и остановку посередине.</p>
@@ -69,8 +69,9 @@
 <p>Saga имеет смысл, когда независимые системы уже оправданы, а бизнес-процесс обязан пересекать их границы. Но прежде чем внедрять её, я бы попросил команду показать не только путь успешного заказа, а три другие истории: что произойдёт при отказе, при неизвестном результате и при неудачной компенсации.</p>
 <p><strong>Ценность Saga не в том, что она делает распределённую систему похожей на одну транзакцию. Она заставляет компанию заранее решить, что делать с заказом, который не удалось довести до конца.</strong></p>
 <p>Техническое описание подхода и его ограничений можно найти в <a href="https://microservices.io/patterns/data/saga.html" target="_blank" rel="noopener noreferrer">описании паттерна Saga</a>.</p>
+<p class="series-back">По теме · <a href="/ru/articles/outbox-pattern-business.html">Transactional Outbox: заказ записан, а событие потерялось</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

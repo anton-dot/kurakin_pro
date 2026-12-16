@@ -23,15 +23,15 @@
 </head>
 <body data-page="article" data-lang="ru">
 <a class="skip-link" href="#main">Перейти к содержанию</a>
-<header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+<header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="parallel-run-migration.html" aria-current="page">RU</a><a href="../../en/articles/parallel-run-migration.html">EN</a></div></header>
-<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#legacy">Legacy и миграции</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>4 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-11-04">4 ноября 2026</time></span></p><h1>Parallel Run: как сравнить две системы и не выполнить платёж дважды</h1><p class="article-summary">Новый расчёт комиссий совпадает со старым в большинстве проверок. А что произошло с операциями, для которых сравнения вообще не получилось? Сначала разберём их.</p></div></header>
+<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#legacy">Legacy и миграции</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>4 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-11-04">4 ноября 2026</time></span></p><h1>Parallel Run: как сравнить две системы и не выполнить платёж дважды</h1><p class="article-summary">Новый расчёт комиссий совпадает со старым в большинстве проверок. А что произошло с операциями, для которых сравнения вообще не получилось? Сначала разберём их.</p></div></header>
 <article class="article-content">
 <p>Финансовая команда меняет систему расчёта партнёрских комиссий. Новый движок быстрее и легче сопровождать. В тестах он даёт почти те же суммы, что и прежний. Но в старой программе остались особые договоры, исключения по датам и правила округления, о которых помнят немногие.</p>
 <p>Отправлять реальные выплаты в новую систему сразу рискованно. Parallel Run позволяет какое-то время проводить сопоставимые расчёты двумя реализациями, наблюдать различия и принимать решение о переключении на основании фактов. Важно не превратить сравнение в двойную выплату или ложное ощущение уверенности.</p>
@@ -55,6 +55,7 @@
 <p>До переключения нужно согласовать допустимые различия, отсутствие необъяснённых критичных случаев, судьбу незавершённых операций и способ контроля реальных выплат. После переключения новая система впервые получает право выполнять действие, поэтому проверяется и цепочка полномочий, и идемпотентность отправки. Теневое совпадение сумм ничего не доказывает о безопасной выплате.</p>
 <p>Возврат к прежнему движку возможен не всегда: новый мог уже создать расчётное состояние или обязательство, которое старый не понимает. Для таких случаев заранее определяют исправление вперёд и ручное разбирательство. У <a href="https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/" target="_blank" rel="noopener noreferrer">Amazon Builders’ Library</a> отдельно разобрано, почему совместимость данных ограничивает безопасный rollback.</p>
 <p>Завершённым Parallel Run станет не отчёт с красивым процентом совпадения, а проверенный переход: новая система считает и выплачивает корректно, пропуски учтены, причину расхождения можно восстановить, а старую возможность вывели из исполнения. До этого обе реализации остаются затратой, которую компания оплачивает ради снижения риска.</p>
+<p class="series-back">По теме · <a href="/ru/articles/expand-contract-migration.html">Expand–Contract: как поменять данные, пока старый код ещё работает</a></p>
 </article></main>
-<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
 </body></html>

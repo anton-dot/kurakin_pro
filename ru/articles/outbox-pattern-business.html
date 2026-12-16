@@ -23,16 +23,16 @@
   </head>
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
-    <header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="outbox-pattern-business.html" aria-current="page">RU</a><a href="../../en/articles/outbox-pattern-business.html">EN</a></div></header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">События и очереди</a><p class="article-kicker"><span>3 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Transactional Outbox: заказ записан, а событие потерялось</h1><p class="article-summary">Система приняла заказ, но склад о нём не узнал. Проблема двух записей, которую легко не заметить на схеме и дорого обнаружить в эксплуатации.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#events">События и очереди</a><p class="article-kicker"><span>3 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Transactional Outbox: заказ записан, а событие потерялось</h1><p class="article-summary">Система приняла заказ, но склад о нём не узнал. Проблема двух записей, которую легко не заметить на схеме и дорого обнаружить в эксплуатации.</p></div></header>
       <article class="article-content">
 <p>Покупатель оформил заказ, получил подтверждение, а склад так и не увидел задачу на сборку. Сервис заказов исправен, его база сохранила данные. Сообщение о заказе не дошло до остальных систем. Такой случай неприятен именно тем, что каждая сторона может показывать зелёные индикаторы.</p>
 <p>Причина часто скрыта в двух отдельных действиях: сохранить заказ и опубликовать событие. Между ними есть момент, когда приложение может упасть. Transactional Outbox нужен, чтобы этот небольшой технический промежуток не превращался в потерянное обязательство перед клиентом.</p>
@@ -55,8 +55,9 @@
 <p>Outbox стоит внедрять там, где между записью бизнес-факта и отправкой сообщения есть опасное окно отказа, а потеря уведомления приводит к реальной ошибке процесса.</p>
 <p><strong>Outbox защищает от потерянного сообщения, но не освобождает от повторов и операционного контроля. «Отправлено надёжно» — это ещё не «обработано ровно один раз».</strong></p>
 <p>Технические варианты и ограничения описаны в <a href="https://microservices.io/patterns/data/transactional-outbox.html" target="_blank" rel="noopener noreferrer">паттерне Transactional Outbox</a> и <a href="https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html" target="_blank" rel="noopener noreferrer">AWS Prescriptive Guidance</a>.</p>
+<p class="series-back">По теме · <a href="/ru/articles/transactional-inbox-business.html">Transactional Inbox: событие пришло дважды, действие должно остаться одним</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

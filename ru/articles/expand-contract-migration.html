@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="expand-contract-migration.html" aria-current="page">RU</a><a href="../../en/articles/expand-contract-migration.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#legacy">Legacy и миграции</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>4 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-11-04">4 ноября 2026</time></span></p><h1>Expand–Contract: как поменять данные, пока старый код ещё работает</h1><p class="article-summary">Прежнее поле допускало только «да» и «нет». Новые правила требуют различать проверку, приостановку и отказ. Как перейти без потери данных и поломки старых приложений?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#legacy">Legacy и миграции</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>4 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-11-04">4 ноября 2026</time></span></p><h1>Expand–Contract: как поменять данные, пока старый код ещё работает</h1><p class="article-summary">Прежнее поле допускало только «да» и «нет». Новые правила требуют различать проверку, приостановку и отказ. Как перейти без потери данных и поломки старых приложений?</p></div></header>
       <article class="article-content">
 <p>Компания меняет порядок допуска поставщиков. Раньше в системе было одно поле: поставщик одобрен или нет. Теперь требуется различать заявку на проверке, действующий допуск, временную приостановку и окончательный отказ. Новая схема точнее отражает работу. Проблема в том, что старые приложения ещё читают прежнее «да/нет» и продолжают его менять.</p>
 <p>Переименовать столбец при таком переходе проще всего на схеме. В действующей системе это может одновременно сломать старый экран, ночную выгрузку и отложенное задание. Expand–Contract позволяет изменить данные по этапам, не требуя мгновенного обновления всех потребителей. Но его самая сложная часть — не добавление нового поля, а период, когда живут два представления одного решения.</p>
@@ -60,8 +60,9 @@
 <h2>Contract: убрать старое, когда для него действительно не осталось работы</h2>
 <p>Последний этап — удалить чтение, запись, переходные преобразования и затем прежнее поле. До этого нужно подтвердить окончание переноса, отсутствие старых потребителей и наличие способа восстановить некорректно переведённые записи. Держать оба формата бессрочно тоже не бесплатно: каждое новое правило придётся объяснять двум поколениям программ.</p>
 <p>Для допуска поставщиков результат перехода проверяется просто: новый статус однозначен, старый клиент не может ошибочно разрешить закупку, история не потеряна, а ночные задания больше не записывают прежнее поле. Если этого пока нельзя подтвердить, этап Contract ещё рано объявлять завершённым.</p>
+<p class="series-back">По теме · <a href="/ru/articles/backward-compatibility-business.html">Backward Compatibility: новый код должен пережить старых клиентов</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

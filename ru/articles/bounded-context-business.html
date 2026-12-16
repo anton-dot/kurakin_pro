@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="bounded-context-business.html" aria-current="page">RU</a><a href="../../en/articles/bounded-context-business.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#domain">Домены и команды</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>5 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-10-31">31 октября 2026</time></span></p><h1>Bounded Context: почему границы бизнеса должны появляться в архитектуре</h1><p class="article-summary">Для продаж клиент заблокирован, а оплаченная услуга должна продолжать работать. Как разделить модели, сохранив понятные правила на их стыках?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#domain">Домены и команды</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>5 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-10-31">31 октября 2026</time></span></p><h1>Bounded Context: почему границы бизнеса должны появляться в архитектуре</h1><p class="article-summary">Для продаж клиент заблокирован, а оплаченная услуга должна продолжать работать. Как разделить модели, сохранив понятные правила на их стыках?</p></div></header>
       <article class="article-content">
 <p>На совещании договорились: заблокированному клиенту нельзя создавать заказ. Продажи понимают блокировку как запрет новых сделок из-за задолженности. Поддержка — как отключение пользователя за нарушение правил. В общей карточке клиента есть одно поле blocked. Пока стороны обсуждают обычные случаи, разницу легко не заметить. Потом финансовая блокировка неожиданно закрывает доступ к уже оплаченному продукту.</p>
 <p>Здесь нужен не ещё один универсальный статус, а уточнение моделей. Bounded Context — граница, внутри которой термины и правила согласованы. За её пределами тот же человек или организация могут участвовать в другой модели. Различия надо переводить осмысленно, а не прятать в общем объекте с постоянно растущим набором исключений.</p>
@@ -66,6 +66,6 @@
 <p>Практический результат обсуждения — определения спорных терминов, владельцы фактов и договорённости о переходах между ними. Для нашего клиента должно стать понятно, кто ограничил новую сделку, почему уже оплаченная услуга остаётся доступной и какой факт снимет запрет. После этого техническую форму разделения выбирать значительно проще.</p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

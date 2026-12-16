@@ -23,16 +23,16 @@
 </head>
 <body data-page="article" data-lang="ru">
 <a class="skip-link" href="#main">Перейти к содержанию</a>
-<header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+<header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="bulkhead-business.html" aria-current="page">RU</a><a href="../../en/articles/bulkhead-business.html">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#scale">Масштабирование и надёжность</a><p class="article-kicker"><time datetime="2026-08-12">12 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-28">28 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>Bulkhead: почему одна перегруженная функция не должна съедать ресурсы всего продукта</h1><p class="article-summary">Годовая выгрузка не должна лишать сотрудников доступа к обычным заявкам. Разбираемся, где заканчивается защита отдельных пулов и как проверить её под нагрузкой.</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#scale">Масштабирование и надёжность</a><p class="article-kicker"><time datetime="2026-08-12">12 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-28">28 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>Bulkhead: почему одна перегруженная функция не должна съедать ресурсы всего продукта</h1><p class="article-summary">Годовая выгрузка не должна лишать сотрудников доступа к обычным заявкам. Разбираемся, где заканчивается защита отдельных пулов и как проверить её под нагрузкой.</p></div></header>
 <article class="article-content">
 <p>В сервисной компании запустили годовую выгрузку обращений. Она ещё работает, а сотрудники уже не могут открыть обычную заявку. Код карточки никто не менял. Просто выгрузка заняла те же подключения к базе и обработчики, которыми пользуется весь кабинет.</p>
 <p>Можно добавить экземпляры приложения, но это не обязательно поможет. Если каждый новый экземпляр отправляет ещё больше работы в ту же базу, конкуренция за ограниченный ресурс только усилится. Сначала нужно понять, что именно следует сохранить доступным и какой соседний поток способен этому помешать.</p>
@@ -71,6 +71,6 @@
 <aside class="article-source" aria-label="Технические источники"><p>Основа подхода: <a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead" target="_blank" rel="noopener noreferrer">Bulkhead Pattern в Azure Architecture Center</a>. О пределах нагрузки, стоимости разных запросов и клиентских квотах — <a href="https://sre.google/sre-book/handling-overload/" target="_blank" rel="noopener noreferrer">Handling Overload в Google SRE</a>.</p></aside>
 </article>
 </main>
-<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
 </body>
 </html>

@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/event-driven-business.html">RU</a><a href="event-driven-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">Events and messaging</a><p class="article-kicker"><span>4 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Event-Driven Architecture: An Event Happened. Who Owns the Outcome?</h1><p class="article-summary">An order is confirmed and several systems react. But what if a message is delayed, duplicated or never processed? The value and hidden cost of event-driven systems.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#events">Events and messaging</a><p class="article-kicker"><span>4 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Event-Driven Architecture: An Event Happened. Who Owns the Outcome?</h1><p class="article-summary">An order is confirmed and several systems react. But what if a message is delayed, duplicated or never processed? The value and hidden cost of event-driven systems.</p></div></header>
       <article class="article-content">
 <p>An order is confirmed. The warehouse should start picking, the customer should receive a notification, and analytics should record the sale. It looks like one flow. But should the order service know every participant by name and wait for them all to reply?</p>
 <p>Event-driven architecture offers a different arrangement: the source announces a fact, and other systems react according to their own rules. That reduces direct dependencies. It also removes the comforting illusion that one synchronous call controls everything that follows.</p>
@@ -64,6 +64,6 @@
 <p>The <a href="https://microservices.io/patterns/data/transactional-outbox.html" target="_blank" rel="noopener noreferrer">Transactional Outbox reference</a> describes one important failure mode; the chosen broker's documentation defines its actual delivery guarantees.</p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

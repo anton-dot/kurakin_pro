@@ -12,15 +12,15 @@
 <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/styles.css">
 </head>
 <body data-page="article" data-lang="en"><a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+<header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/acid-transactions-business.html">RU</a><a href="acid-transactions-business.html" aria-current="page">EN</a></div></header>
-<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#data">Data and databases</a><p class="article-kicker"><span>5 min read</span> · <span>Published <time datetime="2026-08-12">12 August 2026</time></span> · <span>Updated <time datetime="2026-10-28">28 October 2026</time></span></p><h1>ACID Transactions: Where the Business Needs Strong Data Integrity</h1><p class="article-summary">What a transaction protects, why commit is not the same as a client acknowledgement, and where one database’s guarantees end.</p></div></header>
+<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#data">Data and databases</a><p class="article-kicker"><span>5 min read</span> · <span>Published <time datetime="2026-08-12">12 August 2026</time></span> · <span>Updated <time datetime="2026-10-28">28 October 2026</time></span></p><h1>ACID Transactions: Where the Business Needs Strong Data Integrity</h1><p class="article-summary">What a transaction protects, why commit is not the same as a client acknowledgement, and where one database’s guarantees end.</p></div></header>
 <article class="article-content">
 <p>“We put everything in a transaction” is a useful answer about reliability, but it leaves something important unspecified. What counts as everything? Database updates, a request to a payment provider, or the email the customer has already received? The boundary determines which failures the system can undo and which require somebody to repair the business process.</p>
 <p>ACID stands for atomicity, consistency, isolation and durability. For an executive, the useful starting point is the promise being made: which changes must succeed as one operation, and does the implementation cover all of them?</p>
@@ -50,4 +50,4 @@
 <p>Distributed transactions exist, but they require participating systems, an agreed protocol and deliberate failure handling. Wrapping several HTTP calls between BEGIN and COMMIT does not create one. If independent participants have already taken action, recovery may involve <a href="saga-pattern-business.html">compensating operations</a>. A refund or correction does not provide the same all-or-nothing boundary as a local transaction.</p>
 <p>Acceptance testing should distinguish three cases: stop the process before commit, lose the response after commit, and run two competing instructions against the same allowance. Each needs different evidence. The first should leave no half-transfer, the second should not create another transfer, and the third should preserve the budget rule. Those are concrete behaviours the company can inspect and promise.</p>
 <aside class="article-source"><p>Technical references: PostgreSQL documentation on <a href="https://www.postgresql.org/docs/18/tutorial-transactions.html" target="_blank" rel="noopener noreferrer">transactions</a>, <a href="https://www.postgresql.org/docs/18/wal-async-commit.html" target="_blank" rel="noopener noreferrer">asynchronous commit</a> and <a href="https://www.postgresql.org/docs/18/mvcc-serialization-failure-handling.html" target="_blank" rel="noopener noreferrer">serialization-failure retries</a>. The budget-transfer scenario is illustrative.</p></aside>
-</article></main><footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer></body></html>
+</article></main><footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer></body></html>

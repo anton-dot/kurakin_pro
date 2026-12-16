@@ -23,15 +23,15 @@
   </head>
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
-    <header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="eventual-consistency-business.html" aria-current="page">RU</a><a href="../../en/articles/eventual-consistency-business.html">EN</a></div></header>
-    <main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">События и очереди</a><p class="article-kicker"><span>3 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Eventual Consistency: когда данные могут отставать, а когда — нет</h1><p class="article-summary">Заказ подтвердили, а счётчик ещё не изменился. Где это нормально, где опасно и как согласовать задержки данных с обещаниями продукта.</p></div></header>
+    <main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#events">События и очереди</a><p class="article-kicker"><span>3 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Eventual Consistency: когда данные могут отставать, а когда — нет</h1><p class="article-summary">Заказ подтвердили, а счётчик ещё не изменился. Где это нормально, где опасно и как согласовать задержки данных с обещаниями продукта.</p></div></header>
       <article class="article-content">
 <p>Покупатель оформил заказ, получил подтверждение, а счётчик заказов в личном кабинете ещё не обновился. Через несколько секунд всё стало правильно. Технически ничего не сломалось. Но если речь не о счётчике, а об остатке денег на счёте, такая же задержка уже может привести к неприятным последствиям.</p>
 <p>В этом и смысл eventual consistency: разные представления данных могут некоторое время расходиться, а затем приходить к согласованному состоянию. Однако слово «потом» здесь нельзя оставлять без определения. Для бизнеса важны и допустимое время, и то, что пользователь успевает сделать до обновления.</p>
@@ -53,6 +53,6 @@
 <p><strong>Eventual consistency — не разрешение показывать неправильные данные сколько угодно. Это сознательный выбор, где задержка дешевле глобальной координации, а последствия задержки контролируются.</strong></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

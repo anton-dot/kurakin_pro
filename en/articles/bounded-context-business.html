@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/bounded-context-business.html">RU</a><a href="bounded-context-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#domain">Domains and teams</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-10-31">31 October 2026</time></span></p><h1>Bounded Context: How to Draw Useful Business and Architecture Boundaries</h1><p class="article-summary">Sales has blocked new business while a paid-for service must remain available. How can models be separated without losing coherent behaviour between them?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#domain">Domains and teams</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-10-31">31 October 2026</time></span></p><h1>Bounded Context: How to Draw Useful Business and Architecture Boundaries</h1><p class="article-summary">Sales has blocked new business while a paid-for service must remain available. How can models be separated without losing coherent behaviour between them?</p></div></header>
       <article class="article-content">
 <p>A meeting ends with agreement: blocked customers must not create orders. Sales understands a block as a restriction on new business because of unpaid invoices. Support understands it as suspension of a user account. The shared customer record has one field called blocked. The difference stays hidden until a financial restriction unexpectedly removes access to an already paid-for product.</p>
 <p>Another universal status is unlikely to solve that problem. A Bounded Context defines where a model and its language are consistent. Outside that boundary, the same person or organisation may participate in a different model. Those differences need deliberate translation, not a shared object accumulating exceptions.</p>
@@ -66,6 +66,6 @@
 <p>The useful outcome is a set of definitions, fact owners and agreements about transitions. For this customer, it should be clear who blocked new business, why an already paid-for service remains available and which fact lifts the restriction. Choosing the technical form of separation becomes much easier once those questions have answers.</p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

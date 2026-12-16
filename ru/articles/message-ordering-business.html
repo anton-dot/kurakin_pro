@@ -12,15 +12,15 @@
 <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/styles.css">
 </head>
 <body data-page="article" data-lang="ru"><a class="skip-link" href="#main">Перейти к содержанию</a>
-<header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+<header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="message-ordering-business.html" aria-current="page">RU</a><a href="../../en/articles/message-ordering-business.html">EN</a></div></header>
-<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">События и очереди</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Message Ordering: почему отмена заказа может прийти раньше создания</h1><p class="article-summary">Заказ сначала создали, потом отменили. Получатель увидел события наоборот. Где нужна строгая последовательность и сколько она стоит?</p></div></header>
+<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#events">События и очереди</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Message Ordering: почему отмена заказа может прийти раньше создания</h1><p class="article-summary">Заказ сначала создали, потом отменили. Получатель увидел события наоборот. Где нужна строгая последовательность и сколько она стоит?</p></div></header>
 <article class="article-content">
 <p>Заказ создали, а через минуту отменили. Оба события опубликованы корректно. Но система доставки почему-то получила отмену раньше создания. Если обработчик бездумно применит их в порядке прибытия, отменённый заказ рискует снова стать активным.</p>
 <p>В распределённой системе момент возникновения события, публикации и обработки — разные вещи. Поэтому порядок, который человеку кажется естественным, нужно отдельно оговаривать и обеспечивать.</p>
@@ -36,4 +36,5 @@
 <h2>Решение начинается с бизнес-ошибки</h2>
 <p>Прежде чем включать строгий порядок, я бы попросил пример неправильного результата: дважды выдали товар, отменённый заказ снова ожил, неверно посчитали баланс. Затем выяснил, достаточно ли упорядочивания по одному объекту и проверки версий на стороне потребителя.</p>
 <p><strong>Порядок нужен не потому, что события «по идее должны идти подряд». Он нужен там, где нарушение последовательности меняет реальное состояние бизнеса.</strong></p>
-</article></main><footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer></body></html>
+<p class="series-back">По теме · <a href="/ru/articles/event-partitioning-business.html">Partitioning: как обрабатывать события параллельно и не потерять нужный порядок</a></p>
+</article></main><footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer></body></html>

@@ -25,19 +25,19 @@
 <body data-lang="en" data-page="article">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-<a aria-label="Anton Kurakin" class="brand" href="../../index.html"><img alt="" class="brand-logo" height="42" src="../../assets/img/logo-icon.svg" width="42"/><span class="brand-text">Anton Kurakin</span></a>
+<a aria-label="Anton Kurakin" class="brand" href="/"><img alt="" class="brand-logo" height="42" src="../../assets/img/logo-icon.svg" width="42"/><span class="brand-text">Anton Kurakin</span></a>
 <nav aria-label="Main navigation" class="site-nav">
-<a href="../../index.html">Home</a>
+<a href="/">Home</a>
 <a href="../../projects.html">Projects</a>
 <a href="../../experience.html">About</a>
-<a href="index.html">Writing</a>
-<a aria-current="page" href="../architecture/index.html">Architecture</a>
-<a href="../../index.html#contact">Contact</a>
+<a href="/en/articles/">Writing</a>
+<a aria-current="page" href="/en/architecture/">Architecture</a>
+<a href="/#contact">Contact</a>
 </nav>
 <div aria-label="Language selection" class="lang-switcher"><a href="../../ru/articles/etl-vs-elt-business.html">RU</a><a aria-current="page" href="etl-vs-elt-business.html">EN</a></div>
 </header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#analytics">Data and analytics</a><p class="article-kicker"><span><time datetime="2026-08-13">13 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-11-05">5 November 2026</time></span></p><h1>ETL vs ELT: Should Data Be Transformed Before or After Loading?</h1><p class="article-summary">Refunds reconcile in the payment system but not in the retailer’s report. What should happen before loading, and what evidence must remain available for a recalculation?</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#analytics">Data and analytics</a><p class="article-kicker"><span><time datetime="2026-08-13">13 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-11-05">5 November 2026</time></span></p><h1>ETL vs ELT: Should Data Be Transformed Before or After Loading?</h1><p class="article-summary">Refunds reconcile in the payment system but not in the retailer’s report. What should happen before loading, and what evidence must remain available for a recalculation?</p></div></header>
 <article class="article-content"><p>An online retailer asks for the true cost of returns. Sales records the order amount, the payment provider records the refund, and the warehouse records when the goods come back. Combining those tables without agreeing on what each row means produces a polished report and a potentially wrong answer.</p>
 <p>The data team must decide where to clean and combine the information: before loading it into the analytics environment, or after. That is the practical difference between ETL and ELT. It changes the cost of reprocessing, the treatment of sensitive data and whether the original evidence is still available when someone challenges a number.</p>
 <h2>Start with the business question, not the pipeline</h2>
@@ -60,8 +60,9 @@
 <p>ETL uses resources before loading and can reduce the volume of target data. ELT uses the analytical platform's compute and often keeps more history available for new models. Costs include repeated processing, data transfer, query execution, storage and the engineering work needed to maintain these processes. A low price per gigabyte is not a complete comparison.</p>
 <p>There is also portability. A complex transformation implemented entirely in one analytical engine can be expensive to move elsewhere. That dependency may be perfectly reasonable when the benefits are clear; it should simply be part of the decision rather than dismissed as irrelevant because ELT is fashionable.</p>
 <p>For this retailer, run both plausible designs against the same return history. Compare final amounts, time to a trustworthy report, recovery after a failed job, access boundaries and the cost of recalculation. A governed landing zone with ELT may be valuable when many questions are still evolving. A stable, narrowly defined report may be better served by earlier transformation. The winner is the process that produces an explainable number on demand, not the one with the more modern acronym.</p>
+<p class="series-back">Related reading · <a href="/en/articles/data-quality-business.html">Data Quality: Why Bad Data Is an Architecture Problem, Not Only an Analyst Problem</a></p>
 </article>
 </main>
-<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body>
 </html>

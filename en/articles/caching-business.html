@@ -24,21 +24,21 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-        <a href="../index.html">Home</a>
+        <a href="/en/">Home</a>
         <a href="../projects.html">Projects</a>
         <a href="../experience.html">About</a>
-        <a href="index.html">Writing</a>
-        <a href="../architecture/index.html" aria-current="page">Architecture</a>
-        <a href="../index.html#contact">Contact</a>
+        <a href="/en/articles/">Writing</a>
+        <a href="/en/architecture/" aria-current="page">Architecture</a>
+        <a href="/en/#contact">Contact</a>
       </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/caching-business.html">RU</a><a href="caching-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
       <header class="article-hero">
         <div class="article-hero-copy">
-          <a class="article-back-link" href="../architecture/index.html#data">Data and databases</a>
+          <a class="article-back-link" href="/en/architecture/#data">Data and databases</a>
           <p class="article-kicker"><span>4 min read</span><span>·</span><span>Published <time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>Updated <time datetime="2026-10-25">25 October 2026</time></span></p>
           <h1>Caching: Why Making a System Faster Creates a New Problem — Stale Data</h1>
           <p class="article-summary">A fast response is useful only while it is trustworthy. Cache expiry, refresh failures and the load that returns to the database deserve the same attention as latency.</p>
@@ -71,8 +71,9 @@
 <h2>One customer's answer must not become everyone's answer</h2>
 <p>If a price depends on customer, currency or contract, the cache key must distinguish the inputs that change the result. Otherwise one tenant may see another's negotiated terms. Authorisation remains necessary: an appropriate key is not an access-control system.</p>
 <p>Start with one measurable use case. Test normal traffic, a source update, a completely empty cache and an unavailable source. Inspect what the screen says as well as how quickly it loads. Only then extend the approach. Clearing everything without controlling the returning database load is a poor recovery plan, even if it happened to work last time.</p>
-      </article>
+      <p class="series-back">Related reading · <a href="/en/articles/semantic-cache-business.html">Semantic caching when similar questions need different answers</a></p>
+</article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

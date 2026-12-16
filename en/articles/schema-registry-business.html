@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/schema-registry-business.html">RU</a><a href="schema-registry-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">Events and messaging</a><p class="article-kicker"><span>2 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Schema Registry: A Valid Event Shape Can Still Break the Business</h1><p class="article-summary">The field is still called status, but now means something different. Why a schema check cannot guarantee that consumers interpret events correctly.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#events">Events and messaging</a><p class="article-kicker"><span>2 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Schema Registry: A Valid Event Shape Can Still Break the Business</h1><p class="article-summary">The field is still called status, but now means something different. Why a schema check cannot guarantee that consumers interpret events correctly.</p></div></header>
       <article class="article-content">
 <p>The order team renames a field in an event. The change looks harmless: the producer compiles and the business concept seems the same. But analytics and notifications receive a shape they no longer understand. The sending team may not notice the break until someone asks why the reports stopped moving.</p>
 <p>Events remove direct calls, not contracts. Schema Registry helps manage message structures and versions. It is useful infrastructure, but a message that passes schema validation can still carry the wrong business meaning.</p>
@@ -53,8 +53,9 @@
 <p>If a small number of services know all their consumers, contract tests and direct coordination may be enough. Another infrastructure dependency can add more cost than protection.</p>
 <p>As independent teams and consumers multiply, central schema validation can catch many accidental breaking changes before deployment. It still does not prove that the right business process occurred after the message was delivered.</p>
 <p><strong>Schema Registry protects the structure of the agreement. People remain accountable for what the agreement means.</strong></p>
+<p class="series-back">Related reading · <a href="/en/articles/data-contracts-business.html">Data Contracts: Why Data Also Needs Owners and Agreements</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

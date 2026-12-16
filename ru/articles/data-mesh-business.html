@@ -24,16 +24,16 @@
 </head>
 <body data-lang="ru" data-page="article">
 <a class="skip-link" href="#main">Перейти к содержанию</a>
-<header class="site-header"><a aria-label="Антон Куракин" class="brand" href="../../index.html"><img alt="" class="brand-logo" height="42" src="../../assets/img/logo-icon.svg" width="42"/><span class="brand-text">Антон Куракин</span></a><nav aria-label="Основная навигация" class="site-nav">
-<a href="../../index.html">Главная</a>
+<header class="site-header"><a aria-label="Антон Куракин" class="brand" href="/"><img alt="" class="brand-logo" height="42" src="../../assets/img/logo-icon.svg" width="42"/><span class="brand-text">Антон Куракин</span></a><nav aria-label="Основная навигация" class="site-nav">
+<a href="/">Главная</a>
 <a href="../../projects.html">Проекты</a>
 <a href="../../experience.html">О себе</a>
-<a href="index.html">Статьи</a>
-<a aria-current="page" href="../architecture/index.html">Архитектура</a>
-<a href="../../index.html#contact">Контакты</a>
+<a href="/ru/articles/">Статьи</a>
+<a aria-current="page" href="/ru/architecture/">Архитектура</a>
+<a href="/#contact">Контакты</a>
 </nav><div aria-label="Выбор языка" class="lang-switcher"><a aria-current="page" href="data-mesh-business.html">RU</a><a href="../../en/articles/data-mesh-business.html">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#analytics">Данные и аналитика</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>4 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-11-05">5 ноября 2026</time></span></p><h1>Data Mesh: почему данные иногда должны принадлежать бизнес-доменам, а не одной data-команде</h1><p class="article-summary">Логистика и поддержка по-разному понимают «выполненный заказ». Кому принадлежит факт, кто отвечает за общий показатель и зачем доменам общая платформа данных?</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#analytics">Данные и аналитика</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>4 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-11-05">5 ноября 2026</time></span></p><h1>Data Mesh: почему данные иногда должны принадлежать бизнес-доменам, а не одной data-команде</h1><p class="article-summary">Логистика и поддержка по-разному понимают «выполненный заказ». Кому принадлежит факт, кто отвечает за общий показатель и зачем доменам общая платформа данных?</p></div></header>
 <article class="article-content"><p>В отчёте руководства одна команда считает «выполненными заказами» всё, что ушло со склада. Другая — только то, что клиент принял без претензий. Аналитики могут объединить обе таблицы, но не вправе самостоятельно решить, какую трактовку компания должна использовать при расчёте премий.</p>
 <p>Обычно такой спор отправляют в центральную data-команду. Она умеет хранить, преобразовывать и связывать данные, но постепенно становится ответственным переводчиком между всеми подразделениями. Data Mesh предлагает изменить не расположение файлов, а распределение ответственности за смысл и качество публикуемых данных.</p>
 <h2>Ответственность за факт не равна владению сервером</h2>
@@ -56,8 +56,9 @@
 <p>У опубликованного набора появляются версии, пользователи и обязательства. Новая трактовка статуса не должна незаметно менять исторические отчёты. Если контракт меняется, нужно оценить потребителей, период совместимости и необходимость пересчёта. Управление доступом, качество и поддержка становятся частью работы домена, а не бесплатным дополнением к прежним задачам.</p>
 <p>Нужно также учитывать нагрузку на специалистов. Команде, которая с трудом успевает обслуживать основной продукт, нельзя просто поручить самостоятельную инженерную платформу данных. Подход разумно начинать с одного или двух ценных наборов, где неопределённость смысла уже приводит к дорогим спорам.</p>
 <p>Для нашего примера критерием станет не число созданных «data products», а способность воспроизвести показатель выполненных заказов, найти его владельцев, объяснить различие стадий и безопасно изменить правила. Если центральная команда данных справляется с этой задачей без очередей и потери смысла, менять организационную модель только ради Data Mesh пока незачем.</p>
+<p class="series-back">По теме · <a href="/ru/articles/data-contracts-business.html">Data Contracts: почему данные тоже должны иметь владельца и договорённости</a></p>
 </article>
 </main>
-<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
 </body>
 </html>

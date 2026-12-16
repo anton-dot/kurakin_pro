@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="event-driven-business.html" aria-current="page">RU</a><a href="../../en/articles/event-driven-business.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">События и очереди</a><p class="article-kicker"><span>4 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Event-Driven Architecture: событие случилось — кто теперь отвечает?</h1><p class="article-summary">Заказ создан, уведомление отправлено, отчёт обновился. Но что, если одно сообщение потерялось или пришло дважды? Разбираемся, когда события помогают бизнесу, а когда мешают понимать процесс.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#events">События и очереди</a><p class="article-kicker"><span>4 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Event-Driven Architecture: событие случилось — кто теперь отвечает?</h1><p class="article-summary">Заказ создан, уведомление отправлено, отчёт обновился. Но что, если одно сообщение потерялось или пришло дважды? Разбираемся, когда события помогают бизнесу, а когда мешают понимать процесс.</p></div></header>
       <article class="article-content">
 <p>Заказ оформлен. Склад должен начать комплектацию, клиент — получить уведомление, аналитика — учесть покупку. На первый взгляд это одна цепочка. Но нужно ли системе заказов самой знать адрес каждого участника и дожидаться его ответа?</p>
 <p>Event-Driven Architecture предлагает другой принцип: источник сообщает о случившемся факте, а остальные системы реагируют на него по своим правилам. Это уменьшает прямые зависимости. Правда, вместе с зависимостями исчезает и удобная иллюзия, что один вызов контролирует весь процесс.</p>
@@ -64,6 +64,6 @@
 <p>Технические ограничения дубликатов и порядка подробно разбираются в <a href="https://microservices.io/patterns/data/transactional-outbox.html" target="_blank" rel="noopener noreferrer">материале о Transactional Outbox</a> и документации брокера, выбранного в проекте.</p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

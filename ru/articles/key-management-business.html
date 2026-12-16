@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="key-management-business.html" aria-current="page">RU</a><a href="../../en/articles/key-management-business.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#security">Безопасность</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>5 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-10-31">31 октября 2026</time></span></p><h1>Key Management: почему шифрование бесполезно без управления ключами</h1><p class="article-summary">Резервная копия сохранилась, а ключ оказался недоступен. Разбираем, как защищать документы, менять ключи и не потерять возможность читать старые данные.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#security">Безопасность</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>5 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-10-31">31 октября 2026</time></span></p><h1>Key Management: почему шифрование бесполезно без управления ключами</h1><p class="article-summary">Резервная копия сохранилась, а ключ оказался недоступен. Разбираем, как защищать документы, менять ключи и не потерять возможность читать старые данные.</p></div></header>
       <article class="article-content">
 <p>Архив договоров успешно скопировали на резервную площадку. Файлы на месте, контрольные суммы совпадают. При восстановлении выяснилось, что ключ остался в недоступной учётной записи основного облака. Компания сохранила все данные и всё равно не может прочитать ни одного документа.</p>
 <p>Управление ключами нужно не только для предотвращения утечек. Оно определяет, кто сможет пользоваться зашифрованными данными сегодня и кто сумеет восстановить их через несколько лет. Здесь разберём ключи шифрования хранимых данных. У ключей подписи и других криптографических задач свои требования; объединять их жизненные циклы одним расписанием замены нельзя.</p>
@@ -64,8 +64,9 @@
 <p>У резервной площадки должны быть разрешённый путь к нужным ключам, совместимый способ расшифрования и доступ сотрудников, выполняющих восстановление. Они не обязаны иметь возможность скачать сам корневой ключ: конкретная услуга может её не предоставлять. Нужно заранее проверить поддерживаемый способ резервирования или переноса.</p>
 <p>Для архива договоров возьмите несколько поколений документов и копий. Восстановите их в согласованной среде, прочитайте под разрешённой учётной записью и убедитесь в отказе лишней. Затем проверьте отключение тестового ключа и возврат доступа, не экспериментируя с необратимым удалением рабочих ключей.</p>
 <p>После этого полезно зафиксировать владельца ключа, область применения, права изменения и условия завершения его использования. Для небольшой системы подходящая управляемая услуга может быть разумнее собственного криптографического хозяйства. Но вопрос о чтении старого договора всё равно останется у компании, а не у кнопки «шифрование включено».</p>
+<p class="series-back">По теме · <a href="/ru/articles/secrets-management-business.html">Secrets Management: почему пароли и ключи не должны жить в коде</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

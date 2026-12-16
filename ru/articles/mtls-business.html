@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="mtls-business.html" aria-current="page">RU</a><a href="../../en/articles/mtls-business.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#security">Безопасность</a><p class="article-kicker"><span><time datetime="2026-08-13">13 августа 2026</time></span><span>·</span><span>5 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-10-31">31 октября 2026</time></span></p><h1>mTLS: почему сервисам тоже нужно проверять друг друга</h1><p class="article-summary">Сертификат подтверждает сторону соединения, но не разрешает ей любое действие. Разбираем выдачу, обновление и прекращение доверия на примере кадровой интеграции.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#security">Безопасность</a><p class="article-kicker"><span><time datetime="2026-08-13">13 августа 2026</time></span><span>·</span><span>5 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-10-31">31 октября 2026</time></span></p><h1>mTLS: почему сервисам тоже нужно проверять друг друга</h1><p class="article-summary">Сертификат подтверждает сторону соединения, но не разрешает ей любое действие. Разбираем выдачу, обновление и прекращение доверия на примере кадровой интеграции.</p></div></header>
       <article class="article-content">
 <p>Сервис расчёта премий принимает данные от кадровой системы. До сих пор ему было достаточно запроса из внутренней сети. Теперь к той же сети подключили тестовые приложения и подрядчика. Адрес отправителя уже плохо объясняет, кто именно прислал сведения и следует ли их принимать.</p>
 <p>mTLS позволяет проверять обе стороны соединения с помощью сертификатов. В нашем примере расчётный сервис должен узнавать кадровую систему, а кадровая система — настоящий сервис расчёта. Но между этим узнаванием и разрешением начислить деньги остаётся важная граница. Её нельзя оставлять на усмотрение сетевой настройки.</p>
@@ -66,6 +66,6 @@
 <p>Поддержка должна различать отказ доверия, истёкший срок, неверное разрешение и обычную сетевую ошибку. Закрытые ключи в диагностические файлы попадать не должны. По результатам станет понятно, какие новые обязанности компания сможет регулярно выполнять и какую проверку раньше не обеспечивала. Это более полезное основание для выбора mTLS, чем количество соединений, отмеченных как защищённые.</p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

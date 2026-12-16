@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/saga-pattern-business.html">RU</a><a href="saga-pattern-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">Events and messaging</a><p class="article-kicker"><span>4 min read</span><span>·</span><span>Updated <time datetime="2026-10-23">23 October 2026</time></span></p><h1>Saga: Why Cancelling an Order Is Harder Than Rollback</h1><p class="article-summary">The payment succeeded, but delivery failed. Why independent systems need compensating actions, and who owns the unfinished customer journey.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#events">Events and messaging</a><p class="article-kicker"><span>4 min read</span><span>·</span><span>Updated <time datetime="2026-10-23">23 October 2026</time></span></p><h1>Saga: Why Cancelling an Order Is Harder Than Rollback</h1><p class="article-summary">The payment succeeded, but delivery failed. Why independent systems need compensating actions, and who owns the unfinished customer journey.</p></div></header>
       <article class="article-content">
 <p>The customer has paid, inventory has been reserved, but delivery cannot be arranged. To the customer, this was one action: place an order. Behind the scenes, several independent systems have already committed changes, and there is no universal Undo button.</p>
 <p>This is the problem Saga addresses. It coordinates one business process across services while making failure and recovery part of the design, rather than an unexpected conversation between the support team and the developers.</p>
@@ -69,8 +69,9 @@
 <p>A Saga becomes relevant when separate systems are justified for other reasons and a business operation must cross their boundaries. Before approving one, I would ask for three walkthroughs alongside the happy path: a failed step, an unknown outcome and a failed compensation.</p>
 <p><strong>The value is not that Saga magically turns several systems into one transaction. It forces the company to decide what happens to work and money when a process stops halfway.</strong></p>
 <p>For the underlying mechanics and limitations, see the <a href="https://microservices.io/patterns/data/saga.html" target="_blank" rel="noopener noreferrer">Saga pattern reference</a>.</p>
+<p class="series-back">Related reading · <a href="/en/articles/outbox-pattern-business.html">Transactional Outbox: The Order Was Saved, but the Event Disappeared</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

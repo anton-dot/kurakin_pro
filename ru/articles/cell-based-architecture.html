@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="cell-based-architecture.html" aria-current="page">RU</a><a href="../../en/articles/cell-based-architecture.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#scale">Масштабирование и надёжность</a><p class="article-kicker"><time datetime="2026-08-12">12 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-29">29 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>Cell-Based Architecture: как ограничить радиус аварии архитектурой</h1><p class="article-summary">Ячейки разделяют клиентские нагрузки, но не обещают автоматического восстановления. Их пользу определяют границы данных, проверенная ёмкость и реальные общие зависимости.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#scale">Масштабирование и надёжность</a><p class="article-kicker"><time datetime="2026-08-12">12 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-29">29 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>Cell-Based Architecture: как ограничить радиус аварии архитектурой</h1><p class="article-summary">Ячейки разделяют клиентские нагрузки, но не обещают автоматического восстановления. Их пользу определяют границы данных, проверенная ёмкость и реальные общие зависимости.</p></div></header>
       <article class="article-content">
 <p>У SaaS-продукта может быть много исправных серверов и одна общая причина для остановки всех клиентов: неудачное изменение, тяжёлый импорт или запрос, на котором падает обработчик. Добавление экземпляров не всегда меняет масштаб последствий. Иногда оно просто позволяет быстрее разнести проблему по всей платформе.</p>
 <p>Cell-Based Architecture предлагает обслуживать разные группы клиентов в отдельных ячейках. Это не деление приложения на «оплату», «каталог» и «отчёты». Каждая ячейка содержит необходимые компоненты определённого сервиса для своей части нагрузки. Разделяем прежде всего клиентов и их рабочий путь, а не названия функций.</p>
@@ -67,6 +67,6 @@
 <p>Хорошая приёмка — намеренно перегрузить одну выбранную ячейку в согласованном испытании и проверить рабочие операции в остальных. Затем проверить маршрутизатор и выпуск новой версии. Если соседи продолжают работать только пока общая зависимость здорова, именно эту границу защиты и нужно записать, а не объявлять платформу полностью изолированной.</p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

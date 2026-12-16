@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="policy-as-code-business.html" aria-current="page">RU</a><a href="../../en/articles/policy-as-code-business.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#security">Безопасность</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>5 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-10-31">31 октября 2026</time></span></p><h1>Policy as Code: почему правила безопасности не должны жить только в документах</h1><p class="article-summary">Проверка запретила публичное хранилище в коде, а администратор открыл его через консоль. Где должны действовать политики и как понять, что они действительно защищают?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#security">Безопасность</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>5 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-10-31">31 октября 2026</time></span></p><h1>Policy as Code: почему правила безопасности не должны жить только в документах</h1><p class="article-summary">Проверка запретила публичное хранилище в коде, а администратор открыл его через консоль. Где должны действовать политики и как понять, что они действительно защищают?</p></div></header>
       <article class="article-content">
 <p>На ревью инфраструктуры инженеру напоминают: хранилища с клиентскими документами нельзя открывать всем. Он исправляет настройку, проверка проходит. Через месяц другой сотрудник вручную включает публичный доступ в облачной консоли. Правило существует, проверка существует, а документы снова доступны не тем людям.</p>
 <p>Policy as Code позволяет записать требование так, чтобы программа могла его проверить. Но польза зависит от места применения. Проверка файла перед выпуском, запрет реального изменения и поиск уже возникших нарушений — три разные возможности. Не стоит выдавать одну за все остальные.</p>
@@ -63,8 +63,9 @@
 <h2>Что считать результатом</h2>
 <p>Для первого правила достаточно показать, что повторяющееся нарушение перехватывается на нужных путях, нормальный выпуск проходит, а отказ объясняет способ исправления. Затем проверить уже существующие ресурсы. Иначе красивые результаты новых релизов будут скрывать старое открытое хранилище.</p>
 <p>Политика экономит согласования только пока она понятна и поддерживается. Если каждую неделю требуется ручное исключение для обычной работы, надо пересмотреть требование или его реализацию. Количество правил здесь почти ничего не говорит о качестве контроля. Гораздо важнее, что компания умеет назвать защищённый риск, область проверки и оставшиеся обходные пути.</p>
+<p class="series-back">По теме · <a href="/ru/articles/least-privilege-business.html">Least Privilege: почему системе не нужно давать больше прав, чем ей действительно нужно</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

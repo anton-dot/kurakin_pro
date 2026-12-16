@@ -23,16 +23,16 @@
 </head>
 <body data-page="article" data-lang="ru">
 <a class="skip-link" href="#main">Перейти к содержанию</a>
-<header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+<header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="multi-tenancy-business.html" aria-current="page">RU</a><a href="../../en/articles/multi-tenancy-business.html">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#foundations">Архитектурные основы</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Multi-Tenancy: экономия на общей платформе и цена чужой ошибки</h1><p class="article-summary">Два клиента работают в одном продукте. Как сэкономить на общей инфраструктуре и не заставить одного платить за перегрузку или ошибку другого?</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#foundations">Архитектурные основы</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Multi-Tenancy: экономия на общей платформе и цена чужой ошибки</h1><p class="article-summary">Два клиента работают в одном продукте. Как сэкономить на общей инфраструктуре и не заставить одного платить за перегрузку или ошибку другого?</p></div></header>
 <article class="article-content">
 <p>Представим SaaS-продукт, которым пользуются две компании. Один клиент запускает тяжёлую выгрузку, а второй внезапно начинает ждать ответа значительно дольше. Или хуже: ошибка в фильтрации показывает человеку чужие данные. В обоих случаях компания решила разделить клиентов недостаточно строго — хотя причины и последствия у этих случаев разные.</p>
 <p>Multi-Tenancy — это не конкретная технология, а выбор того, какие ресурсы клиенты разделяют и где проходит граница изоляции.</p>
@@ -50,8 +50,9 @@
 <p>Я бы предложил пройти четыре сценария: ошибочный запрос за чужими данными, пик нагрузки крупного клиента, восстановление одного клиента из резервной копии и обновление, которое нужно выпустить не всем одновременно.</p>
 <p>Эти сценарии быстро показывают, где разделение действительно необходимо. Иногда достаточно усилить авторизацию и квоты. Иногда оправдана отдельная база. А иногда изолированное окружение — требование самого бизнеса.</p>
 <p><strong>Хорошая multi-tenant архитектура не стремится разделить всё. Она удерживает риск соседства в приемлемых границах, не разрушая экономику общей платформы.</strong></p>
+<p class="series-back">По теме · <a href="/ru/articles/cell-based-architecture.html">Cell-Based Architecture: как ограничить радиус аварии архитектурой</a></p>
 </article>
 </main>
-<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
 </body>
 </html>

@@ -12,15 +12,15 @@
 <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/styles.css">
 </head>
 <body data-page="article" data-lang="en"><a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+<header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/chaos-engineering-business.html">RU</a><a href="chaos-engineering-business.html" aria-current="page">EN</a></div></header>
-<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#scale">Scaling and reliability</a><p class="article-kicker"><time datetime="2026-08-12">12 Aug 2026</time><span aria-hidden="true">·</span><span>Updated <time datetime="2026-10-29">29 Oct 2026</time></span><span aria-hidden="true">·</span><span>5 min read</span></p><h1>Chaos Engineering: Why Resilience Should Be Tested Before a Real Incident</h1><p class="article-summary">A useful failure experiment follows a customer operation through impairment and recovery. Define the hypothesis, limit the exposure and account for the work left behind.</p></div></header>
+<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#scale">Scaling and reliability</a><p class="article-kicker"><time datetime="2026-08-12">12 Aug 2026</time><span aria-hidden="true">·</span><span>Updated <time datetime="2026-10-29">29 Oct 2026</time></span><span aria-hidden="true">·</span><span>5 min read</span></p><h1>Chaos Engineering: Why Resilience Should Be Tested Before a Real Incident</h1><p class="article-summary">A useful failure experiment follows a customer operation through impairment and recovery. Define the hypothesis, limit the exposure and account for the work left behind.</p></div></header>
 <article class="article-content">
 <p>A useful resilience test can produce an unremarkable-looking result: employees still work after an external dependency disappears, but new requests receive no confirmation and nobody notices. Servers remain responsive. A business workflow is already broken.</p>
 <p>Chaos engineering tests such assumptions through controlled faults. Losing an entire region need not be the first exercise. Delaying one dependency and following a specific customer operation is often a more informative place to start.</p>
@@ -49,4 +49,4 @@
 <p>There are at least three outcomes: the observed behaviour supports the hypothesis, contradicts it, or provides insufficient evidence. The third is important. If the selected cohort never used the dependency during the fault, a green dashboard proves very little. Change the experiment instead of counting it as a success.</p>
 <p>Record the system version, workload conditions, actual targets, evidence of impairment and observations of the business workflow. “The platform is resilient” is broader than any individual test. A defensible conclusion states which scenario was exercised, under what conditions, and what failed or continued.</p>
 <p>A discovered weakness needs an owner and a repeat test after remediation. That is where the return appears: the company stops relying on an unverified assumption. Without credible observation and a safe recovery path, building those capabilities is more useful than adding an impressive server-disabling tool.</p>
-</article></main><footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer></body></html>
+</article></main><footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer></body></html>

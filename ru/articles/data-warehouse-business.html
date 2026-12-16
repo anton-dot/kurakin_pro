@@ -23,16 +23,16 @@
   </head>
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
-    <header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="data-warehouse-business.html" aria-current="page">RU</a><a href="../../en/articles/data-warehouse-business.html">EN</a></div></header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#analytics">Данные и аналитика</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>4 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-11-04">4 ноября 2026</time></span></p><h1>Data Warehouse: почему аналитике не стоит конкурировать с рабочей системой</h1><p class="article-summary">Работы, материалы и выезды учтены в разных системах. Отчёт показывает себестоимость, но часть расходов считает дважды. Как сделать цифру проверяемой?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#analytics">Данные и аналитика</a><p class="article-kicker"><span><time datetime="2026-08-12">12 августа 2026</time></span><span>·</span><span>4 мин чтения</span><span>·</span><span>Обновлено <time datetime="2026-11-04">4 ноября 2026</time></span></p><h1>Data Warehouse: почему аналитике не стоит конкурировать с рабочей системой</h1><p class="article-summary">Работы, материалы и выезды учтены в разных системах. Отчёт показывает себестоимость, но часть расходов считает дважды. Как сделать цифру проверяемой?</p></div></header>
       <article class="article-content">
 <p>Руководитель сервиса хочет узнать себестоимость выездного обслуживания. В одной системе хранятся заявки, в другой — списанные запчасти, в третьей — рабочее время сотрудников. Аналитики соединяют таблицы и получают сумму. Проблема обнаруживается позже: заявка с двумя выездами и тремя строками материалов неожиданно умножила одни расходы на другие.</p>
 <p>Построить Data Warehouse здесь полезно, но само появление отдельного хранилища не исправит неверную цифру. Оно создаёт место, где можно объединять и проверять данные, не нагружая рабочие системы. А вот договорённость о том, что именно считается затратой на заявку, придётся заключить людям.</p>
@@ -56,8 +56,9 @@
 <p>Возьмите несколько обычных и спорных заявок: повторный выезд, перенос детали, отмена, работа на границе месяца. Для каждой можно вручную восстановить состав расходов по первичным документам. Сравните результат с хранилищем и проверьте, объясняется ли каждое отличие правилами, а не догадкой о том, как выполнялось соединение.</p>
 <p>Затем посмотрите на полный итог и динамику расхождений: не только число загруженных записей, но и пропущенные ключи, задвоения и отставание источников. Если сумма перестала сходиться, у ответственного должна быть возможность найти конкретные операции и повторить преобразование без ручного исправления чужой таблицы.</p>
 <p>Отдельное аналитическое хранилище становится полезным не тогда, когда отчёт открывается быстро. Оно становится полезным, когда руководитель может принять решение по цифре и при необходимости проследить, из каких операций она получилась.</p>
+<p class="series-back">По теме · <a href="/ru/articles/oltp-vs-olap-business.html">OLTP vs OLAP: почему рабочая система и аналитика хотят разную архитектуру данных</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

@@ -25,19 +25,19 @@
 <body data-lang="en" data-page="article">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-<a aria-label="Anton Kurakin" class="brand" href="../../index.html"><img alt="" class="brand-logo" height="42" src="../../assets/img/logo-icon.svg" width="42"/><span class="brand-text">Anton Kurakin</span></a>
+<a aria-label="Anton Kurakin" class="brand" href="/"><img alt="" class="brand-logo" height="42" src="../../assets/img/logo-icon.svg" width="42"/><span class="brand-text">Anton Kurakin</span></a>
 <nav aria-label="Main navigation" class="site-nav">
-<a href="../../index.html">Home</a>
+<a href="/">Home</a>
 <a href="../../projects.html">Projects</a>
 <a href="../../experience.html">About</a>
-<a href="index.html">Writing</a>
-<a aria-current="page" href="../architecture/index.html">Architecture</a>
-<a href="../../index.html#contact">Contact</a>
+<a href="/en/articles/">Writing</a>
+<a aria-current="page" href="/en/architecture/">Architecture</a>
+<a href="/#contact">Contact</a>
 </nav>
 <div aria-label="Language selection" class="lang-switcher"><a href="../../ru/articles/change-data-capture-business.html">RU</a><a aria-current="page" href="change-data-capture-business.html">EN</a></div>
 </header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#analytics">Data and analytics</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-11-05">5 November 2026</time></span></p><h1>Change Data Capture: How to Move Database Changes Without Making Applications Write Twice</h1><p class="article-summary">An order changes, but search still shows its earlier status. CDC delivers updates; snapshots, replays and recovery determine whether consumers get the right result.</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#analytics">Data and analytics</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-11-05">5 November 2026</time></span></p><h1>Change Data Capture: How to Move Database Changes Without Making Applications Write Twice</h1><p class="article-summary">An order changes, but search still shows its earlier status. CDC delivers updates; snapshots, replays and recovery determine whether consumers get the right result.</p></div></header>
 <article class="article-content"><p>A customer places an order. The transactional database shows it as confirmed, while search in the customer portal still displays the previous state. Analytics, CRM and notifications all want to know that the order changed, but none of them should take part in the transaction that accepted it.</p>
 <p>Change Data Capture, or CDC, provides a way to deliver changes already committed to the database. Instead of requiring application code to save the order, update the search index and notify several other systems as one improvised sequence, the database change becomes a separate source of updates. That simplifies one part of the design, but reliable delivery and correct interpretation remain separate responsibilities.</p>
 <h2>A row change is not necessarily a business event</h2>
@@ -60,8 +60,9 @@
 <p>Search may maintain its own copy of order states for fast reading. That does not authorize it to modify orders based on a search result. One business operation still needs a clear owner, or replication gradually turns into several competing authorities over the same fact.</p>
 <p>A useful pilot is to create an index, change and delete an order during its initial load, interrupt delivery and then recover. Compare the full state with the source, including a realistic lag and failure of the search service. Search may temporarily be behind; accepting an order must not lose its committed state because an index is unavailable.</p>
 <p>For one small periodic report, CDC may be unnecessary. A scheduled extract with an agreed freshness target is often simpler. CDC becomes worthwhile when multiple consumers genuinely require ongoing changes and the organization is prepared to operate the feed: recovering gaps, controlling data access and taking responsibility for the consumer's final result.</p>
+<p class="series-back">Related reading · <a href="/en/articles/outbox-pattern-business.html">Transactional Outbox: The Order Was Saved, but the Event Disappeared</a></p>
 </article>
 </main>
-<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body>
 </html>

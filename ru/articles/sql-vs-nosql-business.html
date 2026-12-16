@@ -24,13 +24,13 @@
 <body data-page="article" data-lang="ru">
 <a class="skip-link" href="#main">Перейти к содержанию</a>
 <header class="site-header">
-<a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
-<nav class="site-nav" aria-label="Основная навигация"><a href="../../index.html">Главная</a><a href="../../projects.html">Проекты</a><a href="../../experience.html">О себе</a><a href="index.html">Статьи</a><a href="../architecture/index.html" aria-current="page">Архитектура</a><a href="../../index.html#contact">Контакты</a></nav>
+<a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+<nav class="site-nav" aria-label="Основная навигация"><a href="/">Главная</a><a href="../../projects.html">Проекты</a><a href="../../experience.html">О себе</a><a href="/ru/articles/">Статьи</a><a href="/ru/architecture/" aria-current="page">Архитектура</a><a href="/#contact">Контакты</a></nav>
 <div class="lang-switcher" aria-label="Выбор языка"><a href="sql-vs-nosql-business.html" aria-current="page">RU</a><a href="../../en/articles/sql-vs-nosql-business.html">EN</a></div>
 </header>
 <main class="article-page" id="main">
 <header class="article-hero"><div class="article-hero-copy">
-<a class="article-back-link" href="../architecture/index.html#data">Данные и базы</a>
+<a class="article-back-link" href="/ru/architecture/#data">Данные и базы</a>
 <p class="article-kicker"><span>5 мин чтения</span><span>Опубликовано <time datetime="2026-08-12">12 августа 2026</time></span><span>Обновлено <time datetime="2026-10-25">25 октября 2026</time></span></p>
 <h1>SQL vs NoSQL: почему выбор базы данных начинается не с технологии</h1>
 <p class="article-summary">Выбор хранилища определяет, какие изменения продукт сможет делать без дорогих обходных решений. Разбираем это на каталоге, резервировании и будущих отчётах.</p>
@@ -59,8 +59,9 @@
 <p>Для проверки достаточно ограниченного прототипа с рабочими сценариями, а не двух полноценных реализаций продукта. В него стоит включить частый запрос, тяжёлую выборку, конкурентное изменение и задачу, которой пока нет в интерфейсе, но которая уже обсуждается бизнесом. Данные должны отражать перекосы: популярный товар, крупного клиента, длинную историю. Равномерный искусственный набор многое прощает.</p>
 <p>Полезно заранее установить, какое время ответа и какая потеря доступности допустимы. Затем сравнить результат, ресурсы и объём кода, который понадобился вокруг базы. Отдельно выполнить восстановление из резервной копии и небольшое изменение схемы. Это покажет расходы, которых не видно в демонстрации поиска.</p>
 <p>Результат выбора можно уместить в короткую запись: какие операции защищаем, почему подходит эта модель, от чего отказываемся и при каком наблюдаемом ограничении вернёмся к решению. Так у руководителя останется основание для бюджета, а у команды — понятные условия пересмотра, а не обещание никогда больше не менять базу.</p>
+<p class="series-back">По теме · <a href="/ru/articles/database-indexing-business.html">Индексы базы данных: почему ускорение чтения делает запись дороже</a></p>
 </article>
 </main>
-<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
 </body>
 </html>

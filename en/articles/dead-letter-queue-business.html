@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/dead-letter-queue-business.html">RU</a><a href="dead-letter-queue-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">Events and messaging</a><p class="article-kicker"><span>3 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Dead Letter Queue: Who Notices the Work That Did Not Finish?</h1><p class="article-summary">A message was moved aside. That protected the queue, but it did not finish the customer's order.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#events">Events and messaging</a><p class="article-kicker"><span>3 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Dead Letter Queue: Who Notices the Work That Did Not Finish?</h1><p class="article-summary">A message was moved aside. That protected the queue, but it did not finish the customer's order.</p></div></header>
       <article class="article-content">
 <p>An order reaches the fulfilment queue, but the warehouse cannot process it because the message contains data this version of the service does not understand. Retrying fails. So does the next retry. Keeping that loop running can consume capacity and delay every order behind it.</p>
 <p>A Dead Letter Queue, or DLQ, sets aside messages that normal processing cannot complete. Calling this “error handling” can be misleading. We have stopped a bad message from blocking other work. We have not solved the customer's problem.</p>
@@ -53,8 +53,9 @@
 <h2>When the mechanism adds no value</h2>
 <p>A small synchronous application without messaging usually does not need a DLQ. If the caller must know immediately whether a command succeeded, moving the failure aside may hide it instead of resolving it.</p>
 <p><strong>A DLQ is useful when it lets healthy work continue. But every parked message still needs an owner, a decision and a way to account for the customer's unfinished business.</strong></p>
+<p class="series-back">Related reading · <a href="/en/articles/retry-backoff-business.html">Retry with Backoff: Exponential Backoff, Jitter, and When Not to Retry</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

@@ -23,16 +23,16 @@
 </head>
 <body data-page="article" data-lang="ru">
 <a class="skip-link" href="#main">Перейти к содержанию</a>
-<header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+<header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="materialized-views-business.html" aria-current="page">RU</a><a href="../../en/articles/materialized-views-business.html">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#data">Данные и базы</a><p class="article-kicker"><span>5 мин чтения</span> · <span>Опубликовано <time datetime="2026-08-12">12 августа 2026</time></span> · <span>Обновлено <time datetime="2026-10-28">28 октября 2026</time></span></p><h1>Materialized Views: когда выгоднее заранее подготовить ответ, чем каждый раз считать заново</h1><p class="article-summary">Быстрый отчёт полезен, если понятно, какие данные в него вошли. Разбираемся с пересчётом, поздними исправлениями и остановкой обновления.</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#data">Данные и базы</a><p class="article-kicker"><span>5 мин чтения</span> · <span>Опубликовано <time datetime="2026-08-12">12 августа 2026</time></span> · <span>Обновлено <time datetime="2026-10-28">28 октября 2026</time></span></p><h1>Materialized Views: когда выгоднее заранее подготовить ответ, чем каждый раз считать заново</h1><p class="article-summary">Быстрый отчёт полезен, если понятно, какие данные в него вошли. Разбираемся с пересчётом, поздними исправлениями и остановкой обновления.</p></div></header>
 <article class="article-content">
 <p>Отчёт по продажам открывают на каждой планёрке, а база всякий раз заново соединяет покупки, возвраты, категории и подразделения. Через минуту другой руководитель открывает ту же сводку, и работа повторяется. Если результат между этими обращениями почти не меняется, большая часть вычислений обслуживает не новую задачу, а привычку считать всё с нуля.</p>
 <p>Материализованное представление сохраняет результат запроса. Вместо повторной сборки отчёта приложение читает уже подготовленные данные. Выгода понятна, но появляется отдельная обязанность: обновлять этот результат так, чтобы руководители понимали, какие сведения сейчас перед ними.</p>
@@ -64,5 +64,5 @@
 <p>У решения есть понятная граница применимости. Если отчёт часто читают, форма его устойчива, а допустимая задержка определена, предварительный расчёт может хорошо окупаться. Если каждый запрос уникален или бизнес требует самые свежие сведения без задержки, затраты на поддержание представления надо сравнить с другими вариантами — от оптимизации запроса до отдельного <a href="data-warehouse-business.html">аналитического хранилища</a>. Ускорение одного экрана не должно незаметно создать ещё одну систему отчётности, которой никто не управляет.</p>
 <aside class="article-source"><p>Различия реализаций: <a href="https://www.postgresql.org/docs/18/rules-materializedviews.html" target="_blank" rel="noopener noreferrer">представления PostgreSQL</a>, <a href="https://www.postgresql.org/docs/18/sql-refreshmaterializedview.html" target="_blank" rel="noopener noreferrer">условия REFRESH CONCURRENTLY</a>, <a href="https://learn.microsoft.com/en-us/sql/relational-databases/views/create-indexed-views?view=sql-server-ver17" target="_blank" rel="noopener noreferrer">indexed views в SQL Server</a>. Архитектурные варианты разобраны в <a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view" target="_blank" rel="noopener noreferrer">Azure Architecture Center</a>.</p></aside>
 </article></main>
-<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
 </body></html>

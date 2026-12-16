@@ -12,15 +12,15 @@
 <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/styles.css">
 </head>
 <body data-page="article" data-lang="ru"><a class="skip-link" href="#main">Перейти к содержанию</a>
-<header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+<header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="acid-transactions-business.html" aria-current="page">RU</a><a href="../../en/articles/acid-transactions-business.html">EN</a></div></header>
-<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#data">Данные и базы</a><p class="article-kicker"><span>5 мин чтения</span> · <span>Опубликовано <time datetime="2026-08-12">12 августа 2026</time></span> · <span>Обновлено <time datetime="2026-10-28">28 октября 2026</time></span></p><h1>ACID Transactions: где бизнесу нужна жёсткая целостность данных</h1><p class="article-summary">Что именно защищает транзакция, почему commit не равен ответу клиенту и где заканчиваются гарантии одной базы данных.</p></div></header>
+<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#data">Данные и базы</a><p class="article-kicker"><span>5 мин чтения</span> · <span>Опубликовано <time datetime="2026-08-12">12 августа 2026</time></span> · <span>Обновлено <time datetime="2026-10-28">28 октября 2026</time></span></p><h1>ACID Transactions: где бизнесу нужна жёсткая целостность данных</h1><p class="article-summary">Что именно защищает транзакция, почему commit не равен ответу клиенту и где заканчиваются гарантии одной базы данных.</p></div></header>
 <article class="article-content">
 <p>«У нас всё записывается в транзакции» — полезный ответ на вопрос о надёжности, но слишком короткий. Хочется уточнить: что именно входит в это «всё»? Только изменения в базе, обращение к платёжному провайдеру или ещё и письмо, которое клиент уже получил? От ответа зависит, какую ошибку система сможет исправить сама, а какую придётся разбирать людям.</p>
 <p>ACID описывает свойства транзакций: атомарность, согласованность, изоляцию и долговечность. Для руководителя здесь важнее всего граница обещания. Какие изменения компания считает одной неделимой операцией и действительно ли технология обеспечивает это в выбранных границах?</p>
@@ -50,4 +50,4 @@
 <p>Распределённые транзакции существуют, но требуют участия систем в согласованном протоколе и отдельной работы с отказами. Они не возникают от того, что несколько HTTP-вызовов поместили между BEGIN и COMMIT. Если независимые участники уже выполнили действия, восстановление процесса может потребовать <a href="saga-pattern-business.html">компенсаций</a>. Возврат или корректировка не обеспечивают ту же неделимость, что локальная транзакция.</p>
 <p>На приёмке полезно остановить процесс перед commit, затем отдельно потерять ответ после commit и, наконец, одновременно запустить два поручения, конкурирующих за один лимит. Для этих случаев нужны разные доказательства корректности. Руководителю достаточно увидеть, что в первом не осталось половины операции, во втором её не повторили, а в третьем сохранили ограничение бюджета. Именно такое поведение имеет смысл обещать бизнесу.</p>
 <aside class="article-source"><p>Технические детали: <a href="https://www.postgresql.org/docs/18/tutorial-transactions.html" target="_blank" rel="noopener noreferrer">транзакции в PostgreSQL</a>, <a href="https://www.postgresql.org/docs/18/wal-async-commit.html" target="_blank" rel="noopener noreferrer">асинхронная фиксация</a> и <a href="https://www.postgresql.org/docs/18/mvcc-serialization-failure-handling.html" target="_blank" rel="noopener noreferrer">повтор после ошибки сериализации</a>. Пример с бюджетами иллюстративный.</p></aside>
-</article></main><footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer></body></html>
+</article></main><footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer></body></html>

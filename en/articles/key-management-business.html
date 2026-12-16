@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/key-management-business.html">RU</a><a href="key-management-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#security">Security</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-10-31">31 October 2026</time></span></p><h1>Key Management: Why Encryption Is Useless Without Managing the Keys</h1><p class="article-summary">The backup survived, but the key did not remain accessible. How to protect documents and change keys without losing the ability to read older data.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#security">Security</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-10-31">31 October 2026</time></span></p><h1>Key Management: Why Encryption Is Useless Without Managing the Keys</h1><p class="article-summary">The backup survived, but the key did not remain accessible. How to protect documents and change keys without losing the ability to read older data.</p></div></header>
       <article class="article-content">
 <p>The contract archive has been copied to a recovery site. Every file is present and the checksums match. Restoration then reveals that the key is accessible only through the unavailable primary cloud account. The company has retained all its data and cannot read a single document.</p>
 <p>Key management is about continued access as well as preventing disclosure. Who can use encrypted data today, and who will be able to restore it years later? This article focuses on keys protecting stored data. Signing keys and other cryptographic uses have different requirements; one replacement schedule should not be assumed to suit them all.</p>
@@ -64,8 +64,9 @@
 <p>The recovery site needs an authorised route to the necessary keys, compatible decryption and operator access. Operators do not necessarily need, or have the option, to export the root key itself. Verify the supported recovery or transfer arrangement before relying on it.</p>
 <p>Take several generations of the archive and its backups. Restore them in an agreed environment, read them with an authorised identity and confirm that an unauthorised one is refused. Test disabling and re-enabling a disposable test key rather than experimenting with irreversible deletion of production material.</p>
 <p>Record the owner, scope, administration permissions and conditions for retirement. A suitable managed service may be simpler than building a private key-management platform. The company still owns the question of whether an old contract remains readable; an “encryption enabled” setting cannot answer it.</p>
+<p class="series-back">Related reading · <a href="/en/articles/secrets-management-business.html">Secrets Management: Why Passwords and Keys Should Not Live in Code</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

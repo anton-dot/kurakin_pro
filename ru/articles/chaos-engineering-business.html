@@ -12,15 +12,15 @@
 <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/styles.css">
 </head>
 <body data-page="article" data-lang="ru"><a class="skip-link" href="#main">Перейти к содержанию</a>
-<header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+<header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="chaos-engineering-business.html" aria-current="page">RU</a><a href="../../en/articles/chaos-engineering-business.html">EN</a></div></header>
-<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#scale">Масштабирование и надёжность</a><p class="article-kicker"><time datetime="2026-08-12">12 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-29">29 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>Chaos Engineering: почему отказоустойчивость нужно проверять до настоящей аварии</h1><p class="article-summary">Проверка отказа должна отвечать на конкретный вопрос о работе продукта. Разбираем эксперимент от выбора зависимости до восстановления очередей и проверки результата.</p></div></header>
+<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#scale">Масштабирование и надёжность</a><p class="article-kicker"><time datetime="2026-08-12">12 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-29">29 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>Chaos Engineering: почему отказоустойчивость нужно проверять до настоящей аварии</h1><p class="article-summary">Проверка отказа должна отвечать на конкретный вопрос о работе продукта. Разбираем эксперимент от выбора зависимости до восстановления очередей и проверки результата.</p></div></header>
 <article class="article-content">
 <p>Самый полезный результат проверки отказоустойчивости иногда выглядит совсем не эффектно: команда узнаёт, что после пропажи внешней зависимости сотрудники ещё могут работать, но новые заявки остаются без подтверждения и никто этого не замечает. Серверы продолжают отвечать. Бизнес-процесс уже нарушен.</p>
 <p>Chaos Engineering позволяет проверять такие предположения контролируемым воздействием. Для него не обязательно начинать с отключения региона. Часто более содержательный первый эксперимент — задержать ответ одной зависимости и проследить, что станет с конкретной операцией клиента.</p>
@@ -49,4 +49,4 @@
 <p>Есть как минимум три возможных исхода: поведение соответствует гипотезе, гипотеза опровергнута или данных недостаточно. Последний вариант важен. Если выбранная группа не пользовалась зависимостью во время воздействия, зелёный график ничего не подтверждает. Такой тест стоит изменить, а не записывать в достижения.</p>
 <p>В отчёте нужны версия системы, условия нагрузки, фактические цели, подтверждение отказа и наблюдения за рабочим процессом. Формулировка «платформа отказоустойчива» шире любого отдельного испытания. Честный вывод уже: проверенный сценарий при указанных условиях прошёл или показал конкретное слабое место.</p>
 <p>Найденная проблема должна получить владельца и повторную проверку после исправления. Именно здесь появляется отдача: компания перестаёт рассчитывать на неподтверждённое свойство. Если же у команды нет достоверных наблюдений и способа безопасно восстановиться, полезнее сначала сделать их, чем добавлять инструмент для эффектного отключения серверов.</p>
-</article></main><footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer></body></html>
+</article></main><footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer></body></html>

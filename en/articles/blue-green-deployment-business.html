@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/blue-green-deployment-business.html">RU</a><a href="blue-green-deployment-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#cloud">Cloud and infrastructure</a><p class="article-kicker"><time datetime="2026-08-13">13 August 2026</time><span aria-hidden="true">·</span><span>Updated <time datetime="2026-10-29">29 October 2026</time></span><span aria-hidden="true">·</span><span>5 min read</span></p><h1>Blue-Green Deployment: How to Change a System Without Betting Everything on One Release</h1><p class="article-summary">Routing traffic back is useful only while the previous application can still do the work. Prepare the spare environment, data transition and rollback conditions together.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#cloud">Cloud and infrastructure</a><p class="article-kicker"><time datetime="2026-08-13">13 August 2026</time><span aria-hidden="true">·</span><span>Updated <time datetime="2026-10-29">29 October 2026</time></span><span aria-hidden="true">·</span><span>5 min read</span></p><h1>Blue-Green Deployment: How to Change a System Without Betting Everything on One Release</h1><p class="article-summary">Routing traffic back is useful only while the previous application can still do the work. Prepare the spare environment, data transition and rollback conditions together.</p></div></header>
       <article class="article-content">
 <p>A new warehouse application deploys successfully. Minutes later, some dispatch documents turn out to be wrong. The team sends traffic back to the old servers, but those servers no longer understand the new shipment status. The routing rollback worked. The warehouse did not recover.</p>
 <p>Blue-Green Deployment lets a team prepare a release separately from the serving environment and change which environment receives traffic. Returning safely depends on more than routing. Work through those conditions before deployment, while the previous version can still perform the required business operations.</p>
@@ -65,6 +65,6 @@
 <p>The release plan should state the last change after which returning to Blue is still verified, and the procedure beyond that point. Exercise cutover and return with a dispatch document already created and a job still unfinished. That distinguishes a genuinely usable previous version from spare servers that merely happen to be running.</p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

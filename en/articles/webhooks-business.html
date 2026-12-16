@@ -23,16 +23,16 @@
   </head>
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header"><a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+    <header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/webhooks-business.html">RU</a><a href="webhooks-business.html" aria-current="page">EN</a></div></header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#api">APIs and integrations</a><p class="article-kicker"><span>3 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Webhooks: Your Partner Sent an Event. Should You Trust It?</h1><p class="article-summary">A payment provider says the charge succeeded. Why receiving a webhook is not enough to complete the order safely.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#api">APIs and integrations</a><p class="article-kicker"><span>3 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Webhooks: Your Partner Sent an Event. Should You Trust It?</h1><p class="article-summary">A payment provider says the charge succeeded. Why receiving a webhook is not enough to complete the order safely.</p></div></header>
       <article class="article-content">
 <p>A payment provider sends a successful-payment notification. The company can update the order, issue a receipt and trigger fulfilment. But what happens if the notification arrives twice? If someone forges a similar HTTP request? If the receiving service is temporarily down?</p>
 <p>A webhook reports a change without forcing the recipient to poll an API constantly. The idea is simple. The implementation gets serious once money and customer promises depend on it.</p>
@@ -49,8 +49,9 @@
 <p>Monitoring should follow the business result, not only successful HTTP responses. If payment was captured but the order still has the wrong status, reconciliation should detect the discrepancy and recover from an authoritative source.</p>
 <p>For rare changes that are easy to read through a normal API call, operating webhook delivery and recovery may be unnecessary. Where delay and event volume matter, it can be well worth the effort.</p>
 <p><strong>A webhook shortens the path from fact to reaction. It does not remove authenticity checks, duplicate handling or ownership of the order's final state.</strong></p>
+<p class="series-back">Related reading · <a href="/en/articles/idempotency-business.html">Idempotency: Retry the Request, Not the Payment</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

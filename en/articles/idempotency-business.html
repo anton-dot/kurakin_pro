@@ -24,21 +24,21 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-        <a href="../index.html">Home</a>
+        <a href="/en/">Home</a>
         <a href="../projects.html">Projects</a>
         <a href="../experience.html">About</a>
-        <a href="index.html">Writing</a>
-        <a href="../architecture/index.html" aria-current="page">Architecture</a>
-        <a href="../index.html#contact">Contact</a>
+        <a href="/en/articles/">Writing</a>
+        <a href="/en/architecture/" aria-current="page">Architecture</a>
+        <a href="/en/#contact">Contact</a>
       </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/idempotency-business.html">RU</a><a href="idempotency-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
       <header class="article-hero">
         <div class="article-hero-copy">
-          <a class="article-back-link" href="../architecture/index.html#api">APIs and integrations</a>
+          <a class="article-back-link" href="/en/architecture/#api">APIs and integrations</a>
           <p class="article-kicker"><span>3 min read</span><span>·</span><span>Published <time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>Updated <time datetime="2026-10-25">25 October 2026</time></span></p>
           <h1>Idempotency: Retry the Request, Not the Payment</h1>
           <p class="article-summary">A timeout does not establish whether money moved. What must survive between attempts, and which recovery scenarios should the team test?</p>
@@ -64,8 +64,9 @@
 <li>Replay an old request after its key record has expired. Business-level protection must prevent silently repeating an already completed payment.</li>
 </ul>
 <p>Inspect both the application record and the provider's result. A log message saying “duplicate rejected” is not sufficient evidence. Where the outcome cannot be established automatically, support needs an operation identifier, a reconciliation owner and a clear rule against creating a replacement charge before resolving the first attempt.</p>
-      </article>
+      <p class="series-back">Related reading · <a href="/en/articles/transactional-inbox-business.html">Transactional Inbox: Two Deliveries, One Business Effect</a></p>
+</article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

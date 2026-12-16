@@ -23,16 +23,16 @@
 </head>
 <body data-page="article" data-lang="en">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+<header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/transactional-inbox-business.html">RU</a><a href="transactional-inbox-business.html" aria-current="page">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">Events and messaging</a><p class="article-kicker"><span>2 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Transactional Inbox: Two Deliveries, One Business Effect</h1><p class="article-summary">The broker delivers the same event again. How do we avoid another charge, loyalty award or shipment?</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#events">Events and messaging</a><p class="article-kicker"><span>2 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Transactional Inbox: Two Deliveries, One Business Effect</h1><p class="article-summary">The broker delivers the same event again. How do we avoid another charge, loyalty award or shipment?</p></div></header>
 <article class="article-content">
 <p>The warehouse has accepted a fulfilment command, but its acknowledgement never reaches the broker. The message arrives again. That is not necessarily a publishing bug: redelivery is a common way for reliable transports to avoid losing work.</p>
 <p>A Transactional Inbox gives the receiver a way to recognise work it has already performed. The tricky part is not remembering message IDs; it is keeping that memory consistent with the business change.</p>
@@ -50,5 +50,5 @@
 <p>I would test not merely whether an inbox table exists, but whether the consumer behaves correctly after crashing between steps, receiving the same message concurrently and replaying older work.</p>
 <p><strong>A Transactional Inbox is memory of work already done. That memory must agree with the local state change, while external side effects need their own protection.</strong></p>
 </article></main>
-<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body></html>

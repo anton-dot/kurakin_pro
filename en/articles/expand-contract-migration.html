@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/expand-contract-migration.html">RU</a><a href="expand-contract-migration.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#legacy">Legacy and migration</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-11-04">4 November 2026</time></span></p><h1>Expand–Contract: Change Data While Old Code Is Still Running</h1><p class="article-summary">An old approval flag only knew yes or no. New rules need pending, suspended and rejected states. How can the data model change without breaking older clients?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#legacy">Legacy and migration</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-11-04">4 November 2026</time></span></p><h1>Expand–Contract: Change Data While Old Code Is Still Running</h1><p class="article-summary">An old approval flag only knew yes or no. New rules need pending, suspended and rejected states. How can the data model change without breaking older clients?</p></div></header>
       <article class="article-content">
 <p>The company is changing how suppliers are approved. The old system stored one flag: approved or not. The new workflow distinguishes pending review, active approval, temporary suspension and final rejection. The richer model makes sense to the business. Unfortunately, older applications still read the original flag and can change it.</p>
 <p>Renaming the column is the easy part of the drawing. In production, that can break an older screen, a nightly export and a delayed background job at the same time. Expand–Contract is a staged way to change the contract while older consumers continue working. Its hardest part is not adding a field. It is deciding what happens while two versions of the same business decision coexist.</p>
@@ -60,8 +60,9 @@
 <h2>Contract only after the old representation has no remaining job</h2>
 <p>Finally remove the legacy reads, writes, mapping code and old column. Before that deletion, verify that the backfill has completed, old consumers are gone and incorrectly converted records can be identified and repaired. Keeping both representations forever also has a cost: every future state change must be explained to two generations of code.</p>
 <p>For supplier approvals, the acceptance test is concrete. A supplier's state has one clear meaning. An outdated client cannot mistakenly authorise a purchase. Historical records remain explainable. Nightly jobs no longer write the old flag. Until those conditions are demonstrated, Contract is still an unfinished task.</p>
+<p class="series-back">Related reading · <a href="/en/articles/backward-compatibility-business.html">Backward Compatibility: New Code Must Survive Old Clients</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

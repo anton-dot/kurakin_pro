@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="schema-registry-business.html" aria-current="page">RU</a><a href="../../en/articles/schema-registry-business.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">События и очереди</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Schema Registry: контракт сообщения — не просто список полей</h1><p class="article-summary">Поле по-прежнему называется status, но теперь означает другое. Почему проверка формата ещё не защищает от поломки бизнес-процесса.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#events">События и очереди</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Schema Registry: контракт сообщения — не просто список полей</h1><p class="article-summary">Поле по-прежнему называется status, но теперь означает другое. Почему проверка формата ещё не защищает от поломки бизнес-процесса.</p></div></header>
       <article class="article-content">
 <p>Команда заказов переименовала поле в событии. Изменение кажется незначительным: смысл не изменился, код отправителя компилируется. Но аналитика и уведомления получили сообщения нового формата и перестали их понимать. Причём отправитель может даже не узнать о поломке сразу.</p>
 <p>В событийной системе зависимости не исчезают — они переходят в контракты сообщений. Schema Registry помогает управлять формальными схемами и их версиями. Однако хороший формат ещё не гарантирует, что разные команды одинаково понимают смысл события.</p>
@@ -53,8 +53,9 @@
 <p>Если сообщений немного и отправитель знает всех получателей, правила можно контролировать тестами контрактов и договорённостями. Новый сервис хранения схем тогда может стать ещё одним обязательным инфраструктурным компонентом без заметной пользы.</p>
 <p>Когда команд и независимых потребителей много, формальная проверка совместимости перед выпуском изменений действительно снижает риск незаметной поломки. Но она не заменяет наблюдение за обработкой сообщений и бизнес-результатом.</p>
 <p><strong>Schema Registry защищает структуру договорённости. За её смысл всё равно отвечают люди.</strong></p>
+<p class="series-back">По теме · <a href="/ru/articles/data-contracts-business.html">Data Contracts: почему данные тоже должны иметь владельца и договорённости</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

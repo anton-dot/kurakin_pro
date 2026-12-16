@@ -23,15 +23,15 @@
   </head>
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
-    <header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="cdn-edge-business.html" aria-current="page">RU</a><a href="../../en/articles/cdn-edge-business.html">EN</a></div></header>
-    <main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#cloud">Cloud и инфраструктура</a><p class="article-kicker"><time datetime="2026-08-12">12 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-29">29 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>CDN и Edge: почему часть системы выгодно приблизить к клиенту</h1><p class="article-summary">Фотографии каталога можно выдавать из общего кэша. Индивидуальную цену и договор — только с правильными ограничениями. Что проверить до ускорения доставки.</p></div></header>
+    <main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#cloud">Cloud и инфраструктура</a><p class="article-kicker"><time datetime="2026-08-12">12 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-29">29 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>CDN и Edge: почему часть системы выгодно приблизить к клиенту</h1><p class="article-summary">Фотографии каталога можно выдавать из общего кэша. Индивидуальную цену и договор — только с правильными ограничениями. Что проверить до ускорения доставки.</p></div></header>
       <article class="article-content">
 <p>Каталог запчастей открывается медленно у дилеров в другом регионе. Фотографии и инструкции каждый раз скачиваются с центральной площадки, хотя они одинаковы для всех. Рядом работает личный кабинет: там уже свои цены, договоры и история обращений. Поставить CDN перед всем сайтом технически несложно. Считать все эти ответы одинаково пригодными для общего кэша — гораздо более опасное решение.</p>
 <p>Начинать стоит с разделения содержимого. Публичная фотография хорошо подходит для многократной выдачи из близкой к пользователю копии. Персональное предложение требует проверки доступа и понимания, кому предназначен ответ. Ускорение не должно незаметно менять эти правила.</p>
@@ -58,8 +58,9 @@
 <h2>Не переносите вычисление отдельно от его данных без причины</h2>
 <p>Если edge-функция на каждом шаге обращается к той же далёкой базе, близость самой функции не гарантирует быстрого результата. Появляются ещё один участок исполнения, его разрешения, журналы и правила выпуска. При копировании данных на узлы нужно уже решать их актуальность и согласованность.</p>
 <p>Для каталога разумно начать с повторяемых публичных файлов и измерить результат на обычной загрузке, обновлении и промахе кэша. Стоимость включает доставку, обращения к origin, преобразования и сопровождение правил. Перенос персональной логики стоит обсуждать отдельно, когда видно, какую конкретную задержку он убирает и как сохраняет проверку прав.</p>
+<p class="series-back">По теме · <a href="/ru/articles/caching-business.html">Кэширование: почему ускорение системы создаёт новую проблему — устаревшие данные</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

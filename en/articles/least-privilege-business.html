@@ -23,16 +23,16 @@
 </head>
 <body data-page="article" data-lang="en">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+<header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/least-privilege-business.html">RU</a><a href="least-privilege-business.html" aria-current="page">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#security">Security</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-10-31">31 October 2026</time></span></p><h1>Least Privilege: Why a System Should Not Get More Access Than It Actually Needs</h1><p class="article-summary">A stock export should not be able to delete the database. Define necessary access, account for rare operations and verify that temporary authority actually ends.</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#security">Security</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-10-31">31 October 2026</time></span></p><h1>Least Privilege: Why a System Should Not Get More Access Than It Actually Needs</h1><p class="article-summary">A stock export should not be able to delete the database. Define necessary access, account for rare operations and verify that temporary authority actually ends.</p></div></header>
 <article class="article-content">
 <p>A nightly stock export receives database administrator access because that is the quickest way to make it work. Months later, nobody remembers the reason. The account can still delete tables and change other users' permissions. The export runs successfully, so there is no obvious error on a dashboard asking anyone to investigate.</p>
 <p>Least privilege means limiting access to the work that actually needs to happen. A shorter permissions list is not the objective. First establish what the process must do, with which resources and under which conditions. Then determine which consequences of a mistake or compromised account can be prevented.</p>
@@ -58,6 +58,7 @@
 <p>Test both outcomes: the export finishes, while writing to another location, changing a table and reading unrelated records are rejected. Include restart, credential replacement and recovery of unfinished work. A test using only an established connection can miss permissions required when a fresh connection is opened.</p>
 <p>Support needs the process identity, action, resource and reason for rejection, not a secret or the contents of a protected record. Recovery should restore a specific missing permission after review. Returning to allow-everything at the first inconvenience defeats the exercise.</p>
 <p>The result is a working export with a known access boundary, an owner and checks that run when its responsibilities change. Counting deleted permissions is insufficient: the list can become shorter while one remaining path still provides access to everything.</p>
+<p class="series-back">Related reading · <a href="/en/articles/ai-tool-permissions-business.html">Whose permissions does an AI agent use after a transfer?</a></p>
 </article></main>
-<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body></html>

@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
     <header class="site-header">
-      <a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
+      <a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a>
       <nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav>
       <div class="lang-switcher" aria-label="Выбор языка"><a href="blue-green-deployment-business.html" aria-current="page">RU</a><a href="../../en/articles/blue-green-deployment-business.html">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#cloud">Cloud и инфраструктура</a><p class="article-kicker"><time datetime="2026-08-13">13 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-29">29 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>Blue-Green Deployment: как менять систему без ставки на один большой релиз</h1><p class="article-summary">Переключить трафик обратно легко, пока старая версия понимает новые данные. Разбираем подготовку второй среды и реальные условия безопасного возврата.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#cloud">Cloud и инфраструктура</a><p class="article-kicker"><time datetime="2026-08-13">13 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-29">29 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>Blue-Green Deployment: как менять систему без ставки на один большой релиз</h1><p class="article-summary">Переключить трафик обратно легко, пока старая версия понимает новые данные. Разбираем подготовку второй среды и реальные условия безопасного возврата.</p></div></header>
       <article class="article-content">
 <p>Новая версия складской системы установилась без ошибок. Через несколько минут выяснилось, что часть накладных печатается неправильно. Команда возвращает трафик на старые серверы, но они уже не понимают новый статус отгрузки. Кнопка возврата сработала, склад к работе не вернулся.</p>
 <p>Blue-Green Deployment полезен тем, что позволяет подготовить новую версию отдельно от работающей и быстро сменить обслуживающую среду. Возможность вернуться зависит от большего числа условий. Разбирать их лучше до выпуска, пока предыдущая версия ещё действительно может выполнять нужные операции.</p>
@@ -65,6 +65,6 @@
 <p>В плане выпуска стоит оставить конкретную контрольную точку: до какого изменения возврат в Blue ещё проверен и что делать после неё. Затем на тестовом рабочем сценарии пройти переключение и возврат с созданной накладной и незавершённым заданием. Так становится видно, чем компания действительно располагает: запасной работающей версией или только запасными серверами.</p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

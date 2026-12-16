@@ -23,16 +23,16 @@
 </head>
 <body data-page="article" data-lang="ru">
 <a class="skip-link" href="#main">Перейти к содержанию</a>
-<header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+<header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="circuit-breaker-business.html" aria-current="page">RU</a><a href="../../en/articles/circuit-breaker-business.html">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#scale">Масштабирование и надёжность</a><p class="article-kicker"><time datetime="2026-08-12">12 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-28">28 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>Circuit Breaker: почему иногда системе полезнее отказаться от запроса, чем продолжать пытаться</h1><p class="article-summary">Один поставщик не отвечает, но остальные функции ещё можно сохранить. Что отключать, какой результат показывать пользователю и как возвращать трафик после сбоя.</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#scale">Масштабирование и надёжность</a><p class="article-kicker"><time datetime="2026-08-12">12 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-28">28 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>Circuit Breaker: почему иногда системе полезнее отказаться от запроса, чем продолжать пытаться</h1><p class="article-summary">Один поставщик не отвечает, но остальные функции ещё можно сохранить. Что отключать, какой результат показывать пользователю и как возвращать трафик после сбоя.</p></div></header>
 <article class="article-content">
 <p>Кабинет закупок собирает сведения о наличии товара у нескольких поставщиков. Один из них почти перестал отвечать. Остальные работают, но сотрудники всё равно не могут открыть общий экран: запросы к проблемному партнёру занимают доступные соединения и долго остаются незавершёнными.</p>
 <p>Можно поставить таймаут. Тогда каждый запрос когда-нибудь закончится. Но следующий сотрудник снова отправится ждать того же поставщика, и за ним следующий. Circuit Breaker добавляет к отдельному ограничению времени память о недавних сбоях: стоит ли сейчас вообще начинать очередное обращение?</p>
@@ -68,6 +68,6 @@
 <aside class="article-source" aria-label="Технические источники"><p>Механика и ограничения: <a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker" target="_blank" rel="noopener noreferrer">Circuit Breaker в Azure Architecture Center</a>; пример конкретной реализации с окнами наблюдения, медленными вызовами и ограничением проб — <a href="https://resilience4j.readme.io/docs/circuitbreaker" target="_blank" rel="noopener noreferrer">документация Resilience4j</a>.</p></aside>
 </article>
 </main>
-<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
 </body>
 </html>

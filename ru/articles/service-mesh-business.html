@@ -23,16 +23,16 @@
   </head>
   <body data-page="article" data-lang="ru">
     <a class="skip-link" href="#main">Перейти к содержанию</a>
-    <header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+    <header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="service-mesh-business.html" aria-current="page">RU</a><a href="../../en/articles/service-mesh-business.html">EN</a></div></header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#cloud">Cloud и инфраструктура</a><p class="article-kicker"><time datetime="2026-08-12">12 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-29">29 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>Service Mesh: когда сетевые правила лучше вынести из каждого сервиса</h1><p class="article-summary">Единое шифрование и сетевые политики полезны, пока их границы понятны. Разбираемся, что можно передать mesh, а что останется обязанностью приложения.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#cloud">Cloud и инфраструктура</a><p class="article-kicker"><time datetime="2026-08-12">12 августа 2026</time><span aria-hidden="true">·</span><span>Обновлено <time datetime="2026-10-29">29 октября 2026</time></span><span aria-hidden="true">·</span><span>5 мин чтения</span></p><h1>Service Mesh: когда сетевые правила лучше вынести из каждого сервиса</h1><p class="article-summary">Единое шифрование и сетевые политики полезны, пока их границы понятны. Разбираемся, что можно передать mesh, а что останется обязанностью приложения.</p></div></header>
       <article class="article-content">
 <p>В компании договорились шифровать внутренние соединения и ограничить время ожидания внешних сервисов. Дальше начинается обычная работа: одна команда обновляет библиотеку, другая ещё согласует релиз, третья поддерживает приложение на другом языке. Через месяц правило вроде бы действует, но ответить, где именно и с какими исключениями, никто не может.</p>
 <p>Service Mesh может перенести часть этих обязанностей из приложений в управляемый сетевой слой. Причина его появления здесь вполне конкретная: общие требования приходится многократно реализовывать и проверять. Однако единая настройка способна одинаково быстро распространить и полезное правило, и ошибку.</p>
@@ -61,6 +61,6 @@
 <p>Для пилота полезно взять одну связь между сервисами и пройти не только удачный запрос, но и смену сертификата, ошибочную политику, появление нового экземпляра и недоступность управления. Сравните трудозатраты и последствия с прежним решением. После этого станет яснее, покупает компания управляемые общие правила или новую очередь к редкому специалисту.</p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+    <footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
   </body>
 </html>

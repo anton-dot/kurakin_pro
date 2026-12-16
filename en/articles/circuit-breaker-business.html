@@ -23,16 +23,16 @@
 </head>
 <body data-page="article" data-lang="en">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+<header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/circuit-breaker-business.html">RU</a><a href="circuit-breaker-business.html" aria-current="page">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#scale">Scaling and reliability</a><p class="article-kicker"><time datetime="2026-08-12">12 August 2026</time><span aria-hidden="true">·</span><span>Updated <time datetime="2026-10-28">28 October 2026</time></span><span aria-hidden="true">·</span><span>5 min read</span></p><h1>Circuit Breaker: When to Stop Calling a Failing Service</h1><p class="article-summary">One supplier is unresponsive, but other workflows can remain usable. Decide which calls to stop, what employees see and how traffic returns after recovery.</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#scale">Scaling and reliability</a><p class="article-kicker"><time datetime="2026-08-12">12 August 2026</time><span aria-hidden="true">·</span><span>Updated <time datetime="2026-10-28">28 October 2026</time></span><span aria-hidden="true">·</span><span>5 min read</span></p><h1>Circuit Breaker: When to Stop Calling a Failing Service</h1><p class="article-summary">One supplier is unresponsive, but other workflows can remain usable. Decide which calls to stop, what employees see and how traffic returns after recovery.</p></div></header>
 <article class="article-content">
 <p>A purchasing portal gathers availability from several suppliers. One supplier has almost stopped responding. The others are healthy, yet employees cannot open the combined view: calls to the struggling partner occupy shared connections and remain unfinished.</p>
 <p>A timeout can make each individual request finish eventually. But the next employee will wait for the same supplier, followed by the next. A circuit breaker adds memory of recent failures to that individual time limit. It asks whether another call is worth starting at all right now.</p>
@@ -68,6 +68,6 @@
 <aside class="article-source" aria-label="Technical references"><p>Mechanics and limitations: the <a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker" target="_blank" rel="noopener noreferrer">Azure Circuit Breaker pattern</a>. For a concrete implementation with observation windows, slow-call thresholds and limited probes, see the <a href="https://resilience4j.readme.io/docs/circuitbreaker" target="_blank" rel="noopener noreferrer">Resilience4j documentation</a>.</p></aside>
 </article>
 </main>
-<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body>
 </html>

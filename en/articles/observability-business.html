@@ -24,19 +24,19 @@
 <body data-page="article" data-lang="en">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-<a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+<a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
 <nav class="site-nav" aria-label="Main navigation">
-<a href="../index.html">Home</a>
+<a href="/en/">Home</a>
 <a href="../projects.html">Projects</a>
 <a href="../experience.html">About</a>
-<a href="index.html">Writing</a>
-<a href="../architecture/index.html" aria-current="page">Architecture</a>
-<a href="../index.html#contact">Contact</a>
+<a href="/en/articles/">Writing</a>
+<a href="/en/architecture/" aria-current="page">Architecture</a>
+<a href="/en/#contact">Contact</a>
 </nav>
 <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/observability-business.html">RU</a><a href="observability-business.html" aria-current="page">EN</a></div>
 </header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#scale">Scaling and reliability</a><p class="article-kicker"><time datetime="2026-08-12">12 Aug 2026</time><span aria-hidden="true">·</span><span>Updated <time datetime="2026-10-29">29 Oct 2026</time></span><span aria-hidden="true">·</span><span>5 min read</span></p><h1>Observability: Why Knowing That the System Broke Is Not Enough</h1><p class="article-summary">A missing document, healthy servers and several teams reporting success. Which evidence helps reconstruct the failure and decide what to do?</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#scale">Scaling and reliability</a><p class="article-kicker"><time datetime="2026-08-12">12 Aug 2026</time><span aria-hidden="true">·</span><span>Updated <time datetime="2026-10-29">29 Oct 2026</time></span><span aria-hidden="true">·</span><span>5 min read</span></p><h1>Observability: Why Knowing That the System Broke Is Not Enough</h1><p class="article-summary">A missing document, healthy servers and several teams reporting success. Which evidence helps reconstruct the failure and decide what to do?</p></div></header>
 <article class="article-content">
 <p>A customer uploads a document and waits for the checked version. Support can see that the file was accepted. The API team reports a successful response, workers show no errors, and infrastructure has spare capacity. Yet the document is missing. The company needs a fairly simple answer: where did the work stop, and who else is affected?</p>
 <p>If answering that question requires every developer to join a call and hear the story again, the system has an observability problem. Another dashboard will not necessarily solve it. The team needs to follow an operation, test a suspected cause and choose an action that helps the customer.</p>
@@ -66,6 +66,6 @@
 <p>That exercise tends to produce a useful list of gaps: a missing queue identifier, unknown task age or no way to compare versions. Fixing those gaps is more valuable than adding another general health screen. Repeat the exercise after changes; the diagnostic path can break just as ordinary application behaviour does.</p>
 </article>
 </main>
-<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body>
 </html>

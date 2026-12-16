@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/mtls-business.html">RU</a><a href="mtls-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#security">Security</a><p class="article-kicker"><span><time datetime="2026-08-13">13 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-10-31">31 October 2026</time></span></p><h1>mTLS Certificates: How Mutual TLS Proves Both Sides of a Connection</h1><p class="article-summary">A valid certificate identifies an endpoint, not every action it may perform. Follow an HR integration through issuance, renewal, proxying and removal of trust.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#security">Security</a><p class="article-kicker"><span><time datetime="2026-08-13">13 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-10-31">31 October 2026</time></span></p><h1>mTLS Certificates: How Mutual TLS Proves Both Sides of a Connection</h1><p class="article-summary">A valid certificate identifies an endpoint, not every action it may perform. Follow an HR integration through issuance, renewal, proxying and removal of trust.</p></div></header>
       <article class="article-content">
 <p>A bonus-calculation service receives data from the HR system. Until now, an internal network address was enough to accept the request. Test applications and a contractor now share that network. The address says less and less about who actually sent the information.</p>
 <p>Mutual TLS lets both endpoints authenticate using certificates: payroll should recognise HR, and HR should recognise the real calculation service. Recognising an endpoint still leaves a separate question about permission to change a payment. A network setting cannot decide that business rule.</p>
@@ -66,6 +66,6 @@
 <p>Support should distinguish an untrusted issuer, expiry, an authorisation denial and a network failure. Private keys must not appear in diagnostic output. These exercises show which duties the company can sustain and which missing control it has actually gained. That is a more useful basis for choosing mTLS than a count of connections labelled secure.</p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

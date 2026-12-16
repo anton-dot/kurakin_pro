@@ -24,16 +24,16 @@
 </head>
 <body data-lang="en" data-page="article">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><a aria-label="Anton Kurakin" class="brand" href="../../index.html"><img alt="" class="brand-logo" height="42" src="../../assets/img/logo-icon.svg" width="42"/><span class="brand-text">Anton Kurakin</span></a><nav aria-label="Main navigation" class="site-nav">
-<a href="../../index.html">Home</a>
+<header class="site-header"><a aria-label="Anton Kurakin" class="brand" href="/"><img alt="" class="brand-logo" height="42" src="../../assets/img/logo-icon.svg" width="42"/><span class="brand-text">Anton Kurakin</span></a><nav aria-label="Main navigation" class="site-nav">
+<a href="/">Home</a>
 <a href="../../projects.html">Projects</a>
 <a href="../../experience.html">About</a>
-<a href="index.html">Writing</a>
-<a aria-current="page" href="../architecture/index.html">Architecture</a>
-<a href="../../index.html#contact">Contact</a>
+<a href="/en/articles/">Writing</a>
+<a aria-current="page" href="/en/architecture/">Architecture</a>
+<a href="/#contact">Contact</a>
 </nav><div aria-label="Language selection" class="lang-switcher"><a href="../../ru/articles/data-mesh-business.html">RU</a><a aria-current="page" href="data-mesh-business.html">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#analytics">Data and analytics</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-11-05">5 November 2026</time></span></p><h1>Data Mesh: Why Data May Need to Belong to Business Domains, Not One Data Team</h1><p class="article-summary">Logistics and customer service mean different things by a fulfilled order. Who owns each fact, who defines the metric, and what should a shared data platform provide?</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#analytics">Data and analytics</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-11-05">5 November 2026</time></span></p><h1>Data Mesh: Why Data May Need to Belong to Business Domains, Not One Data Team</h1><p class="article-summary">Logistics and customer service mean different things by a fulfilled order. Who owns each fact, who defines the metric, and what should a shared data platform provide?</p></div></header>
 <article class="article-content"><p>In an executive report, one team counts an order as “fulfilled” when it leaves the warehouse. Another counts it only after the customer accepts delivery. The analytics team can join both datasets, but it cannot invent the company's bonus policy or decide on behalf of the business which event counts.</p>
 <p>These disagreements often end up in a central data team's backlog. That team can build pipelines and analytical models, but it gradually becomes a translator between every business unit. Data Mesh is a response to this ownership problem, not a requirement to replace one warehouse with several new technologies.</p>
 <h2>Owning a fact is different from owning the server</h2>
@@ -56,8 +56,9 @@
 <p>A dataset with consumers now has versions, expectations and support costs. A new interpretation of a status should not silently rewrite historical reports. Changes require an impact assessment, a period of compatibility and sometimes explicit recalculation. Quality checks and access reviews consume real capacity in the domain team.</p>
 <p>That capacity matters. A team already struggling to operate its core product cannot simply be assigned a second full data-engineering practice. Start with one or two valuable datasets where semantic confusion creates recurring, expensive delays.</p>
 <p>For our example, success is not the count of registered “data products.” It is the ability to reproduce the completed-orders metric, identify the people responsible for its facts, explain the distinction between shipping and acceptance, and change the definition safely. If a central data team already achieves this with little friction, reorganizing around Data Mesh may cost more than it saves.</p>
+<p class="series-back">Related reading · <a href="/en/articles/data-contracts-business.html">Data Contracts: Why Data Also Needs Owners and Agreements</a></p>
 </article>
 </main>
-<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body>
 </html>

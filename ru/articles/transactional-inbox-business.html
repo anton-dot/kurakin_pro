@@ -23,16 +23,16 @@
 </head>
 <body data-page="article" data-lang="ru">
 <a class="skip-link" href="#main">Перейти к содержанию</a>
-<header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+<header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="transactional-inbox-business.html" aria-current="page">RU</a><a href="../../en/articles/transactional-inbox-business.html">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#events">События и очереди</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Transactional Inbox: событие пришло дважды, действие должно остаться одним</h1><p class="article-summary">Брокер повторно доставил событие. Как не начислить бонус, не списать деньги и не отправить товар второй раз?</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#events">События и очереди</a><p class="article-kicker"><span>2 мин чтения</span> · <time datetime="2026-10-24">Обновлено 24 октября 2026</time></p><h1>Transactional Inbox: событие пришло дважды, действие должно остаться одним</h1><p class="article-summary">Брокер повторно доставил событие. Как не начислить бонус, не списать деньги и не отправить товар второй раз?</p></div></header>
 <article class="article-content">
 <p>Склад уже принял команду собрать заказ, но подтверждение обработки до брокера не дошло. Сообщение появилось снова. Это не обязательно ошибка отправителя: при надёжной доставке повтор может быть нормальным способом не потерять работу.</p>
 <p>Transactional Inbox нужен на стороне получателя. Он помогает отличить первое выполнение действия от повторной доставки того же сообщения. Однако его надёжность зависит от того, где именно хранится отметка об обработке и какие действия выполняет потребитель.</p>
@@ -50,5 +50,5 @@
 <p>Я бы проверял не только наличие таблицы Inbox, но и восстановление после сбоя между шагами, поведение двух одновременных копий сообщения и возможность безопасного повторного проигрывания истории.</p>
 <p><strong>Transactional Inbox — это память о том, что мы уже сделали. Чтобы она была надёжной, память и само действие должны быть согласованы, а внешние эффекты защищены отдельно.</strong></p>
 </article></main>
-<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
 </body></html>

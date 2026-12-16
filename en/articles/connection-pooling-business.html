@@ -24,13 +24,13 @@
 <body data-page="article" data-lang="en">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-<a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
-<nav class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../experience.html">About</a><a href="index.html">Writing</a><a href="../architecture/index.html" aria-current="page">Architecture</a><a href="../index.html#contact">Contact</a></nav>
+<a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+<nav class="site-nav" aria-label="Main navigation"><a href="/en/">Home</a><a href="../projects.html">Projects</a><a href="../experience.html">About</a><a href="/en/articles/">Writing</a><a href="/en/architecture/" aria-current="page">Architecture</a><a href="/en/#contact">Contact</a></nav>
 <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/connection-pooling-business.html">RU</a><a href="connection-pooling-business.html" aria-current="page">EN</a></div>
 </header>
 <main class="article-page" id="main">
 <header class="article-hero"><div class="article-hero-copy">
-<a class="article-back-link" href="../architecture/index.html#data">Data and databases</a>
+<a class="article-back-link" href="/en/architecture/#data">Data and databases</a>
 <p class="article-kicker"><span>5 min read</span><span>Published <time datetime="2026-08-12">12 August 2026</time></span><span>Updated <time datetime="2026-10-25">25 October 2026</time></span></p>
 <h1>Connection Pooling: Why More Application Instances Should Not Mean More Database Chaos</h1>
 <p class="article-summary">More application instances can overload a shared database. Work through the total connection budget, waiting policy and the settings that matter under load.</p>
@@ -59,8 +59,9 @@
 <p>Connection reuse needs care inside the application too. One customer's context must not leak into the next request. Pooling is not authorisation: access checks and appropriate state cleanup remain necessary regardless of how connections are assigned.</p>
 <p>A proxy also introduces its own failures, upgrades and reconnection behaviour. Following a database restart, clients should not all reconnect without control. Test that recovery together with ordinary traffic spikes; otherwise the mechanism that protects steady-state operation can overwhelm the database during recovery.</p>
 <p>Validate the setup by reaching the maximum application-instance count while some queries become slow and background work continues. Ask where waiting occurs, which operations fail and how the system recovers. Those observations connect the limits to service quality and growth rather than to a number someone once selected in a configuration file.</p>
+<p class="series-back">Related reading · <a href="/en/articles/database-indexing-business.html">Database Indexing: Why Faster Reads Make Writes More Expensive</a></p>
 </article>
 </main>
-<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body>
 </html>

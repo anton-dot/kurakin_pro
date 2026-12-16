@@ -24,13 +24,13 @@
 <body data-page="article" data-lang="en">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-<a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
-<nav class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../experience.html">About</a><a href="index.html">Writing</a><a href="../architecture/index.html" aria-current="page">Architecture</a><a href="../index.html#contact">Contact</a></nav>
+<a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+<nav class="site-nav" aria-label="Main navigation"><a href="/en/">Home</a><a href="../projects.html">Projects</a><a href="../experience.html">About</a><a href="/en/articles/">Writing</a><a href="/en/architecture/" aria-current="page">Architecture</a><a href="/en/#contact">Contact</a></nav>
 <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/database-indexing-business.html">RU</a><a href="database-indexing-business.html" aria-current="page">EN</a></div>
 </header>
 <main class="article-page" id="main">
 <header class="article-hero"><div class="article-hero-copy">
-<a class="article-back-link" href="../architecture/index.html#data">Data and databases</a>
+<a class="article-back-link" href="/en/architecture/#data">Data and databases</a>
 <p class="article-kicker"><span>5 min read</span><span>Published <time datetime="2026-08-12">12 August 2026</time></span><span>Updated <time datetime="2026-10-25">25 October 2026</time></span></p>
 <h1>Database Indexing: Why Faster Reads Make Writes More Expensive</h1>
 <p class="article-summary">An index can improve one screen while adding work elsewhere. Evaluate the complete workload, including the operation that builds the index in production.</p>
@@ -60,8 +60,9 @@
 <p>Usage statistics help identify removal candidates, but an ordinary week may miss month-end reporting, seasonal activity or an incident investigation. Some indexes enforce uniqueness. A quiet read counter is not enough reason to remove them.</p>
 <p>For each candidate, establish its purpose, the constraints it supports, the observation period and how it would be restored. Revisit the collection as the product changes: a retired screen or report can leave the database maintaining a structure that nobody needs.</p>
 <p>A completed optimisation has a concrete outcome: an improved user workflow, measured write and storage overhead, and a safe deployment procedure. If the change did not improve its intended operation, do not retain it merely to preserve evidence that work was done. It will keep consuming resources long after the experiment is forgotten.</p>
+<p class="series-back">Related reading · <a href="/en/articles/connection-pooling-business.html">Connection Pooling: Why More Application Instances Should Not Mean More Database Chaos</a></p>
 </article>
 </main>
-<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+<footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body>
 </html>

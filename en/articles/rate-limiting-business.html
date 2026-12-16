@@ -24,19 +24,19 @@
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="../index.html" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
+      <a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a>
       <nav class="site-nav" aria-label="Main navigation">
-  <a href="../index.html">Home</a>
+  <a href="/en/">Home</a>
   <a href="../projects.html">Projects</a>
   <a href="../experience.html">About</a>
-  <a href="index.html">Writing</a>
-  <a href="../architecture/index.html" aria-current="page">Architecture</a>
-  <a href="../index.html#contact">Contact</a>
+  <a href="/en/articles/">Writing</a>
+  <a href="/en/architecture/" aria-current="page">Architecture</a>
+  <a href="/en/#contact">Contact</a>
 </nav>
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/rate-limiting-business.html">RU</a><a href="rate-limiting-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#api">APIs and integrations</a><p class="article-kicker"><span>2 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Rate Limiting: Reject One Request to Protect Everyone Else</h1><p class="article-summary">One partner sends far too many requests. When does throttling protect the platform, and when does it break a paying customer's expectations?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#api">APIs and integrations</a><p class="article-kicker"><span>2 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Rate Limiting: Reject One Request to Protect Everyone Else</h1><p class="article-summary">One partner sends far too many requests. When does throttling protect the platform, and when does it break a paying customer's expectations?</p></div></header>
       <article class="article-content">
 <p>A partner's retry loop breaks and starts flooding the API. To the server, those requests look legitimate. If it tries to serve all of them, everyone else may experience slow responses or an outage right when they need to work.</p>
 <p>Rate limiting stops one consumer from exhausting shared resources. But the limit is not just infrastructure protection. It becomes part of the product contract.</p>
@@ -53,8 +53,9 @@
 <p>I would start by identifying which workload hurts others and what different operations cost. Then product and engineering can agree on shared quotas, plan-specific allowances and sensible exceptions for legitimate spikes.</p>
 <p>Success is not measured by the number of HTTP 429 responses. It is measured by the service quality protected for other users and how predictably limits work for those who encounter them.</p>
 <p><strong>Rate limiting earns its place when the company can say “not this many requests right now” to one consumer without breaking its promises to everyone else.</strong></p>
+<p class="series-back">Related reading · <a href="/en/articles/backpressure-business.html">Backpressure: When Your System Must Say Not Yet</a></p>
 </article>
     </main>
-    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="../architecture/index.html">IT Architecture for Everyone</a></footer>
+    <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>
 </html>

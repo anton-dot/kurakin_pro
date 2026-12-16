@@ -23,16 +23,16 @@
 </head>
 <body data-page="article" data-lang="ru">
 <a class="skip-link" href="#main">Перейти к содержанию</a>
-<header class="site-header"><a class="brand" href="../../index.html" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
-  <a href="../../index.html">Главная</a>
+<header class="site-header"><a class="brand" href="/" aria-label="Антон Куракин"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Антон Куракин</span></a><nav class="site-nav" aria-label="Основная навигация">
+  <a href="/">Главная</a>
   <a href="../../projects.html">Проекты</a>
   <a href="../../experience.html">О себе</a>
-  <a href="index.html">Статьи</a>
-  <a href="../architecture/index.html" aria-current="page">Архитектура</a>
-  <a href="../../index.html#contact">Контакты</a>
+  <a href="/ru/articles/">Статьи</a>
+  <a href="/ru/architecture/" aria-current="page">Архитектура</a>
+  <a href="/#contact">Контакты</a>
 </nav><div class="lang-switcher" aria-label="Выбор языка"><a href="api-composition-business.html" aria-current="page">RU</a><a href="../../en/articles/api-composition-business.html">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="../architecture/index.html#api">API и интеграции</a><p class="article-kicker"><span>3 мин чтения</span> · <time datetime="2026-10-25">Обновлено 25 октября 2026</time></p><h1>API Composition: клиент покупает услугу, а не знает ваши микросервисы</h1><p class="article-summary">Один экран заказа требует данные из нескольких систем. Почему клиент не должен собирать их сам — и что делать, если один источник не ответил?</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/ru/architecture/#api">API и интеграции</a><p class="article-kicker"><span>3 мин чтения</span> · <time datetime="2026-10-25">Обновлено 25 октября 2026</time></p><h1>API Composition: клиент покупает услугу, а не знает ваши микросервисы</h1><p class="article-summary">Один экран заказа требует данные из нескольких систем. Почему клиент не должен собирать их сам — и что делать, если один источник не ответил?</p></div></header>
 <article class="article-content">
 <p>Покупатель открывает заказ. Ему нужны стоимость, состав покупки, статус оплаты и дата доставки. Для компании это четыре разных области ответственности; иногда каждая живёт в своём сервисе. Покупателю же нужен один понятный экран, а не экскурсия по внутренней архитектуре.</p>
 <p>Если мобильное приложение самостоятельно обращается к нескольким системам, оно начинает разбираться в их адресах, правилах, ошибках и несовместимых изменениях. Это называется независимостью микросервисов, но для клиентской команды часто выглядит как дополнительная работа за чужой счёт.</p>
@@ -60,6 +60,6 @@
 <p><strong>API Composition полезен, когда клиенту нужен цельный продуктовый сценарий, а компании — свобода менять внутренние сервисы. Но внутреннюю сложность нельзя просто спрятать: кто-то должен управлять ею и отвечать за результат.</strong></p>
 </article>
 </main>
-<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="../architecture/index.html">ИТ-архитектура для всех</a></footer>
+<footer class="site-footer"><p>© 2026 Антон Куракин.</p><a href="/ru/architecture/">ИТ-архитектура для всех</a></footer>
 </body>
 </html>
