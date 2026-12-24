@@ -110,6 +110,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/arkiboard.html"/>
   </url>
   <url>
+    <loc>https://kurakin.pro/projects/proj4us.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/proj4us.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/proj4us.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/proj4us.html"/>
+  </url>
+  <url>
+    <loc>https://kurakin.pro/en/projects/proj4us.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/projects/proj4us.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/projects/proj4us.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kurakin.pro/projects/proj4us.html"/>
+  </url>
+  <url>
     <loc>https://kurakin.pro/ru/articles/</loc>
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/"/>
