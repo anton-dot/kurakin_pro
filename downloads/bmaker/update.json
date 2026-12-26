@@ -1,26 +1,26 @@
 {
-    "schemaVersion":  1,
-    "publishedAtUtc":  "2026-12-16T06:26:34.4092066Z",
-    "releases":  {
-                     "web":  {
-                                 "version":  "0.15.29",
-                                 "build":  58,
-                                 "available":  true,
-                                 "url":  "https://b-maker.kurakin.pro/"
-                             },
-                     "windows":  {
-                                     "version":  "0.15.29",
-                                     "build":  58,
-                                     "available":  true,
-                                     "url":  "https://kurakin.pro/downloads/bmaker/B-Maker-Setup-win.zip",
-                                     "sha256":  "beec6fe56464bb2c5ae516bf8cea2dcfe17c3352484d9266920115b5fb152604",
-                                     "sizeBytes":  31579906
-                                 },
-                     "macos":  {
-                                   "version":  "0.15.16",
-                                   "build":  45,
-                                   "available":  true,
-                                   "url":  "https://kurakin.pro/downloads/bmaker/B-Maker-Setup-macos.zip"
-                               }
-                 }
+  "schemaVersion": 1,
+  "publishedAtUtc": "2026-12-26T15:18:19Z",
+  "releases": {
+    "web": {
+      "version": "0.15.29",
+      "build": 58,
+      "available": true,
+      "url": "https://b-maker.kurakin.pro/"
+    },
+    "windows": {
+      "version": "0.15.29",
+      "build": 58,
+      "available": true,
+      "url": "https://kurakin.pro/downloads/bmaker/B-Maker-Setup-win.zip",
+      "sha256": "beec6fe56464bb2c5ae516bf8cea2dcfe17c3352484d9266920115b5fb152604",
+      "sizeBytes": 31579906
+    },
+    "macos": {
+      "version": "0.15.29",
+      "build": 58,
+      "available": true,
+      "url": "https://kurakin.pro/downloads/bmaker/B-Maker-Setup-macos.zip"
+    }
+  }
 }
