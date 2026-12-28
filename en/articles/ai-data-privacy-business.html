@@ -19,7 +19,7 @@
         <p>Embedding pipelines create another data path. Teams should know where source documents are processed, where vectors and metadata are stored, which identifiers remain attached, and how deletion propagates when the source record is removed.</p>
         <p>Debugging and observability are easy places to recreate sensitive data. A production request may respect regional processing while a trace containing the full prompt is exported somewhere else. The same question applies to evaluation datasets built from real conversations.</p>
         <p>Model responses can repeat or transform input information. If outputs are cached, stored in conversation history, or written to another business system, those destinations become part of the data boundary too.</p>
-        <p>An exact search for “piano-731” won’t find a vector derived from that sentence. Ask the team to trace the source document ID through the indexing and deletion jobs as well.</p>
+        <p>Searching the text for “piano-731” can miss a vector derived from that sentence. Ask the team to trace the source document ID through the indexing and deletion jobs as well.</p>
         <h2>Which region are we talking about?</h2>
         <p>The contract might live in one region, the model might process the request in another and a support team might inspect diagnostic logs from a third. For each copy, write down who needs it, where it goes, who can read it and when it disappears.</p>
         <ul>

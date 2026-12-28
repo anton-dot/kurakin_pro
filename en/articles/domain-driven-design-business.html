@@ -6,7 +6,7 @@
         <h2>Available for what?</h2>
         <p>Sales sees an open time slot. Dispatch needs a location and a travel time. The mechanic needs a chance to inspect the machine. Each person can make a perfectly sensible decision with a different meaning of “available.”</p>
         <p>Suppose “rental request” does not hold equipment, while “confirmed reservation” holds it for an agreed interval. These concepts should mean the same thing in discussion, interfaces, tests and the relevant code. This practice is described as <a href="https://martinfowler.com/bliki/UbiquitousLanguage.html" target="_blank" rel="noopener noreferrer">Ubiquitous Language</a>.</p>
-        <p>Start with two actions the company already distinguishes. A customer can request a machine for nine even if the dispatcher can’t yet promise it. The screen, the confirmation email and the code should agree about which action took place.</p>
+        <p>A customer can ask for an excavator at nine even if Dispatch can’t promise one yet. For a real test of that vocabulary, read the email Sales sends the customer.</p>
         <p>Finance may care about the amount and refund terms of a deposit. Dispatch may need only confirmation that the deposit requirement has been met. A <a href="bounded-context-business.html">Bounded Context</a> defines where a particular model applies. Agree on the facts that cross that boundary.</p>
         <h2>Test two neighboring reservations</h2>
         <p>Suppose this rental company requires a thirty-minute inspection after a return. Travel takes an hour. With an 8 a.m. return, reject a guaranteed 9 a.m. arrival. Allow 9:30 if the machine passes inspection and the transport crew is available.</p>

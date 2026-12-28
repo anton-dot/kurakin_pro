@@ -56,7 +56,7 @@
         <p>A dealer discount raises a different question. Who else could receive the cached answer? Keep personal terms out of a shared public response. A perfectly current price can still belong to the wrong shopper.</p>
         <h2>What will the database see at noon?</h2>
         <p>At 1,000 reads per second with a 95% hit rate, only 50 reach the database. Flush everything and that figure could briefly jump twentyfold. Try expiring a popular item under load. Can one request refill it while the others wait? What if that request fails?</p>
-        <p>Microsoft’s <a href="https://learn.microsoft.com/en-us/azure/architecture/best-practices/caching" target="_blank" rel="noopener noreferrer">caching guidance</a> covers refresh strategies and distributed copies. For the store, save the timing of that last pre-noon request. You’ll need it to reproduce the disappearing discount.</p>
+        <p>Microsoft’s <a href="https://learn.microsoft.com/en-us/azure/architecture/best-practices/caching" target="_blank" rel="noopener noreferrer">caching guidance</a> covers refresh strategies and distributed copies. For the store, save the timing of that last pre-noon request. You’ll need it to reproduce the reappearing discount.</p>
         <p class="series-back">Related reading · <a href="/en/articles/semantic-cache-business.html">Does a semantic cache actually save money on AI support?</a></p>
       </article>
     </main>

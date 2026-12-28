@@ -39,7 +39,7 @@
       <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#cloud">Cloud and infrastructure</a><p class="article-kicker"><time datetime="2026-08-13">Published Aug 13, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>Blue-green deployment after the first truck leaves the warehouse</h1><p class="article-summary">Switching back takes a minute. What happens to shipping requests the new version sent before the rollback?</p></div></header>
       <article class="article-content">
         <p>At 5 p.m. the warehouse switches to Green. At 5:04 it switches back to Blue. At 5:10 two trucks pull up for the same shipment.</p>
-        <p>Ask the release engineer and the rollback went beautifully. The second driver has a few questions.</p>
+        <p>The release engineer calls the rollback a success. The second driver has a few questions.</p>
         <h2>What happened in four minutes?</h2>
         <p>At 5:01 Green requests a truck. At 5:03 the carrier assigns one, but its confirmation is delayed. At 5:04 the dispatcher is back in Blue, sees no confirmation and clicks “Request truck.”</p>
         <p>In a blue-green deployment, Blue serves customers while the team starts, tests and warms up Green. Once Green is ready, the team switches routing. That separation of preparation and cutover is central to Martin Fowler’s <a href="https://martinfowler.com/bliki/BlueGreenDeployment.html" target="_blank" rel="noopener noreferrer">original description</a>. Sending the dispatcher back to Blue changes where the next click goes. The carrier still has the first request.</p>

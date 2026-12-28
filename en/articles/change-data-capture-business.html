@@ -8,17 +8,17 @@
 <meta content="Anton Kurakin" name="author"/>
 <meta content="light" name="color-scheme"/>
 <meta content="article" property="og:type"/>
-<meta content="Change data capture and the order that came back from the dead" property="og:title"/>
+<meta content="How change data capture can bring back a canceled order" property="og:title"/>
 <meta content="A cancellation reaches search in a minute. Half an hour later the order is back in transit. The trouble starts when a snapshot meets live updates." property="og:description"/>
 <meta content="https://kurakin.pro/en/articles/change-data-capture-business.html" property="og:url"/>
 <meta content="https://kurakin.pro/assets/img/article-notes.png" property="og:image"/>
 <meta content="2026-08-12" property="article:published_time"/>
 <meta content="2026-12-28" property="article:modified_time"/>
-<title>Change data capture and the order that came back from the dead — Anton Kurakin</title>
+<title>How change data capture can bring back a canceled order — Anton Kurakin</title>
 <link href="https://kurakin.pro/en/articles/change-data-capture-business.html" rel="canonical"/>
 <link href="https://kurakin.pro/en/articles/change-data-capture-business.html" hreflang="en" rel="alternate"/>
 <link href="https://kurakin.pro/ru/articles/change-data-capture-business.html" hreflang="ru" rel="alternate"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Change data capture and the order that came back from the dead","description":"A cancellation reaches search in a minute. Half an hour later the order is back in transit. The trouble starts when a snapshot meets live updates.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/change-data-capture-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How change data capture can bring back a canceled order","description":"A cancellation reaches search in a minute. Half an hour later the order is back in transit. The trouble starts when a snapshot meets live updates.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/change-data-capture-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
 <link href="../../assets/img/logo-icon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/styles.css" rel="stylesheet"/>
 </head>
@@ -37,7 +37,7 @@
 <div aria-label="Language selection" class="lang-switcher"><a href="../../ru/articles/change-data-capture-business.html">RU</a><a aria-current="page" href="change-data-capture-business.html">EN</a></div>
 </header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#analytics">Data and analytics</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>Change data capture and the order that came back from the dead</h1><p class="article-summary">A cancellation reaches search in a minute. Half an hour later the order is back in transit. The trouble starts when a snapshot meets live updates.</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#analytics">Data and analytics</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>How change data capture can bring back a canceled order</h1><p class="article-summary">A cancellation reaches search in a minute. Half an hour later the order is back in transit. The trouble starts when a snapshot meets live updates.</p></div></header>
 <article class="article-content">
         <p>At 10:00 the team starts building a search index. At 10:05 the customer cancels an order. At 10:06 search shows the cancellation. At 10:30 the index build finishes and the order is back in transit.</p>
         <p>Support has one angry customer. Engineering has two successful job reports.</p>

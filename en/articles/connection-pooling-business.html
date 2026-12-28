@@ -40,7 +40,7 @@
         <p>According to the query log, twenty milliseconds of work. The connection stayed on the clock for the other 1,980.</p>
         <h2>How to tie up a hundred connections</h2>
         <p>Suppose the application borrows a connection from a pool, reads an order and calls a shipping company. It hangs on to the connection while the carrier calculates a rate. Finally it writes the quote and returns the connection.</p>
-        <p>At a steady 50 requests a second, holding each connection for two seconds requires about 100 connections on average. Twenty milliseconds of database work per request adds up to just one second of work per second. The database can look remarkably quiet while callers wait for a free slot.</p>
+        <p>At a steady 50 requests a second, holding each connection for two seconds requires about 100 connections on average. With 20 milliseconds of query time per request, that same workload averages just one active query. The database can look remarkably quiet while callers wait for a free slot.</p>
         <p>Where the business rules allow it, release the connection before calling the carrier. Borrow one again to save the result and check that the order hasn’t changed in the meantime. Splitting a transaction without that last check can put yesterday’s quote on today’s order.</p>
         <h2>Count all the pools</h2>
         <p>Eight application instances with a limit of 20 connections each can request 160 in total. Scale to twelve and the ceiling rises to 240. Add background jobs, reporting tools and any extra instances that coexist during deployment.</p>
