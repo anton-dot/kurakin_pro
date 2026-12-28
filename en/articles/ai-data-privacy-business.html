@@ -1,76 +1,36 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Follow a document through proofreading, history, diagnostics and backups. Separate questions for your team from questions for the provider."><meta name="author" content="Anton Kurakin"><meta name="color-scheme" content="light"><meta property="og:type" content="article"><meta property="og:title" content="What goes to the model with an employee’s request?"><meta property="og:description" content="Follow a document through proofreading, history, diagnostics and backups. Separate questions for your team from questions for the provider."><meta property="og:url" content="https://kurakin.pro/en/articles/ai-data-privacy-business.html"><meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png"><meta property="article:published_time" content="2026-08-12"><meta property="article:modified_time" content="2026-12-16"><title>What goes to the model with an employee’s request? — Anton Kurakin</title><link rel="canonical" href="https://kurakin.pro/en/articles/ai-data-privacy-business.html"><link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ai-data-privacy-business.html"><link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ai-data-privacy-business.html"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What goes to the model with an employee’s request?","description":"Follow a document through proofreading, history, diagnostics and backups. Separate questions for your team from questions for the provider.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/en/articles/ai-data-privacy-business.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script><link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/styles.css"></head><body data-page="article" data-lang="en"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A fictional piano order and three unusual phrases can reveal how much of a document an AI editor sends, logs and keeps."><meta name="author" content="Anton Kurakin"><meta name="color-scheme" content="light"><meta property="og:type" content="article"><meta property="og:title" content="Where does your contract go when you ask AI to check a comma?"><meta property="og:description" content="A fictional piano order and three unusual phrases can reveal how much of a document an AI editor sends, logs and keeps."><meta property="og:url" content="https://kurakin.pro/en/articles/ai-data-privacy-business.html"><meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png"><meta property="article:published_time" content="2026-08-12"><meta property="article:modified_time" content="2026-12-28"><title>Where does your contract go when you ask AI to check a comma? — Anton Kurakin</title><link rel="canonical" href="https://kurakin.pro/en/articles/ai-data-privacy-business.html"><link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ai-data-privacy-business.html"><link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ai-data-privacy-business.html"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Where does your contract go when you ask AI to check a comma?","description":"A fictional piano order and three unusual phrases can reveal how much of a document an AI editor sends, logs and keeps.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":"https://kurakin.pro/en/articles/ai-data-privacy-business.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script><link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/styles.css"></head><body data-page="article" data-lang="en"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="/en/" aria-label="Anton Kurakin"><img class="brand-logo" src="../../assets/img/logo-icon.svg" alt="" width="42" height="42"><span class="brand-text">Anton Kurakin</span></a><nav class="site-nav" aria-label="Main navigation">
   <a href="/en/">Home</a>
   <a href="/en/projects.html">Projects</a>
   <a href="/en/experience.html">About</a>
   <a href="/en/articles/">Writing</a>
   <a href="/en/architecture/" aria-current="page">Architecture</a>
   <a href="/en/#contact">Contact</a>
-</nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/ai-data-privacy-business.html">RU</a><a href="ai-data-privacy-business.html" aria-current="page">EN</a></div></header><main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#ai">AI architecture</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-16">Updated Dec 16, 2026</time> <span>6 min read</span></p><h1>What goes to the model with an employee’s request?</h1><p class="article-summary">Follow a document through proofreading, history, diagnostics and backups. Separate questions for your team from questions for the provider.</p></div></header><article class="article-content"><p>An employee asks for help with commas. A contract, pricing schedules and two directors’ signatures go along for the ride. The request form truthfully says “proofreading.”</p>
-<h2>What AI data residency actually means</h2>
-<p>Data residency describes where data is stored or processed as part of the chosen architecture and provider setup. For AI, that needs to include more than the final model endpoint.</p>
-<p>A prompt may contain personal information, internal documents, customer records, or trade secrets. Retrieval can add documents that the user never typed. Observability can copy the prompt and response into another system. Embeddings can create another representation of sensitive source data. A provider may retain operational data under conditions that differ from the application's own retention policy.</p>
-<p>So “the model runs in region X” is useful information, but it is not a complete residency answer.</p>
-<p>Repeat the check with a single selected sentence. Compare what the interface highlights with what the application actually prepares for submission. A helpful editor may append surrounding paragraphs, a project name and a change history. Ask which of those improve punctuation enough to justify including them.</p>
-<h2>Residency, sovereignty, and localization are not the same thing</h2>
-<p>These terms are often mixed together, but they describe different concerns.</p>
-<ul>
-<li><strong>Data residency</strong> is about the locations where data is stored or processed in the actual system design and provider arrangement.</li>
-<li><strong>Data sovereignty</strong> is about the legal and governance environment that can apply to data and the organizations handling it.</li>
-<li><strong>Data localization</strong> can refer to a requirement or business constraint that certain data remain within a particular location or boundary.</li>
-</ul>
-<p>The architecture consequence is the same: do not reduce the decision to a cloud-region dropdown. Legal requirements, customer commitments, security policy, operational support, and the real technical data flow all have to line up.</p>
-<h2>Map the complete AI data path</h2>
-<p>A useful residency review follows the data from the user to every system that can receive a copy or derivative.</p>
-<h3>Prompts and model inputs</h3>
-<p>Start with the obvious path: what fields are sent to the model, which can be removed, and which need masking or tokenization. Data minimization is usually more useful than trying to protect data the model never needed in the first place.</p>
-<h3>RAG and retrieved documents</h3>
-<p>With <a href="rag-business.html">retrieval-augmented generation</a>, the user prompt may be small while retrieved context contains sensitive material. Authorization must be enforced before documents enter the model context, not after the answer is generated.</p>
-<h3>Embeddings and vector stores</h3>
-<p>Embedding pipelines create another data path. Teams should know where source documents are processed, where vectors and metadata are stored, which identifiers remain attached, and how deletion propagates when the source record is removed.</p>
-<h3>Logs, traces, and evaluation data</h3>
-<p>Debugging and observability are easy places to recreate sensitive data. A production request may respect regional processing while a trace containing the full prompt is exported somewhere else. The same question applies to evaluation datasets built from real conversations.</p>
-<h3>Outputs, caches, and conversation memory</h3>
-<p>Model responses can repeat or transform input information. If outputs are cached, stored in conversation history, or written to another business system, those destinations become part of the data boundary too.</p>
-<h3>Fine-tuning and provider data use</h3>
-<p>If data is used for fine-tuning, model improvement, or another persistent provider-side process, treat that as a separate data flow with its own purpose, retention, access, and deletion rules. Do not assume the terms for an API call and a training workflow are identical.</p>
-<h2>Questions to ask an AI provider</h2>
-<p>Provider selection should answer operational questions, not just display a region name on a feature page.</p>
-<ul>
-<li>Where are prompts and responses processed?</li>
-<li>Where can they be stored, logged, backed up, or inspected for support?</li>
-<li>What retention options exist, and what is retained even when application logging is disabled?</li>
-<li>Can customer data be used for training or product improvement, and under which service terms?</li>
-<li>Which additional processors or services can receive the data?</li>
-<li>Can administrators or support staff access content, and from where?</li>
-<li>Do embeddings, files, assistants, batch jobs, or other product features have different residency behavior from basic inference?</li>
-<li>How are deletion and account termination handled across stored data?</li>
-</ul>
-<p>The answers should become architecture constraints and operational controls, not a document that only procurement has seen.</p>
-<h2>Architecture options</h2>
-<p><strong>External model with approved regional processing.</strong> This is often the simplest option when provider capabilities and business requirements align. It preserves access to managed AI services while keeping explicit boundaries around allowed data.</p>
-<p><strong>AI gateway with minimization and policy controls.</strong> A gateway can centralize provider selection, masking, request policies, and logging rules. It does not solve residency by itself, but it creates one place to enforce decisions. This is one of the reasons an <a href="llm-gateway-business.html">LLM gateway</a> can become useful as AI usage spreads.</p>
-<p><strong>Separate workflows by data class.</strong> Public or low-sensitivity workloads can use one path, while confidential workloads use a stricter provider, region, or deployment. Not every AI request needs the most expensive boundary.</p>
-<p><strong>Self-hosted or isolated deployment.</strong> This can provide tighter control when the requirement genuinely demands it, but the company takes on more infrastructure, model operations, security, capacity, and lifecycle responsibility. “Keep everything inside” is a valid constraint only when the operational cost is understood.</p>
-<h2>What the business gets</h2>
-<p>Clear residency rules make AI adoption easier to govern because teams know which use cases can move quickly and which require a different architecture. They also make customer and procurement conversations more concrete: instead of promising that “AI is secure,” the company can describe where each data class is allowed to go.</p>
-<p>Customers get a more predictable treatment of their information. Product teams get boundaries they can design against instead of discovering them after launch.</p>
-<h2>What we pay for stricter residency</h2>
-<p>Stricter boundaries can reduce provider choice, delay access to new features, increase infrastructure cost, add latency, and create more operational work. Masking and minimization also require product decisions because removing context can reduce answer quality.</p>
-<p>The wrong response is to make every workload equally restrictive. The other wrong response is to ignore the boundary because the AI feature is still “only a pilot.” Pilots often become production dependencies faster than their data architecture matures.</p>
-<h2>What to ask before the decision</h2>
-<ul>
-<li>Which data categories can enter the AI workflow?</li>
-<li>Which fields does the model actually need?</li>
-<li>Where are prompts, retrieved documents, embeddings, logs, outputs, and backups processed or stored?</li>
-<li>Does retrieval enforce the same permissions as the source system?</li>
-<li>Which provider features change the data path?</li>
-<li>What is retained, for how long, and how is it deleted?</li>
-<li>Which workloads need strict regional boundaries and which do not?</li>
-<li>Who owns the policy when a new model or provider is introduced?</li>
-</ul>
-<h2>A travel diary for a fictional contract</h2>
-<p>Create a test document with a fictional party and a distinctive phrase. Follow it through an approved test environment. What text gets extracted? Which attachments come along? Who can see diagnostic copies and who handles deletion? Ask the provider about stages outside your view.</p>
-<p>File storage, processing location and support access deserve separate answers for the actual service and configuration in use.</p>
-<p>Make sending a selected paragraph easy. Preview the full outgoing text including automatically supplied material. Decide whether proofreading really needs <a href="/en/articles/ai-memory-business.html">persistent memory</a>.</p>
-<p class="series-back"><a href="/en/ai/">All articles on AI</a></p></article></main><footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer></body></html>
+</nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/ai-data-privacy-business.html">RU</a><a href="ai-data-privacy-business.html" aria-current="page">EN</a></div></header><main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#ai">AI architecture</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>4 min read</span></p><h1>Where does your contract go when you ask AI to check a comma?</h1><p class="article-summary">A fictional piano order and three unusual phrases can reveal how much of a document an AI editor sends, logs and keeps.</p></div></header><article class="article-content">
+        <p>A comma can weigh forty pages. Add two price lists if the editor includes attachments when someone clicks “Check selection.”</p>
+        <p>There are perfectly reasonable arguments for sending the previous paragraph for style, the next one for context and the revision history to see what changed. Put those decisions together and you’ve built a button that does something quite different from what its label promises.</p>
+        <h2>Thirty blue grand pianos</h2>
+        <p>Try this in an approved test environment. Draw up a fictional contract for thirty blue grand pianos. Put <strong>piano-731</strong> in the sentence you’ll select, <strong>bench-284</strong> in the next paragraph and <strong>tour-602</strong> in a reviewer’s comment.</p>
+        <p>Select the piano sentence and run the proofreader. Have the developer show you the outgoing request. If the bench went along, you’ve learned something about the selection. If the tour made it too, ask whether the person using the editor can even see those comments.</p>
+        <p>Repeat the test with a fresh set of markers and leave the button alone. Some editors upload a document in the background, well before anyone asks for help. That second run helps distinguish a background sync from a model request.</p>
+        <h2>Follow the copies</h2>
+        <p>The actual request matters more than what the model happens to mention in its answer. A perfectly punctuated sentence tells you nothing about whether a price list traveled with it.</p>
+        <p>With <a href="rag-business.html">retrieval-augmented generation</a>, a search step can add documents the employee never selected. Check permissions before those passages enter the model’s context. Then follow the less visible copies.</p>
+        <p>Embedding pipelines create another data path. Teams should know where source documents are processed, where vectors and metadata are stored, which identifiers remain attached, and how deletion propagates when the source record is removed.</p>
+        <p>Debugging and observability are easy places to recreate sensitive data. A production request may respect regional processing while a trace containing the full prompt is exported somewhere else. The same question applies to evaluation datasets built from real conversations.</p>
+        <p>Model responses can repeat or transform input information. If outputs are cached, stored in conversation history, or written to another business system, those destinations become part of the data boundary too.</p>
+        <p>An exact search for “piano-731” won’t find a vector derived from that sentence. Ask the team to trace the source document ID through the indexing and deletion jobs as well.</p>
+        <h2>Which region are we talking about?</h2>
+        <p>The contract might live in one region, the model might process the request in another and a support team might inspect diagnostic logs from a third. For each copy, write down who needs it, where it goes, who can read it and when it disappears.</p>
+        <ul>
+        <li><strong>Data residency</strong> is about the locations where data is stored or processed in the actual system design and provider arrangement.</li>
+        <li><strong>Data sovereignty</strong> is about the legal and governance environment that can apply to data and the organizations handling it.</li>
+        <li><strong>Data localization</strong> can refer to a requirement or business constraint that certain data remain within a particular location or boundary.</li>
+        </ul>
+        <p>Ask the provider about the features you actually enabled. File uploads, batch processing and embeddings may follow different paths from an ordinary text request. Check what the provider retains for support, what goes into backups and whether the agreement permits reuse for training. Turning off your application’s logs settles only one of those questions.</p>
+        <h2>Give the employee two useful buttons</h2>
+        <p>“Proofread selection” can send just the highlighted words. “Compare contract and exhibits” needs more material. Let the employee preview the attachments and any automatically added context before sending them.</p>
+        <p>An <a href="llm-gateway-business.html">LLM gateway</a> can route each task to an approved provider, strip unnecessary fields and apply logging rules. An isolated deployment might be worth the operating expense for a particularly sensitive collection. Whichever route you choose, run the piano test again after changing the editor.</p>
+        <p>One last place to look is the next conversation. If a brand-new document prompts the assistant to offer you a matching piano bench, it’s time to ask why a proofreader needs <a href="/en/articles/ai-memory-business.html">persistent memory</a>.</p>
+        <p class="series-back"><a href="/en/ai/">All articles on AI</a></p>
+      </article></main><footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer></body></html>

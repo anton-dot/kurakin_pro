@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Connect customer complaints to specific operations, build actionable signals and test observability without collecting unlimited or sensitive telemetry.">
+<meta name="description" content="Support has a document number. Engineering has a chart full of successful uploads. Can they trace that file and find everyone else stuck at the same step?">
 <meta name="author" content="Anton Kurakin">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Observability: Why Knowing That the System Broke Is Not Enough">
-<meta property="og:description" content="Connect customer complaints to specific operations, build actionable signals and test observability without collecting unlimited or sensitive telemetry.">
+<meta property="og:title" content="Observability and the case of the missing contract">
+<meta property="og:description" content="Support has a document number. Engineering has a chart full of successful uploads. Can they trace that file and find everyone else stuck at the same step?">
 <meta property="og:url" content="https://kurakin.pro/en/articles/observability-business.html">
 <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
 <meta property="article:published_time" content="2026-08-12">
-<meta property="article:modified_time" content="2026-10-29">
-<title>Observability: Why Knowing That the System Broke Is Not Enough - Anton Kurakin</title>
+<meta property="article:modified_time" content="2026-12-28">
+<title>Observability and the case of the missing contract — Anton Kurakin</title>
 <link rel="canonical" href="https://kurakin.pro/en/articles/observability-business.html">
 <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/observability-business.html">
 <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/observability-business.html">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Observability: Why Knowing That the System Broke Is Not Enough","description":"Connect customer complaints to specific operations, build actionable signals and test observability without collecting unlimited or sensitive telemetry.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-10-29","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/observability-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Observability and the case of the missing contract","description":"Support has a document number. Engineering has a chart full of successful uploads. Can they trace that file and find everyone else stuck at the same step?","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/observability-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
 <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/styles.css">
 </head>
@@ -36,35 +36,31 @@
 <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/observability-business.html">RU</a><a href="observability-business.html" aria-current="page">EN</a></div>
 </header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#scale">Scaling and reliability</a><p class="article-kicker"><time datetime="2026-08-12">12 Aug 2026</time><span aria-hidden="true">·</span><span>Updated <time datetime="2026-10-29">29 Oct 2026</time></span><span aria-hidden="true">·</span><span>5 min read</span></p><h1>Observability: Why Knowing That the System Broke Is Not Enough</h1><p class="article-summary">A missing document, healthy servers and several teams reporting success. Which evidence helps reconstruct the failure and decide what to do?</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#scale">Scaling and reliability</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>3 min read</span></p><h1>Observability and the case of the missing contract</h1><p class="article-summary">Support has a document number. Engineering has a chart full of successful uploads. Can they trace that file and find everyone else stuck at the same step?</p></div></header>
 <article class="article-content">
-<p>A customer uploads a document and waits for the checked version. Support can see that the file was accepted. The API team reports a successful response, workers show no errors, and infrastructure has spare capacity. Yet the document is missing. The company needs a fairly simple answer: where did the work stop, and who else is affected?</p>
-<p>If answering that question requires every developer to join a call and hear the story again, the system has an observability problem. Another dashboard will not necessarily solve it. The team needs to follow an operation, test a suspected cause and choose an action that helps the customer.</p>
-<h2>Define the work that must actually finish</h2>
-<p>Here, a successful HTTP response only confirms receipt of a file. Validation, processing and delivery of the result happen later. Each component can report local success while the handoff between two components is broken.</p>
-<p>Measure document progress as well as API calls: accepted work, completed work, unfinished age and the stage where progress stopped. For asynchronous processing, the age of outstanding operations is especially useful. A quick “accepted” response says little about when the customer receives a result.</p>
-<p>Define legitimate outcomes too. A document rejected for a clear validation reason is different from a processing failure, but the user needs to receive either outcome. Work that disappears must not look healthy simply because nobody recorded an error.</p>
-<h2>Different signals answer different questions</h2>
-<p>Metrics show scope: whether processing is slowing, how much work is unfinished and which versions or stages differ from the rest. A platform-wide average may hide a small affected group. Useful dimensions and latency distributions help expose cases that an average conceals.</p>
-<p>Logs explain individual events: processing started, validation finished, a dependency rejected a request. Consistent field names and links to the operation make those entries useful. “Processing error”, without context, often means another conversation with whoever wrote the message.</p>
-<p><a href="distributed-tracing-business.html">Traces</a> connect instrumented steps across components. They show where a particular execution waited, but do not replace an aggregate quality measure. One captured failure does not tell us how many customers experienced it.</p>
-<p>These are not three mandatory purchases. A small application may need only good metrics and correlated logs. Nor is “monitoring detects; observability explains” a clean boundary: monitoring can support diagnosis too. What matters is which questions the evidence can answer, not the label on the product.</p>
-<h2>Connect evidence without confusing identities</h2>
-<p>A stable document-operation ID can connect acceptance, queueing, processing attempts and the outcome. A trace ID helps within a particular execution; it need not be the business ID. Another attempt may create a new trace while still belonging to the same operation.</p>
-<p>Service versions, configuration changes and feature variants help compare behaviour around a release. Timing alone does not prove causation. The document mix or a supplier's behaviour may have changed at the same time. Diagnosis should help test those alternatives rather than automatically blame the last deployment.</p>
-<p>Context must survive queues as well as direct calls. Otherwise the history stops exactly where the customer stopped waiting for a synchronous response. The <a href="https://opentelemetry.io/docs/concepts/context-propagation/" target="_blank" rel="noopener noreferrer">OpenTelemetry context propagation guide</a> describes how signals can be connected and why trust boundaries matter.</p>
-<h2>Not every graph deserves to wake someone</h2>
-<p>An alert is useful when it calls for an action. A sudden increase in document completion time may need immediate attention. Gradual storage growth may need a planned task. An isolated technical spike without customer impact may only need to remain available as evidence.</p>
-<p>An urgent alert needs an owner, the affected workflow and a way to establish the extent of the problem. Dozens of notifications for one failure rarely make the situation clearer. <a href="https://sre.google/sre-book/monitoring-distributed-systems/" target="_blank" rel="noopener noreferrer">Google SRE's monitoring guidance</a> emphasises meaningful symptoms and actionable responses.</p>
-<p>Missing data needs attention too. When collection fails, an error chart may look unusually quiet. Zero failures and unknown state must remain distinct. An independent check of the customer journey can also detect failures that occur before requests reach the application.</p>
-<h2>Detail has a cost and an access policy</h2>
-<p>Do not put every document identifier into the labels of every metric. In a time-series system, new label combinations create additional series with storage and processing costs. Individual investigations are usually better served by suitable logs or traces with controlled access. The <a href="https://prometheus.io/docs/practices/naming/" target="_blank" rel="noopener noreferrer">Prometheus naming guidance</a> explains this high-cardinality problem.</p>
-<p>Logging the uploaded file “just in case” creates another copy of customer information. Diagnosis usually needs the stage, failure category and approved technical attributes, not the whole document. Retention, access restrictions and secret removal must cover telemetry too. The <a href="https://opentelemetry.io/docs/security/handling-sensitive-data/" target="_blank" rel="noopener noreferrer">OpenTelemetry sensitive-data guidance</a> is a useful reference.</p>
-<p>Collection itself can slow down or fail. Exporting diagnostics should not create an unlimited queue inside the application. Buffers need limits, and dropped telemetry needs visibility. A required business audit record is a separate obligation; a sampled trace is not a quiet substitute for it.</p>
-<h2>Test the diagnostic path with one support case</h2>
-<p>Take a deliberately stuck test document and ask an on-call engineer who did not build the processor to investigate. Where did it stop? Which customers are affected? What is established, and what is still a hypothesis? How will the team know whether an intervention worked?</p>
-<p>That exercise tends to produce a useful list of gaps: a missing queue identifier, unknown task age or no way to compare versions. Fixing those gaps is more valuable than adding another general health screen. Repeat the exercise after changes; the diagnostic path can break just as ordinary application behaviour does.</p>
-</article>
+        <p>“Did you get the contract?”</p>
+        <p>“Yes, 17 minutes ago.”</p>
+        <p>“Where is it?”</p>
+        <p>This is often where somebody asks the customer to send the file again, complete with prices and signatures. I’d like to get a little further with just the document number.</p>
+        <h2>Count the documents that went quiet</h2>
+        <p>Suppose the system accepted 600 documents between nine and ten. At noon, 572 have results and 24 have a reason for rejection. Four are unaccounted for. No worker reported an error.</p>
+        <p>There’s a small accounting trick here. Follow those exact 600 documents. Subtracting the number finished during the hour from the number received during the hour could mix in yesterday’s backlog.</p>
+        <p>Three of the four may be awaiting manual review within the promised time. That leaves one contract to investigate. Start with its last recorded step.</p>
+        <h2>What did the system see?</h2>
+        <p>Metrics show whether the delay affects one queue, one file type or the whole service. Logs can identify the worker that accepted our contract and what it did next.</p>
+        <p><a href="distributed-tracing-business.html">Traces</a> connect instrumented steps across components. They show where a particular execution waited, but do not replace an aggregate quality measure. One captured failure does not tell us how many customers experienced it.</p>
+        <p>A stable document-operation ID can connect acceptance, queueing, processing attempts and the outcome. A trace ID helps within a particular execution. It need not be the business ID. Another attempt may create a new trace while still belonging to the same operation.</p>
+        <p>Suppose the last record says “Queued for signature verification.” Can the next worker find that operation, and did it record a result? Look for other documents with the same last step, service version and processing window.</p>
+        <p>Context must survive queues as well as direct calls. Otherwise the history stops exactly where the customer stopped waiting for a synchronous response. The <a href="https://opentelemetry.io/docs/concepts/context-propagation/" target="_blank" rel="noopener noreferrer">OpenTelemetry context propagation guide</a> describes how signals can be connected and why trust boundaries matter.</p>
+        <h2>Which signal should wake someone up?</h2>
+        <p>I’d page the team over a growing number of documents past their promised completion time. A short spike in queue depth that clears well within the deadline might warrant a look in the morning. <a href="https://sre.google/sre-book/monitoring-distributed-systems/" target="_blank" rel="noopener noreferrer">Google’s SRE monitoring guidance</a> discusses how to turn a symptom into an actionable alert.</p>
+        <p>Missing data needs attention too. When collection fails, an error chart may look unusually quiet. Zero failures and unknown state must remain distinct. An independent check of the customer journey can also detect failures that occur before requests reach the application.</p>
+        <h2>Investigate without making another copy of the contract</h2>
+        <p>Do not put every document identifier into the labels of every metric. In a time-series system, new label combinations create additional series with storage and processing costs. Individual investigations are usually better served by suitable logs or traces with controlled access. The <a href="https://prometheus.io/docs/practices/naming/" target="_blank" rel="noopener noreferrer">Prometheus naming guidance</a> explains this high-cardinality problem.</p>
+        <p>Log the stage, type of failure and approved technical details. Limit access and retention. <a href="https://opentelemetry.io/docs/security/handling-sensitive-data/" target="_blank" rel="noopener noreferrer">OpenTelemetry’s guidance on sensitive data</a> can help decide what to leave out.</p>
+        <p>For a drill, give the on-call engineer one document number. Can they tell support whether it’s safe to resume processing? Can they find the other affected customers?</p>
+        <p>After the fix, pull up the original 600 again. New errors may have fallen to zero while that fourth contract is still waiting for somebody to do something.</p>
+      </article>
 </main>
 <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body>

@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Count the minutes available for checking refunds and follow what happens to a rejection.">
+<meta name="description" content="An AI assistant proposes 480 refunds per shift. With four hours available for review, one employee has 30 seconds to check a transaction that takes 90.">
 <meta name="author" content="Anton Kurakin"><meta name="color-scheme" content="light">
-<meta property="og:type" content="article"><meta property="og:title" content="How much time does a human AI reviewer actually have?"><meta property="og:description" content="Count the minutes available for checking refunds and follow what happens to a rejection."><meta property="og:url" content="https://kurakin.pro/en/articles/human-in-loop-ai.html"><meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png"><meta property="article:published_time" content="2026-08-12"><meta property="article:modified_time" content="2026-12-16">
-<title>How much time does a human AI reviewer actually have? — Anton Kurakin</title>
+<meta property="og:type" content="article"><meta property="og:title" content="How much time does a human reviewer really have to check AI decisions?"><meta property="og:description" content="An AI assistant proposes 480 refunds per shift. With four hours available for review, one employee has 30 seconds to check a transaction that takes 90."><meta property="og:url" content="https://kurakin.pro/en/articles/human-in-loop-ai.html"><meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png"><meta property="article:published_time" content="2026-08-12"><meta property="article:modified_time" content="2026-12-28">
+<title>How much time does a human reviewer really have to check AI decisions? — Anton Kurakin</title>
 <link rel="canonical" href="https://kurakin.pro/en/articles/human-in-loop-ai.html"><link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/human-in-loop-ai.html"><link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/human-in-loop-ai.html">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How much time does a human AI reviewer actually have?","description":"Count the minutes available for checking refunds and follow what happens to a rejection.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/en/articles/human-in-loop-ai.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How much time does a human reviewer really have to check AI decisions?","description":"An AI assistant proposes 480 refunds per shift. With four hours available for review, one employee has 30 seconds to check a transaction that takes 90.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":"https://kurakin.pro/en/articles/human-in-loop-ai.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
 <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/styles.css">
 </head>
 <body data-page="article" data-lang="en"><a class="skip-link" href="#main">Skip to content</a>
@@ -19,23 +19,23 @@
   <a href="/en/architecture/" aria-current="page">Architecture</a>
   <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/human-in-loop-ai.html">RU</a><a href="human-in-loop-ai.html" aria-current="page">EN</a></div></header>
-<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#ai">AI architecture</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-16">Updated Dec 16, 2026</time> <span>2 min read</span></p><h1>How much time does a human AI reviewer actually have?</h1><p class="article-summary">Count the minutes available for checking refunds and follow what happens to a rejection.</p></div></header>
-<article class="article-content"><p>The smiling person in the process diagram has no lunch break, holidays, calls or appearances in other diagrams. I would like to see their calendar.</p>
-<h2>Not every step needs approval</h2>
-<p>Drafting a summary, sorting requests and proposing a reply are relatively reversible tasks. Changing bank details, access rights or contractual obligations is very different.</p>
-<p>Classify actions by consequences, not just by how confident the model sounds. High confidence is not evidence that payment details are correct. Consequential actions need explicit boundaries on autonomy.</p>
-<h2>Give the reviewer something to review</h2>
-<p>Meaningful oversight shows the original request, relevant evidence, exact parameters, expected effect and important exceptions. If the evidence conflicts, expose the conflict instead of hiding it beneath a fluent summary.</p>
-<p>People must be able to reject or modify the action without asking engineering for help. Bulk approval is risky when the volume makes individual review physically unrealistic.</p>
-<h2>An approval can go stale</h2>
-<p>The customer's state may change while the employee reviews the proposal. Before execution, the system should recheck current state and the initiator's permissions. Otherwise a correct decision based on old facts becomes a wrong action.</p>
-<p>The audit trail should record what the model proposed, what the human saw, what they changed and what actually executed. That helps investigate mistakes and improve the review process itself.</p>
-<h2>When the human becomes the bottleneck</h2>
-<p>If every trivial operation needs review, the approval queue can erase the gains from automation. Choose points where oversight meaningfully reduces high-consequence risk, and apply deterministic rules and monitoring to lower-risk work.</p>
-<p><strong>Human-in-the-Loop is not a person drawn on a workflow chart. It only works when reviewers have enough context, real authority to say no and time to use it.</strong></p>
-<h2>The cost of one signature</h2>
-<p>At ninety seconds each, 480 requests need twelve hours. Four available hours leave thirty seconds apiece, assuming perfectly even arrivals.</p>
-<p>Give two reviewers the same practice cases independently. Show only one the proposed answer. Where do they disagree? What evidence is missing? Time a justified rejection.</p>
-<p>Reduce the rollout until the work fits. Follow <a href="/en/articles/ai-agent-accountability.html">a rejected request</a>. If it pops up for another reviewer a minute later, you have built a contest to find the most agreeable employee.</p>
-<p class="series-back"><a href="/en/ai/">All articles on AI</a></p></article></main>
+<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#ai">AI architecture</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>How much time does a human reviewer really have to check AI decisions?</h1><p class="article-summary">An AI assistant proposes 480 refunds per shift. With four hours available for review, one employee has 30 seconds to check a transaction that takes 90.</p></div></header>
+<article class="article-content">
+        <p>“What if the assistant sends the refund to the wrong person?”</p>
+        <p>“A human checks every one.”</p>
+        <p>“Great. Can I borrow 90 seconds of that person’s time?”</p>
+        <p>Suppose 480 requests come in each shift. At 90 seconds to verify the reason and payment details, that’s 12 hours of work. If the reviewer has four hours left after other duties, the plan allows 30 seconds per request. Even that assumes customers have kindly agreed to space out their requests.</p>
+        <h2>Where do the other 320 requests go?</h2>
+        <p>One employee can finish 160 reviews in four uninterrupted hours. We can shrink the pilot, free up another eight hours of staff time or let the assistant prepare paperwork while people retain control over payments.</p>
+        <p>Drafting a summary, sorting requests and proposing a reply are relatively reversible tasks. Changing bank details, access rights or contractual obligations is very different.</p>
+        <p>For a refund, put the original instruction, recipient, amount, supporting records and any conflicting details side by side. Let reviewers correct or reject a proposal without calling engineering.</p>
+        <h2>Try removing the green check mark</h2>
+        <p>Create a practice case with the right amount and an outdated customer account. In one version, put a big green “All details match” above the proposed refund. In another, have the reviewer find the current account before revealing the recommendation.</p>
+        <p>Rotate cases among reviewers so nobody sees the same puzzle twice. Count the mismatches they catch, the valid requests they reject and the time it takes to explain a rejection. The software already knows how to click a button quickly.</p>
+        <h2>What exactly did the reviewer approve?</h2>
+        <p>If the recipient changes after approval, require a fresh review. Before sending the money, recheck the current record and the initiator’s authority.</p>
+        <p>The audit trail should record what the model proposed, what the human saw, what they changed and what actually executed. That helps investigate mistakes and improve the review process itself.</p>
+        <p>Follow <a href="/en/articles/ai-agent-accountability.html">a rejected request</a> back to its owner. Can the person who submitted it see which field needs fixing? If the same uncorrected request turns up in another reviewer’s queue a minute later, you’ve organized a contest to find the most agreeable employee.</p>
+        <p class="series-back"><a href="/en/ai/">All articles on AI</a></p>
+      </article></main>
 <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer></body></html>

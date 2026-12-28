@@ -3,21 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Finding bounded contexts through conflicting customer statuses: model boundaries, fact ownership, translation and consistent business decisions.">
+    <meta name="description" content="Finance put a hold on new credit purchases. The customer lost access to the portal where they were about to pay the bill.">
     <meta name="author" content="Anton Kurakin">
     <meta name="color-scheme" content="light">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Bounded Context: How to Draw Useful Business and Architecture Boundaries">
-    <meta property="og:description" content="Finding bounded contexts through conflicting customer statuses: model boundaries, fact ownership, translation and consistent business decisions.">
+    <meta property="og:title" content="What does “customer blocked” mean? A bounded context example">
+    <meta property="og:description" content="Finance put a hold on new credit purchases. The customer lost access to the portal where they were about to pay the bill.">
     <meta property="og:url" content="https://kurakin.pro/en/articles/bounded-context-business.html">
     <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
     <meta property="article:published_time" content="2026-08-12">
-    <meta property="article:modified_time" content="2026-10-31">
-    <title>Bounded Context: How to Draw Useful Business and Architecture Boundaries - Anton Kurakin</title>
+    <meta property="article:modified_time" content="2026-12-28">
+    <title>What does “customer blocked” mean? A bounded context example — Anton Kurakin</title>
     <link rel="canonical" href="https://kurakin.pro/en/articles/bounded-context-business.html">
     <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/bounded-context-business.html">
     <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/bounded-context-business.html">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Bounded Context: How to Draw Useful Business and Architecture Boundaries","description":"Finding bounded contexts through conflicting customer statuses: model boundaries, fact ownership, translation and consistent business decisions.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-10-31","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/bounded-context-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What does “customer blocked” mean? A bounded context example","description":"Finance put a hold on new credit purchases. The customer lost access to the portal where they were about to pay the bill.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/bounded-context-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
     <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../../assets/styles.css">
   </head>
@@ -36,35 +36,21 @@
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/bounded-context-business.html">RU</a><a href="bounded-context-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#domain">Domains and teams</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-10-31">31 October 2026</time></span></p><h1>Bounded Context: How to Draw Useful Business and Architecture Boundaries</h1><p class="article-summary">Sales has blocked new business while a paid-for service must remain available. How can models be separated without losing coherent behaviour between them?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#domain">Domains and teams</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>What does “customer blocked” mean? A bounded context example</h1><p class="article-summary">Finance put a hold on new credit purchases. The customer lost access to the portal where they were about to pay the bill.</p></div></header>
       <article class="article-content">
-<p>A meeting ends with agreement: blocked customers must not create orders. Sales understands a block as a restriction on new business because of unpaid invoices. Support understands it as suspension of a user account. The shared customer record has one field called blocked. The difference stays hidden until a financial restriction unexpectedly removes access to an already paid-for product.</p>
-<p>Another universal status is unlikely to solve that problem. A Bounded Context defines where a model and its language are consistent. Outside that boundary, the same person or organisation may participate in a different model. Those differences need deliberate translation, not a shared object accumulating exceptions.</p>
-<h2>One organisation, several different questions</h2>
-<p>Sales needs contacts, opportunities and commercial terms. Billing needs a payer, invoices and settlement. Support needs users, active services and cases. These facts concern related parties, but need not form one entity that every team modifies in the same way.</p>
-<p>One buyer may pay for several subsidiaries, while the person using the product may not be the payer at all. Identifiers therefore do not always map one to one. A common identifier can help connect records without erasing different roles and rules.</p>
-<p><a href="https://martinfowler.com/bliki/BoundedContext.html" target="_blank" rel="noopener noreferrer">Martin Fowler's description of Bounded Context</a> explains boundaries through these differences in models and language. It is not an argument against shared reference data. It is a reason not to make one object answer questions whose meanings differ across the company.</p>
-<h2>A model boundary is not necessarily a department or a service</h2>
-<p>The finance department is not automatically one context. It may apply quite different rules to invoicing and staff remuneration. Conversely, one model may serve people across departments. The organisation chart helps identify people to consult; it does not substitute for understanding the work.</p>
-<p>Nor should every class or table become a context. Ask which decisions and constraints must remain coherent. If debt assessment and permission to enter a commercial commitment are repeatedly discussed together, recognise that relationship rather than splitting it to produce equally sized modules.</p>
-<p>A Bounded Context also differs from a microservice. One defines a model's scope; the other is a separately deployable technical component. A context can exist in a modular monolith or involve several components. Adding network calls does not create good semantic boundaries. The <a href="https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis" target="_blank" rel="noopener noreferrer">Azure Architecture Center domain analysis guidance</a> connects business modelling with service design.</p>
-<h2>Share the fact without exporting every internal rule</h2>
-<p>Return to the customer. Billing might publish that a restriction on new commercial commitments has taken effect. Sales uses that fact under an agreed rule. Support should not automatically disable accounts; it needs to understand which existing entitlements are actually affected.</p>
-<p>A good event name helps but is insufficient. The agreement includes the reason, party identifiers, effective time, removal of the restriction and correction of mistakes. Consumers need to distinguish a current restriction from one belonging to a completed period.</p>
-<p>Sometimes an external system only exposes an awkward generic status. A translation boundary can map it into the local model without spreading foreign assumptions through the code. The <a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer" target="_blank" rel="noopener noreferrer">Anti-Corruption Layer pattern</a> addresses this concern. Renaming blocked to isAllowed while losing the reason is not an adequate translation.</p>
-<h2>Who may change each fact?</h2>
-<p>Instead of debating who owns the customer, list the facts. Who confirms debt settlement? Who assigns a user to an organisation? Who determines whether a subscription is active? Ownership of one fact does not confer authority to edit everything known about the party.</p>
-<p>The data may initially remain in one database. What matters is preventing unagreed writes into another model's area. If sales can bypass billing and directly change the debt flag, the boundary only exists in the diagram. Moving to separate servers would carry the same conflict into an API.</p>
-<p>A report can combine views from several contexts. It should not quietly become another place to edit the underlying facts. Users benefit from knowing the source and freshness of a measure. A <a href="shared-database-business.html">shared database</a> and a shared model are related but distinct decisions.</p>
-<h2>Independent models do not permit contradictory promises</h2>
-<p>If sales must check a financial restriction before confirming a transaction, agree on how current the information must be. Asynchronous events can lag. Depending on the risk, the process may need an authoritative check, a provisional agreement state or another explicit mechanism. The word context does not choose that mechanism.</p>
-<p>Recovery also crosses boundaries: reverse an incorrect restriction, communicate the correction and identify decisions made using the earlier state. Each team may own its code, but customers should not have to discover which two models lost their decision between them.</p>
-<p>Context owners need agreements about contract versions and transition times. They need not be different people for every module. A small team can hold several responsibilities while keeping ownership of meaning and change explicit.</p>
-<h2>Try the boundary against the next change</h2>
-<p>Take several recent changes and identify the rules that genuinely had to move together. Then consider a new requirement: one payer can support several independent organisations. Which model changes, which facts must be shared, and which existing operations should remain unaffected?</p>
-<p>If a small amendment requires every component to ship together, reconsider the boundary. It may be too narrow, or a shared object may still couple apparently separate modules. Correcting this inside a monolith can be cheaper than immediately extracting services.</p>
-<p>The useful outcome is a set of definitions, fact owners and agreements about transitions. For this customer, it should be clear who blocked new business, why an already paid-for service remains available and which fact lifts the restriction. Choosing the technical form of separation becomes much easier once those questions have answers.</p>
-</article>
+        <p>To bring down overdue balances, Finance blocked a customer. It worked. The block even kept the customer out of the portal where they were about to download the invoice and pay it.</p>
+        <p>In Finance, “blocked” means no more shipments on credit. In the sign-in service, it means don’t let this person in. The two teams managed to agree on the spelling of a database field.</p>
+        <h2>How many customers are we talking about?</h2>
+        <p>One company buys supplies for five stores. Each store has several employees who sign in. Headquarters receives a single bill.</p>
+        <p>For billing purposes the customer might be one account. Delivery needs five destinations. Sign-in needs a separate identity for each employee. Closing one store, suspending credit and revoking a former employee’s access are three quite different decisions.</p>
+        <p>A bounded context sets the scope within which a particular model and vocabulary make sense. <a href="https://martinfowler.com/bliki/BoundedContext.html" target="_blank" rel="noopener noreferrer">Martin Fowler's description of Bounded Context</a> explains why those differences matter. We can still share identifiers to connect the accounts, locations and people involved.</p>
+        <h2>What changed on Monday?</h2>
+        <p>Have Finance publish the fact that it put credit account 417 on hold, with an effective time. Sales can check the hold before accepting a new order on credit. The portal can keep invoices available. If a customer already paid for a service, the team that owns that service decides whether any restriction applies.</p>
+        <p>An older billing system might offer just one flag. A translation layer can look up the reason and turn it into a specific local decision. If the reason is missing, arrange a way to resolve that uncertainty. The <a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer" target="_blank" rel="noopener noreferrer">Anti-Corruption Layer pattern</a> is useful here. Renaming the flag won’t supply the missing information.</p>
+        <h2>Can we do this in one application?</h2>
+        <p>Yes. Separate modules can own different decisions inside a single application, even with a <a href="shared-database-business.html">shared database</a>. A bounded context describes the scope of a model. A microservice describes a component you can deploy independently. The <a href="https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis" target="_blank" rel="noopener noreferrer">Azure Architecture Center domain analysis guidance</a> connects those two design decisions.</p>
+        <p>Start with the screen support uses when the customer calls. Replace the red word “Blocked” with “New shipments on credit suspended Monday. Invoices available.” The agent can now get on with collecting the money.</p>
+      </article>
     </main>
     <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>

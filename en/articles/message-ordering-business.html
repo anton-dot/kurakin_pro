@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Ordering guarantees in distributed messaging: per-entity keys, partitions, version checks and why global ordering is often too expensive.">
+<meta name="description" content="A courier gets a new assignment for an order the customer canceled ten minutes ago. Sometimes a version number settles the conflict. Sometimes a missing event matters.">
 <meta name="author" content="Anton Kurakin"><meta name="color-scheme" content="light">
-<meta property="og:type" content="article"><meta property="og:title" content="Message Ordering: What If Cancellation Arrives Before Creation?"><meta property="og:description" content="Ordering guarantees in distributed messaging: per-entity keys, partitions, version checks and why global ordering is often too expensive."><meta property="og:url" content="https://kurakin.pro/en/articles/message-ordering-business.html"><meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png"><meta property="article:published_time" content="2026-08-12"><meta property="article:modified_time" content="2026-10-24">
-<title>Message Ordering: What If Cancellation Arrives Before Creation? - Anton Kurakin</title>
+<meta property="og:type" content="article"><meta property="og:title" content="When the cancellation arrives before the order"><meta property="og:description" content="A courier gets a new assignment for an order the customer canceled ten minutes ago. Sometimes a version number settles the conflict. Sometimes a missing event matters."><meta property="og:url" content="https://kurakin.pro/en/articles/message-ordering-business.html"><meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png"><meta property="article:published_time" content="2026-08-12"><meta property="article:modified_time" content="2026-12-28">
+<title>When the cancellation arrives before the order — Anton Kurakin</title>
 <link rel="canonical" href="https://kurakin.pro/en/articles/message-ordering-business.html"><link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/message-ordering-business.html"><link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/message-ordering-business.html">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Message Ordering: What If Cancellation Arrives Before Creation?","description":"Ordering guarantees in distributed messaging: per-entity keys, partitions, version checks and why global ordering is often too expensive.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-10-24","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/message-ordering-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"When the cancellation arrives before the order","description":"A courier gets a new assignment for an order the customer canceled ten minutes ago. Sometimes a version number settles the conflict. Sometimes a missing event matters.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/message-ordering-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
 <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/styles.css">
 </head>
 <body data-page="article" data-lang="en"><a class="skip-link" href="#main">Skip to content</a>
@@ -20,21 +20,22 @@
   <a href="/en/architecture/" aria-current="page">Architecture</a>
   <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/message-ordering-business.html">RU</a><a href="message-ordering-business.html" aria-current="page">EN</a></div></header>
-<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#events">Events and messaging</a><p class="article-kicker"><span>2 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Message Ordering: What If Cancellation Arrives Before Creation?</h1><p class="article-summary">An order was created, then cancelled. The consumer saw the events in reverse. Where ordering matters and what it costs.</p></div></header>
+<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#events">Events and messaging</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>When the cancellation arrives before the order</h1><p class="article-summary">A courier gets a new assignment for an order the customer canceled ten minutes ago. Sometimes a version number settles the conflict. Sometimes a missing event matters.</p></div></header>
 <article class="article-content">
-<p>An order is created and then cancelled. Both events are published correctly. Yet the shipping system receives the cancellation before the creation event. If it blindly applies events in arrival order, an order that was cancelled may appear active again.</p>
-<p>In distributed systems, event occurrence, publication and processing are distinct moments. The order that seems obvious to a human is therefore something the architecture must define and protect.</p>
-<h2>What exactly must be ordered?</h2>
-<p>For one order, the final cancellation should not be overwritten by an older creation event. But two unrelated customers' orders do not necessarily need to be processed one after another. A global sequence can reduce parallelism and create a bottleneck.</p>
-<p>A more practical ordering boundary is often one order, account or other business entity. Messages can be keyed accordingly or carry sequence numbers. A broker may guarantee ordering within a partition or message group, not across every possible consumer and workload.</p>
-<h2>Arrival order is not completion order</h2>
-<p>Even if events are received sequentially, concurrent handlers can finish in a different order. The first may be waiting on an external API while the second completes quickly. Processing and acknowledgement rules matter just as much as transport settings.</p>
-<p>Entity versions help consumers recognise stale updates. Instead of overwriting blindly, a consumer can check the version and reject, defer or reconcile an older event.</p>
-<h2>What strict ordering costs</h2>
-<p>Serial work within one key limits throughput for that key. A repeatedly failing message may hold up later events. Teams must decide where concurrency is safe, how to handle poison messages and what delay the business can tolerate.</p>
-<p>Enforcing global ordering for routine analytics is often unnecessary. Independent records can be processed concurrently, and derived views can use event versions or timestamps where their meaning is well defined.</p>
-<h2>Start with the business mistake</h2>
-<p>Before requesting strict ordering, I would ask for the bad outcome we are trying to prevent: a cancelled order reactivated, stock released twice or an incorrect account state. Then we can decide whether per-entity order and consumer-side version checks are enough.</p>
-<p><strong>Ordering is not valuable because events ought to look tidy. It is valuable when the wrong sequence changes a real business outcome.</strong></p>
-<p class="series-back">Related reading · <a href="/en/articles/event-partitioning-business.html">Partitioning: How to Process Events in Parallel Without Losing the Order That Matters</a></p>
-</article></main><footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer></body></html>
+        <p>“Why are you here? I canceled ten minutes ago.”</p>
+        <p>“I just got the delivery a minute ago.”</p>
+        <p>Both can be right. Here’s one way to send a courier on a useless trip.</p>
+        <h2>Order 730 takes the scenic route</h2>
+        <p>Version 1 creates the order. Its handler starts looking up coordinates for the street address. While it waits, another worker processes version 2, the cancellation. The coordinates finally come back, and the first worker saves “Ready for delivery.”</p>
+        <p>The messages could have arrived in perfect order. The workers finished in the opposite order.</p>
+        <h2>What does version 2 contain?</h2>
+        <p>If it describes the complete current state needed for a tracking screen, we can show the cancellation immediately. Save an incoming state only when its version is newer than the stored one. Make that comparison and the write atomic so the late worker can’t undo the cancellation.</p>
+        <p>Now imagine two inventory changes, “reserve one unit” and “release one unit.” Applying only the second change could corrupt the count. Recover the missing operation or reconcile with the system that knows the current stock and reservations.</p>
+        <h2>How much needs to run in sequence?</h2>
+        <p>Ordering work by order ID lets unrelated orders proceed independently. Enforcing one global sequence would make everybody wait for the street lookup on order 730.</p>
+        <p>Serial work within one key limits throughput for that key. A repeatedly failing message may hold up later events. Teams must decide where concurrency is safe, how to handle poison messages and what delay the business can tolerate.</p>
+        <h2>Try canceling an order that doesn’t exist yet</h2>
+        <p>If dispatch returns “Order not found” and forgets the cancellation, the delayed creation message can bring the order to life. Keep a versioned cancellation record long enough to cover the period in which old messages could return. Check it when creating a dispatch task.</p>
+        <p>For an assignment already on the courier’s phone, you’ll need a way to recall it, too. A database rarely rings the doorbell to apologize.</p>
+        <p class="series-back">Related reading · <a href="/en/articles/event-partitioning-business.html">How to partition an event stream without losing the order of changes</a></p>
+      </article></main><footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer></body></html>

@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/architecture/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/architecture/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/architecture/"/>
   </url>
@@ -30,6 +30,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/monolith-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/monolith-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/monolith-business.html"/>
   </url>
@@ -41,6 +42,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/modular-monolith-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/modular-monolith-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/modular-monolith-business.html"/>
   </url>
@@ -52,6 +54,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/microservices-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/microservices-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/microservices-business.html"/>
   </url>
@@ -63,6 +66,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/layered-architecture-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/layered-architecture-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/layered-architecture-business.html"/>
   </url>
@@ -74,6 +78,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/hexagonal-architecture-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/hexagonal-architecture-business.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/hexagonal-architecture-business.html"/>
   </url>
@@ -85,6 +90,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/api-gateway-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/api-gateway-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/api-gateway-business.html"/>
   </url>
@@ -96,6 +102,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/rate-limiting-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/rate-limiting-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/rate-limiting-business.html"/>
   </url>
@@ -107,6 +114,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/webhooks-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/webhooks-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/webhooks-business.html"/>
   </url>
@@ -118,6 +126,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/bff-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/bff-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/bff-business.html"/>
   </url>
@@ -129,6 +138,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/idempotency-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/idempotency-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/idempotency-business.html"/>
   </url>
@@ -140,6 +150,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/rest-vs-graphql-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/rest-vs-graphql-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/rest-vs-graphql-business.html"/>
   </url>
@@ -151,6 +162,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/grpc-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/grpc-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/grpc-business.html"/>
   </url>
@@ -162,6 +174,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/api-versioning-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/api-versioning-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/api-versioning-business.html"/>
   </url>
@@ -173,6 +186,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/event-driven-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/event-driven-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/event-driven-business.html"/>
   </url>
@@ -184,6 +198,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/saga-pattern-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/saga-pattern-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/saga-pattern-business.html"/>
   </url>
@@ -195,6 +210,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/outbox-pattern-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/outbox-pattern-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/outbox-pattern-business.html"/>
   </url>
@@ -206,6 +222,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/cqrs-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/cqrs-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/cqrs-business.html"/>
   </url>
@@ -217,6 +234,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/event-sourcing-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/event-sourcing-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/event-sourcing-business.html"/>
   </url>
@@ -228,6 +246,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/eventual-consistency-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/eventual-consistency-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/eventual-consistency-business.html"/>
   </url>
@@ -239,6 +258,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/message-broker-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/message-broker-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/message-broker-business.html"/>
   </url>
@@ -250,6 +270,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/dead-letter-queue-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/dead-letter-queue-business.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/dead-letter-queue-business.html"/>
   </url>
@@ -261,6 +282,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/shared-database-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/shared-database-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/shared-database-business.html"/>
   </url>
@@ -272,7 +294,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/database-per-service.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/database-per-service.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/database-per-service.html"/>
   </url>
@@ -284,6 +306,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/caching-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/caching-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/caching-business.html"/>
   </url>
@@ -295,6 +318,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/database-sharding-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/database-sharding-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/database-sharding-business.html"/>
   </url>
@@ -306,6 +330,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/database-replication-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/database-replication-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/database-replication-business.html"/>
   </url>
@@ -317,6 +342,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/sql-vs-nosql-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/sql-vs-nosql-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/sql-vs-nosql-business.html"/>
   </url>
@@ -328,6 +354,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/circuit-breaker-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/circuit-breaker-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/circuit-breaker-business.html"/>
   </url>
@@ -339,6 +366,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/load-balancing-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/load-balancing-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/load-balancing-business.html"/>
   </url>
@@ -350,6 +378,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/autoscaling-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/autoscaling-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/autoscaling-business.html"/>
   </url>
@@ -361,6 +390,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/graceful-degradation-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/graceful-degradation-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/graceful-degradation-business.html"/>
   </url>
@@ -382,6 +412,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/retry-backoff-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/retry-backoff-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/retry-backoff-business.html"/>
   </url>
@@ -393,6 +424,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/disaster-recovery-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/disaster-recovery-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/disaster-recovery-business.html"/>
   </url>
@@ -404,6 +436,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/observability-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/observability-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/observability-business.html"/>
   </url>
@@ -415,6 +448,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/bulkhead-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/bulkhead-business.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/bulkhead-business.html"/>
   </url>
@@ -426,6 +460,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/kubernetes-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/kubernetes-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/kubernetes-business.html"/>
   </url>
@@ -437,6 +472,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/serverless-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/serverless-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/serverless-business.html"/>
   </url>
@@ -448,6 +484,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/service-mesh-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/service-mesh-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/service-mesh-business.html"/>
   </url>
@@ -459,6 +496,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/cdn-edge-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/cdn-edge-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/cdn-edge-business.html"/>
   </url>
@@ -470,6 +508,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/infrastructure-as-code-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/infrastructure-as-code-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/infrastructure-as-code-business.html"/>
   </url>
@@ -481,6 +520,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/blue-green-deployment-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/blue-green-deployment-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/blue-green-deployment-business.html"/>
   </url>
@@ -492,6 +532,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/zero-trust-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/zero-trust-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/zero-trust-business.html"/>
   </url>
@@ -503,6 +544,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/secrets-management-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/secrets-management-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/secrets-management-business.html"/>
   </url>
@@ -514,6 +556,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/oauth-access-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/oauth-access-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/oauth-access-business.html"/>
   </url>
@@ -525,6 +568,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/rbac-vs-abac-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/rbac-vs-abac-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/rbac-vs-abac-business.html"/>
   </url>
@@ -536,6 +580,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/mtls-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/mtls-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/mtls-business.html"/>
   </url>
@@ -547,6 +592,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/bounded-context-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/bounded-context-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/bounded-context-business.html"/>
   </url>
@@ -558,6 +604,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/conways-law-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/conways-law-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/conways-law-business.html"/>
   </url>
@@ -569,6 +616,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/platform-engineering-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/platform-engineering-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/platform-engineering-business.html"/>
   </url>
@@ -580,6 +628,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/domain-driven-design-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/domain-driven-design-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/domain-driven-design-business.html"/>
   </url>
@@ -591,6 +640,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/strangler-pattern-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/strangler-pattern-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/strangler-pattern-business.html"/>
   </url>
@@ -602,6 +652,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/feature-flags-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/feature-flags-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/feature-flags-business.html"/>
   </url>
@@ -613,6 +664,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/backward-compatibility-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/backward-compatibility-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/backward-compatibility-business.html"/>
   </url>
@@ -644,6 +696,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/data-lake-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/data-lake-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/data-lake-business.html"/>
   </url>
@@ -655,6 +708,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/data-mesh-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/data-mesh-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/data-mesh-business.html"/>
   </url>
@@ -666,7 +720,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/streaming-analytics-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/streaming-analytics-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/streaming-analytics-business.html"/>
   </url>
@@ -678,6 +732,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/change-data-capture-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/change-data-capture-business.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/change-data-capture-business.html"/>
   </url>
@@ -689,6 +744,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/etl-vs-elt-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/etl-vs-elt-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/etl-vs-elt-business.html"/>
   </url>
@@ -700,7 +756,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/rag-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/rag-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/rag-business.html"/>
   </url>
@@ -724,7 +780,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/ai-agents-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ai-agents-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ai-agents-business.html"/>
   </url>
@@ -736,7 +792,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/vector-search-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/vector-search-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/vector-search-business.html"/>
   </url>
@@ -748,7 +804,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/ai-guardrails-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ai-guardrails-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ai-guardrails-business.html"/>
   </url>
@@ -760,7 +816,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/ai-evaluation-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ai-evaluation-business.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ai-evaluation-business.html"/>
   </url>
@@ -772,6 +828,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/slo-error-budget-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/slo-error-budget-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/slo-error-budget-business.html"/>
   </url>
@@ -783,6 +840,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/canary-deployment-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/canary-deployment-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/canary-deployment-business.html"/>
   </url>
@@ -794,6 +852,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/schema-registry-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/schema-registry-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/schema-registry-business.html"/>
   </url>
@@ -805,7 +864,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/data-contracts-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/data-contracts-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/data-contracts-business.html"/>
   </url>
@@ -817,6 +876,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/policy-as-code-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/policy-as-code-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/policy-as-code-business.html"/>
   </url>
@@ -828,6 +888,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/backpressure-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/backpressure-business.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/backpressure-business.html"/>
   </url>
@@ -839,6 +900,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/database-indexing-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/database-indexing-business.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/database-indexing-business.html"/>
   </url>
@@ -850,6 +912,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/cell-based-architecture.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/cell-based-architecture.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/cell-based-architecture.html"/>
   </url>
@@ -861,6 +924,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/key-management-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/key-management-business.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/key-management-business.html"/>
   </url>
@@ -872,7 +936,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/semantic-cache-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/semantic-cache-business.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/semantic-cache-business.html"/>
   </url>
@@ -884,6 +948,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/architecture-decision-records.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/architecture-decision-records.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/architecture-decision-records.html"/>
   </url>
@@ -895,6 +960,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/contract-testing-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/contract-testing-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/contract-testing-business.html"/>
   </url>
@@ -906,6 +972,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/branch-by-abstraction.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/branch-by-abstraction.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/branch-by-abstraction.html"/>
   </url>
@@ -917,7 +984,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/data-lineage-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/data-lineage-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/data-lineage-business.html"/>
   </url>
@@ -929,7 +996,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/human-in-loop-ai.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/human-in-loop-ai.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/human-in-loop-ai.html"/>
   </url>
@@ -941,6 +1008,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/architecture-fitness-functions.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/architecture-fitness-functions.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/architecture-fitness-functions.html"/>
   </url>
@@ -952,6 +1020,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/api-composition-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/api-composition-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/api-composition-business.html"/>
   </url>
@@ -963,6 +1032,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/connection-pooling-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/connection-pooling-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/connection-pooling-business.html"/>
   </url>
@@ -974,6 +1044,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/service-ownership-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/service-ownership-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/service-ownership-business.html"/>
   </url>
@@ -985,7 +1056,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/prompt-injection-defense.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/prompt-injection-defense.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/prompt-injection-defense.html"/>
   </url>
@@ -997,6 +1068,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/single-sign-on-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/single-sign-on-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/single-sign-on-business.html"/>
   </url>
@@ -1008,6 +1080,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/team-topologies-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/team-topologies-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/team-topologies-business.html"/>
   </url>
@@ -1019,6 +1092,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/expand-contract-migration.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/expand-contract-migration.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/expand-contract-migration.html"/>
   </url>
@@ -1030,6 +1104,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/finops-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/finops-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/finops-business.html"/>
   </url>
@@ -1041,7 +1116,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/model-routing-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/model-routing-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/model-routing-business.html"/>
   </url>
@@ -1053,6 +1128,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/multi-tenancy-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/multi-tenancy-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/multi-tenancy-business.html"/>
   </url>
@@ -1064,6 +1140,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/message-ordering-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/message-ordering-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/message-ordering-business.html"/>
   </url>
@@ -1075,6 +1152,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/acid-transactions-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/acid-transactions-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/acid-transactions-business.html"/>
   </url>
@@ -1086,6 +1164,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/chaos-engineering-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/chaos-engineering-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/chaos-engineering-business.html"/>
   </url>
@@ -1097,7 +1176,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/context-window-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/context-window-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/context-window-business.html"/>
   </url>
@@ -1119,6 +1198,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/transactional-inbox-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/transactional-inbox-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/transactional-inbox-business.html"/>
   </url>
@@ -1130,6 +1210,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/materialized-views-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/materialized-views-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/materialized-views-business.html"/>
   </url>
@@ -1141,6 +1222,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/least-privilege-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/least-privilege-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/least-privilege-business.html"/>
   </url>
@@ -1152,7 +1234,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/ai-fallback-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ai-fallback-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ai-fallback-business.html"/>
   </url>
@@ -1164,6 +1246,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/context-mapping-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/context-mapping-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/context-mapping-business.html"/>
   </url>
@@ -1175,6 +1258,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/shared-kernel-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/shared-kernel-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/shared-kernel-business.html"/>
   </url>
@@ -1196,6 +1280,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/containers-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/containers-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/containers-business.html"/>
   </url>
@@ -1207,7 +1292,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/ai-observability-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ai-observability-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ai-observability-business.html"/>
   </url>
@@ -1219,7 +1304,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/domain-events-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/domain-events-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/domain-events-business.html"/>
   </url>
@@ -1231,6 +1316,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/exactly-once-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/exactly-once-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/exactly-once-business.html"/>
   </url>
@@ -1242,7 +1328,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/event-partitioning-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/event-partitioning-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/event-partitioning-business.html"/>
   </url>
@@ -1254,6 +1340,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/timeouts-deadlines-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/timeouts-deadlines-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/timeouts-deadlines-business.html"/>
   </url>
@@ -1265,6 +1352,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/distributed-tracing-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/distributed-tracing-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/distributed-tracing-business.html"/>
   </url>
@@ -1276,6 +1364,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/health-checks-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/health-checks-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/health-checks-business.html"/>
   </url>
@@ -1287,6 +1376,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/locking-strategies-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/locking-strategies-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/locking-strategies-business.html"/>
   </url>
@@ -1298,6 +1388,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/isolation-levels-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/isolation-levels-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/isolation-levels-business.html"/>
   </url>
@@ -1309,7 +1400,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/oltp-vs-olap-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/oltp-vs-olap-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/oltp-vs-olap-business.html"/>
   </url>
@@ -1321,6 +1412,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/lakehouse-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/lakehouse-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/lakehouse-business.html"/>
   </url>
@@ -1332,7 +1424,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/semantic-layer-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/semantic-layer-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/semantic-layer-business.html"/>
   </url>
@@ -1344,6 +1436,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/data-quality-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/data-quality-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/data-quality-business.html"/>
   </url>
@@ -1355,6 +1448,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/workload-identity-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/workload-identity-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/workload-identity-business.html"/>
   </url>
@@ -1366,6 +1460,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/supply-chain-security-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/supply-chain-security-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/supply-chain-security-business.html"/>
   </url>
@@ -1377,6 +1472,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/managed-vs-self-hosted-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/managed-vs-self-hosted-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/managed-vs-self-hosted-business.html"/>
   </url>
@@ -1388,6 +1484,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/multi-cloud-business.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/multi-cloud-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/multi-cloud-business.html"/>
   </url>
@@ -1399,7 +1496,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/ai-memory-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ai-memory-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ai-memory-business.html"/>
   </url>
@@ -1411,7 +1508,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/structured-output-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/structured-output-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/structured-output-business.html"/>
   </url>
@@ -1423,7 +1520,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/ai-tool-permissions-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ai-tool-permissions-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ai-tool-permissions-business.html"/>
   </url>
@@ -1435,7 +1532,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/ai-data-privacy-business.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ai-data-privacy-business.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ai-data-privacy-business.html"/>
   </url>
@@ -1457,6 +1554,7 @@
   </url>
   <url>
     <loc>https://kurakin.pro/en/articles/ceo-automation-governance.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/ceo-automation-governance.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/ceo-automation-governance.html"/>
   </url>

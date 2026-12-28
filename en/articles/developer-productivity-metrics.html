@@ -3,21 +3,23 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="How to measure developer productivity without damaging the team: why activity metrics mislead and which signals better reflect real engineering effectiveness.">
+    <meta name="description" content="The team closes twice as many tickets and customers wait two days longer. What can a manager learn about the team and the engineer at the bottom of the chart?">
     <meta name="author" content="Anton Kurakin">
     <meta name="color-scheme" content="light">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="How to Measure Developer Productivity Without Breaking the Team">
-    <meta property="og:description" content="How to measure developer productivity without damaging the team: why activity metrics mislead and which signals better reflect real engineering effectiveness.">
+    <meta property="og:title" content="How to evaluate a developer who closed zero tickets">
+    <meta property="og:description" content="The team closes twice as many tickets and customers wait two days longer. What can a manager learn about the team and the engineer at the bottom of the chart?">
     <meta property="og:url" content="https://kurakin.pro/en/articles/developer-productivity-metrics.html">
     <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
-    <title>How to Measure Developer Productivity Without Breaking the Team - Anton Kurakin</title>
+    <title>How to evaluate a developer who closed zero tickets — Anton Kurakin</title>
     <link rel="canonical" href="https://kurakin.pro/en/articles/developer-productivity-metrics.html">
     <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/developer-productivity-metrics.html">
     <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/developer-productivity-metrics.html">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Measure Developer Productivity Without Breaking the Team","description":"How to measure developer productivity without damaging the team: why activity metrics mislead and which signals better reflect real engineering effectiveness.","inLanguage":"en","datePublished":"2026-05-29","dateModified":"2026-05-29","mainEntityOfPage":"https://kurakin.pro/en/articles/developer-productivity-metrics.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to evaluate a developer who closed zero tickets","description":"The team closes twice as many tickets and customers wait two days longer. What can a manager learn about the team and the engineer at the bottom of the chart?","inLanguage":"en","datePublished":"2026-05-29","dateModified":"2026-12-28","mainEntityOfPage":"https://kurakin.pro/en/articles/developer-productivity-metrics.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
     <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../../assets/styles.css">
+  <meta property="article:modified_time" content="2026-12-28">
+  <meta property="article:published_time" content="2026-05-29">
   </head>
   <body data-page="article" data-lang="en">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -30,46 +32,22 @@
   <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language switcher"><a href="../../ru/articles/developer-productivity-metrics.html">RU</a><a href="developer-productivity-metrics.html" aria-current="page">EN</a></div></header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/articles/">All articles</a><p class="article-kicker"><time datetime="2026-05-29">May 29, 2026</time><span aria-hidden="true">·</span><span>5 min read</span></p><h1>How to Measure Developer Productivity Without Breaking the Team</h1><p class="article-summary">Once a metric becomes a personal target, people optimize the metric. Lines of code, ticket counts, and commits usually measure activity far better than value.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/articles/">All articles</a><p class="article-kicker"><time datetime="2026-05-29">Published May 29, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>How to evaluate a developer who closed zero tickets</h1><p class="article-summary">The team closes twice as many tickets and customers wait two days longer. What can a manager learn about the team and the engineer at the bottom of the chart?</p></div></header>
       <article class="article-content">
-        <p>The desire to measure developer productivity is reasonable. Engineering is expensive, much of its output is intangible, and leaders want to know whether the organization is becoming more effective.</p>
-        <p>The problem starts when a complex system is reduced to one convenient number.</p>
-
-        <h2>Lines of code measure lines of code</h2>
-        <p>More code does not mean more value. Sometimes the best engineering result is deleting code, simplifying a solution, or deciding not to build a new system at all.</p>
-        <p>The same is true for commits, pull requests, and completed tickets. These can help explain how work flows, but they become dangerous when turned into personal KPIs.</p>
-        <p>People quickly learn to produce what the system rewards.</p>
-
-        <h2>Ticket counts are easy to game too</h2>
-        <p>If a team is judged by the number of closed tickets, large tasks get fragmented, difficult problems become unattractive, and helping colleagues barely looks productive.</p>
-        <p>An engineer who spends a day helping three teams avoid the wrong decision may look less productive than someone who closes five small tasks.</p>
-        <p>The measurement system starts punishing exactly the work that makes the organization stronger.</p>
-
-        <h2>Measure the flow of work</h2>
-        <p>It is more useful to understand how well work moves through the system than how busy an individual appears.</p>
-        <p>How long does a change take from decision to production? Where does it wait? How much time goes into defects and rework? How often do releases create problems? How quickly does the team recover?</p>
-        <p>These questions point to system constraints rather than individual blame.</p>
-
-        <h2>Connect engineering metrics to outcomes</h2>
-        <p>High release frequency is not a goal if users are not better off. A low defect count may mean quality, or it may simply mean very little is changing.</p>
-        <p>A useful measurement system usually combines several levels: the team's ability to deliver change, the quality and resilience of the result, and the effect on product or business outcomes.</p>
-        <p>One metric rarely tells the whole story.</p>
-
-        <h2>Do not turn team metrics into individual rankings</h2>
-        <p>One of the most damaging mistakes is taking a metric that makes sense at team level and using it to compare individual engineers.</p>
-        <p>Software development is collaborative. A strong senior engineer may write less code because they work on architecture, reviews, difficult investigations, and developing others. Their contribution is designed to make everyone else more effective.</p>
-        <p>If the evaluation system cannot see that, it will gradually push those people away.</p>
-
-        <h2>AI makes old activity metrics even weaker</h2>
-        <p>When code can be generated faster, the volume of text produced becomes even less connected to engineering quality.</p>
-        <p>Problem framing, architecture, review, testing, risk recognition, and the ability to decide what should not be built become more important, not less.</p>
-        <p>Faster code generation does not turn a bad decision into a good one. It only gets you to the bad result sooner.</p>
-
-        <h2>Measure the system, discuss the person</h2>
-        <p>Engineering organizations need data. But evaluating an individual still requires context: what problems they solve, how they affect the team, what level of decisions they can make, and what gets better around them.</p>
-        <p><strong>A metric should help leaders ask better questions. The moment it starts automatically answering “who is a good developer?”, it is probably measuring the wrong thing.</strong></p>
-      <p class="series-back">Related reading · <a href="/en/articles/faster-code-same-delivery.html">AI writes code faster. What is holding up the release?</a></p>
-</article>
+        <p>The least productive developer in the department closed zero tickets this week. Monday he persuaded a colleague to use an existing library. Tuesday he showed another team how to skip an integration. Wednesday he visited a customer and discovered that the last person to open a report due for a month-long overhaul had done so last year.</p>
+        <p>He could have stayed home all week and his numbers would look identical. What worries me is that his manager might have no way to tell the difference either.</p>
+        <h2>Twice the output, two extra days</h2>
+        <p>Say the team delivered ten changes in March and twenty in April. Average customer wait went from four days to six. Who gets the bonus?</p>
+        <p>Check what counted as a change in April. Adding pickup locations used to be one ticket. Now the map, location list, price calculation, and confirmation email each get one. Customers get pickup exactly once, after the last piece ships.</p>
+        <p>I’d pick a recurring job, say adding a delivery partner. Start the clock when the company commits to the carrier. Stop when a real order reaches the customer and the charge shows up on the statement. Alongside elapsed time I’d want to see three things.</p>
+        <ul><li>How many integrations started, how many finished, and how long the oldest open one has been waiting.</li><li>Where the time went between readiness for testing and that first order, including waits for the carrier.</li><li>Which integrations had to be disabled or fixed after launch and why.</li></ul>
+        <p>Unfinished work has one delightful property. It never spoils the average for completed work. For a prettier April report, save that difficult March integration for May.</p>
+        <h2>Back to the engineer with zero tickets</h2>
+        <p>Ask which decision changed after the customer visit. Perhaps nobody opened the report because it’s been crashing for a year. That gives us a different story about the month we saved.</p>
+        <p>Ask the colleague whose code he reviewed what changed and whether they spotted a similar problem themselves next time. There’s something worth discussing in a performance review.</p>
+        <p>If a carrier offers test slots only on Thursdays, reserve one at kickoff. A month from now, count how often the team had to wait another week. I like metrics that help us change a decision.</p>
+        <p class="series-back">Related reading · <a href="/en/articles/faster-code-same-delivery.html">AI cut coding time in half. Why did the release still take two weeks?</a></p>
+      </article>
     </main>
     <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/">Home</a></footer>
   </body>

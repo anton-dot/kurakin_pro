@@ -4,21 +4,21 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Data Mesh through a fulfilled-order metric: domain-owned facts, data-product contracts, shared platforms, governance and the cost of ownership." name="description"/>
+<meta content="A warehouse ships a full order. The customer rejects one chair. A data mesh can clarify who records each fact and who decides which one counts toward a bonus." name="description"/>
 <meta content="Anton Kurakin" name="author"/>
 <meta content="light" name="color-scheme"/>
 <meta content="article" property="og:type"/>
-<meta content="Data Mesh: Why Data May Need to Belong to Business Domains, Not One Data Team" property="og:title"/>
-<meta content="Data Mesh through a fulfilled-order metric: domain-owned facts, data-product contracts, shared platforms, governance and the cost of ownership." property="og:description"/>
+<meta content="Who owns the data when ten chairs ship and nine arrive intact?" property="og:title"/>
+<meta content="A warehouse ships a full order. The customer rejects one chair. A data mesh can clarify who records each fact and who decides which one counts toward a bonus." property="og:description"/>
 <meta content="https://kurakin.pro/en/articles/data-mesh-business.html" property="og:url"/>
 <meta content="https://kurakin.pro/assets/img/article-notes.png" property="og:image"/>
 <meta content="2026-08-12" property="article:published_time"/>
-<meta content="2026-11-05" property="article:modified_time"/>
-<title>Data Mesh: Why Data May Need to Belong to Business Domains, Not One Data Team - Anton Kurakin</title>
+<meta content="2026-12-28" property="article:modified_time"/>
+<title>Who owns the data when ten chairs ship and nine arrive intact? — Anton Kurakin</title>
 <link href="https://kurakin.pro/en/articles/data-mesh-business.html" rel="canonical"/>
 <link href="https://kurakin.pro/ru/articles/data-mesh-business.html" hreflang="ru" rel="alternate"/>
 <link href="https://kurakin.pro/en/articles/data-mesh-business.html" hreflang="en" rel="alternate"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Data Mesh: Why Data May Need to Belong to Business Domains, Not One Data Team","description":"Data Mesh through a fulfilled-order metric: domain-owned facts, data-product contracts, shared platforms, governance and the cost of ownership.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-11-05","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/data-mesh-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Who owns the data when ten chairs ship and nine arrive intact?","description":"A warehouse ships a full order. The customer rejects one chair. A data mesh can clarify who records each fact and who decides which one counts toward a bonus.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/data-mesh-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
 <link href="../../assets/img/logo-icon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/styles.css" rel="stylesheet"/>
 </head>
@@ -33,31 +33,22 @@
 <a href="/#contact">Contact</a>
 </nav><div aria-label="Language selection" class="lang-switcher"><a href="../../ru/articles/data-mesh-business.html">RU</a><a aria-current="page" href="data-mesh-business.html">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#analytics">Data and analytics</a><p class="article-kicker"><span><time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-11-05">5 November 2026</time></span></p><h1>Data Mesh: Why Data May Need to Belong to Business Domains, Not One Data Team</h1><p class="article-summary">Logistics and customer service mean different things by a fulfilled order. Who owns each fact, who defines the metric, and what should a shared data platform provide?</p></div></header>
-<article class="article-content"><p>In an executive report, one team counts an order as “fulfilled” when it leaves the warehouse. Another counts it only after the customer accepts delivery. The analytics team can join both datasets, but it cannot invent the company's bonus policy or decide on behalf of the business which event counts.</p>
-<p>These disagreements often end up in a central data team's backlog. That team can build pipelines and analytical models, but it gradually becomes a translator between every business unit. Data Mesh is a response to this ownership problem, not a requirement to replace one warehouse with several new technologies.</p>
-<h2>Owning a fact is different from owning the server</h2>
-<p>Logistics can own the fact that a consignment was handed to a carrier. Customer service or fulfillment can own evidence that delivery was accepted. A company-wide metric of completed orders needs a separate decision about its definition, purpose and exceptions.</p>
-<p>Data Mesh is commonly described through four connected principles: domain-oriented ownership, data as a product, self-service data infrastructure and federated computational governance. They are set out in <a href="https://martinfowler.com/articles/data-mesh-principles.html" rel="noopener noreferrer" target="_blank">Zhamak Dehghani's original explanation</a>. None requires a dedicated data lake for every department.</p>
-<p>A domain is not automatically a box on an organization chart. Some business facts cross existing team boundaries and need an agreed owner. Assigning ownership in a catalog without giving that owner authority, skills and time merely renames the central backlog.</p>
-<h2>A dataset becomes a product when someone can use it reliably</h2>
-<p>Consider a data product called “carrier handovers.” Consumers need more than column names. They need a definition of handover, identifiers that survive corrections, data freshness, known exclusions, support contacts and a policy for breaking changes. Can this dataset support financial month-end reporting, or is it only suitable for a live operational dashboard?</p>
-<p>Test the product with a real consumer. The team calculating bonuses asks for completed orders; the publishing team explains what its feed can and cannot establish. They should examine canceled handovers, partial deliveries and corrected timestamps. Those examples expose more than a slide about product ownership.</p>
-<p>Putting a collection of extracts into a catalog does not automatically create a data product. Without a defined consumer, quality expectations and a lifecycle, decentralized ownership creates more places to look for an answer.</p>
-<h2>Decentralized ownership still needs a common platform</h2>
-<p>If every domain independently builds storage, access control, lineage, monitoring and publishing, the result is an expensive collection of incompatible systems. A self-service platform should provide repeatable ways to ingest, discover, secure, observe and version data.</p>
-<p>The platform does not need to know what “fulfilled order” means. It needs to let the domain publish the accepted definition reliably. Similarly, security teams can enforce organization-wide rules for sensitive information without taking over the domain's business vocabulary.</p>
-<p>A familiar failure mode is to declare product teams responsible for their datasets while requiring a central platform ticket for every schema change, data check or access request. The coordination cost has not fallen. Before assigning more responsibility, check whether teams can actually fulfill it with the tools and support available.</p>
-<h2>Shared governance does not require one universal meaning</h2>
-<p>Common governance is not a company-wide dictionary that flattens every distinction. Teams can agree how to identify organizations, classify sensitivity, document datasets and test quality while allowing sales and logistics to use the word “order” for different business purposes.</p>
-<p>Derived datasets need particular care. Joining logistics records to customer details may create a more sensitive product than either source on its own. Its owner needs legitimate permission to combine the data, an access policy, a retention limit and identified consumers. Domain ownership is not permission to bypass company controls.</p>
-<p>Cross-domain metrics require agreements between the owners of underlying facts. Logistics may publish handover events, fulfillment may publish delivery acceptance, and a separate curated model can calculate completed orders for the agreed bonus policy. The right to calculate that metric should not be confused with the right to rewrite its underlying events.</p>
-<h2>Published data creates continuing obligations</h2>
-<p>A dataset with consumers now has versions, expectations and support costs. A new interpretation of a status should not silently rewrite historical reports. Changes require an impact assessment, a period of compatibility and sometimes explicit recalculation. Quality checks and access reviews consume real capacity in the domain team.</p>
-<p>That capacity matters. A team already struggling to operate its core product cannot simply be assigned a second full data-engineering practice. Start with one or two valuable datasets where semantic confusion creates recurring, expensive delays.</p>
-<p>For our example, success is not the count of registered “data products.” It is the ability to reproduce the completed-orders metric, identify the people responsible for its facts, explain the distinction between shipping and acceptance, and change the definition safely. If a central data team already achieves this with little friction, reorganizing around Data Mesh may cost more than it saves.</p>
-<p class="series-back">Related reading · <a href="/en/articles/data-contracts-business.html">Data Contracts: Why Data Also Needs Owners and Agreements</a></p>
-</article>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#analytics">Data and analytics</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>Who owns the data when ten chairs ship and nine arrive intact?</h1><p class="article-summary">A warehouse ships a full order. The customer rejects one chair. A data mesh can clarify who records each fact and who decides which one counts toward a bonus.</p></div></header>
+<article class="article-content">
+        <p>Ten chairs left the warehouse Friday. On Monday the customer accepted nine. The tenth had a broken leg.</p>
+        <p>Which shift met its target? I’d love to see the job description of the analyst who’s expected to settle that question alone.</p>
+        <h2>Ask Logistics for something it can stand behind</h2>
+        <p>Logistics can record which items it handed to the carrier and when. Customer Service can record which items the buyer accepted and why one came back. Both teams need a way to identify the same chair on the same order.</p>
+        <p>The person approving the bonus still has to choose a measure. Complete sets accepted, zero. Individual chairs accepted, nine. Shipments handed over on schedule, perhaps one. All three numbers could be correct on Monday.</p>
+        <h2>How much work comes with ownership?</h2>
+        <p>A data mesh puts responsibility for useful, reliable datasets with the teams that understand the work. <a href="https://martinfowler.com/articles/data-mesh-principles.html" rel="noopener noreferrer" target="_blank">Zhamak Dehghani's original explanation</a> connects that ownership with treating data as a product, offering self-service infrastructure and enforcing shared rules across teams.</p>
+        <p>Have the bonus team try to calculate its measure from a sample delivery. Can it find the item IDs, distinguish a refusal from a late inspection and contact someone about a missing record? Logistics needs time to answer those questions, maintain the feed and warn consumers when a definition changes.</p>
+        <p>The platform team can supply publishing tools, access controls and automated checks for required fields. If every correction still waits in a central queue for someone else to edit the data, the new owner got a title and very little authority.</p>
+        <h2>Deliver the repaired chair next week</h2>
+        <p>A combined dataset can reveal customer details that neither team needs for a bonus calculation. Restrict the view to what the reviewers need. Keep enough history to reproduce Monday’s figures after the next delivery.</p>
+        <p>Now send the repaired chair back. Ask for the original order, all attempts and the number of distinct chairs the customer finally accepted. Eleven handoffs might be a perfectly good answer to one question. Eleven chairs in the customer’s office would be a surprise.</p>
+        <p class="series-back">Related reading · <a href="/en/articles/data-contracts-business.html">A data contract for the amount on a receipt</a></p>
+      </article>
 </main>
 <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body>

@@ -3,21 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Choosing canary cohorts, comparing versions and pausing for missing evidence; why limited traffic does not guarantee a limited impact on shared data.">
+    <meta name="description" content="Five percent of dispatch requests reached the new version. Nobody tried moving a visit to tomorrow. Should the rollout continue?">
     <meta name="author" content="Anton Kurakin">
     <meta name="color-scheme" content="light">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Canary Deployment: Why Release a New Version to a Small Share of Traffic First?">
-    <meta property="og:description" content="Choosing canary cohorts, comparing versions and pausing for missing evidence; why limited traffic does not guarantee a limited impact on shared data.">
+    <meta property="og:title" content="A canary release with zero errors and zero evidence">
+    <meta property="og:description" content="Five percent of dispatch requests reached the new version. Nobody tried moving a visit to tomorrow. Should the rollout continue?">
     <meta property="og:url" content="https://kurakin.pro/en/articles/canary-deployment-business.html">
     <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
     <meta property="article:published_time" content="2026-08-12">
-    <meta property="article:modified_time" content="2026-10-29">
-    <title>Canary Deployment: Why Release a New Version to a Small Share of Traffic First? - Anton Kurakin</title>
+    <meta property="article:modified_time" content="2026-12-28">
+    <title>A canary release with zero errors and zero evidence — Anton Kurakin</title>
     <link rel="canonical" href="https://kurakin.pro/en/articles/canary-deployment-business.html">
     <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/canary-deployment-business.html">
     <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/canary-deployment-business.html">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Canary Deployment: Why Release a New Version to a Small Share of Traffic First?","description":"Choosing canary cohorts, comparing versions and pausing for missing evidence; why limited traffic does not guarantee a limited impact on shared data.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-10-29","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/canary-deployment-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"A canary release with zero errors and zero evidence","description":"Five percent of dispatch requests reached the new version. Nobody tried moving a visit to tomorrow. Should the rollout continue?","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/canary-deployment-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
     <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../../assets/styles.css">
   </head>
@@ -36,35 +36,22 @@
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/canary-deployment-business.html">RU</a><a href="canary-deployment-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#cloud">Cloud and infrastructure</a><p class="article-kicker"><time datetime="2026-08-12">12 August 2026</time><span aria-hidden="true">·</span><span>Updated <time datetime="2026-10-29">29 October 2026</time></span><span aria-hidden="true">·</span><span>5 min read</span></p><h1>Canary Deployment: Why Release a New Version to a Small Share of Traffic First?</h1><p class="article-summary">A quiet initial cohort may never exercise the changed behaviour. Decide what must run, what to compare and how to contain effects beyond the routed traffic.</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#cloud">Cloud and infrastructure</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>A canary release with zero errors and zero evidence</h1><p class="article-summary">Five percent of dispatch requests reached the new version. Nobody tried moving a visit to tomorrow. Should the rollout continue?</p></div></header>
       <article class="article-content">
-<p>A new field-service scheduling version reaches a small group. There are no errors and response times look healthy, so the team expands the release. Later it discovers that the new assignment logic ignores a working-hours restriction. Nobody in the initial group happened to use that kind of schedule.</p>
-<p>Canary Deployment evaluates a change on a limited part of real production work before full rollout. A small audience alone does not establish safety. The team needs to know what the candidate actually processed, what it was compared with and which failures it could detect in time.</p>
-<h2>Choose a participation unit, not just a percentage</h2>
-<p>Routing a fraction of requests is convenient. For a user, it may mean one page runs on the candidate and the next on the stable version. If they interpret sessions or intermediate state differently, switching between them creates an additional scenario neither version encounters alone.</p>
-<p>For field-service scheduling, a branch or operating team might be a more useful unit. Related changes to a shared schedule then stay together. But a small branch with only simple schedules does not represent the whole company. The initial group should both contain risk and include relevant cases.</p>
-<p>The percentage of application instances is not an exact percentage of requests. Long connections, client behaviour and balancing affect distribution. Without dedicated traffic management, <a href="https://argoproj.github.io/argo-rollouts/features/canary/" target="_blank" rel="noopener noreferrer">Argo Rollouts</a>, for example, approximates weights using replica counts. Evaluate actual requests and business operations reaching the candidate.</p>
-<h2>Compare versions at the same time</h2>
-<p>Comparing the morning after release with the previous night is easier than maintaining a control group. Traffic and job complexity may have changed independently of the code, however. Canary evaluation is more useful when candidate and stable populations operate under comparable conditions and remain separately observable.</p>
-<p>An aggregate product dashboard can hide serious failures in a small group. Associate errors, latency and business outcomes with the version and rollout stage. Even then, compare like with like: if the candidate receives the hardest appointments, a different success rate is not automatically a regression.</p>
-<p>For a dispatcher, HTTP success does not establish a correct assignment. The technician must be available, the schedule must remain consistent and the appointment must complete the required workflow. The <a href="https://sre.google/workbook/canarying-releases/" target="_blank" rel="noopener noreferrer">Google SRE Workbook</a> discusses population and metric selection. It does not provide one universally safe traffic percentage.</p>
-<h2>No observed error is not the same as a completed check</h2>
-<p>A handful of successful requests may never exercise the changed function. A background job may run only on a schedule; a mistaken assignment may become apparent only after the technician responds. Observation needs to cover the relevant work, not merely the uptime of the new process.</p>
-<p>Define advancement conditions in advance: what must complete, what stops the release and what happens when evidence is missing. If telemetry collection fails, the absence of a red chart should not automatically expand exposure. Pausing is a legitimate outcome rather than a delivery malfunction.</p>
-<p>Some tools represent uncertainty explicitly. <a href="https://argoproj.github.io/argo-rollouts/features/analysis/" target="_blank" rel="noopener noreferrer">Argo Rollouts analysis</a> supports an inconclusive outcome that can pause progression for human judgement. Check the behaviour of the actual rules: a failed metrics query, an empty result and healthy observations must not accidentally receive the same interpretation.</p>
-<p>Waiting indefinitely is not the answer either. If the necessary cases rarely occur in the selected group, change the evaluation: use controlled scenarios or another authorised cohort. Watching unsuitable traffic for longer does not make the conclusion stronger.</p>
-<h2>A shared database can spread harm beyond the cohort</h2>
-<p>The candidate may write a state the stable version cannot read or exhaust a shared resource with an expensive query. The control population then suffers too. Canary routing limits directed work; it does not automatically isolate data or capacity.</p>
-<p>Before release, check record formats, messages and shared settings. A destructive migration of the whole database is not made safe by exposing the new interface to a few users. Such changes require their own transition sequence, with related limitations discussed under <a href="blue-green-deployment-business.html">Blue-Green Deployment</a>.</p>
-<p>By the time rollout stops, the candidate may already have assigned a visit and sent a notification. Routing back does not cancel either action. The team needs to identify affected operations and repair them. The stable deployment also needs capacity for returning traffic and retries from failed attempts.</p>
-<h2>Release safety is not the same as product effectiveness</h2>
-<p>A canary primarily helps decide whether to expand a change under defined criteria. A feature experiment may ask a different question: does the new behaviour improve the product? That conclusion requires appropriate groups and evaluation; one quiet release stage cannot establish it.</p>
-<p>A feature flag can control behaviour separately, but does not replace deployment checks. A disabled feature may remain inactive while an updated library already affects every request. Distinguish code delivery, feature activation and shared-data changes so their effects can be understood.</p>
-<h2>Expansion creates a new test condition</h2>
-<p>A larger population brings different data and more load. A successful small stage does not prove that shared dependencies can handle the full request rate. Evaluation continues during expansion rather than ending after the first approval.</p>
-<p>A short release record can capture the version, actual cohort, exercised scenarios, observed effects and decision owner. Record what remains untested. Concurrent changes can contaminate signals; separate them or account for their interaction explicitly.</p>
-<p>For the scheduling system, proceed after evaluating the relevant working-hour patterns and completed assignments. Then saying the initial stage passed describes work that actually succeeded, not simply a period when nobody called support.</p>
-</article>
+        <p>The release report is in. Five percent of traffic went through the new scheduling code. Zero errors. Zero visits moved to the next day.</p>
+        <p>I’d ask for one more number. How many visits did the rest of the dispatchers move to tomorrow during the same period? We may have picked a very quiet Tuesday.</p>
+        <h2>Choose dispatchers who do the work</h2>
+        <p>A canary release exposes a limited group to a change before the team rolls it out more widely. Here I’d start with a dispatch desk that regularly reschedules visits and can get help quickly. Keep the same booking on one version throughout the change. Compare it with similar work on the existing version.</p>
+        <p>Count actual reschedules. Five percent of application instances can receive a very different share of requests, especially with long-lived connections. Without separate traffic management, <a href="https://argoproj.github.io/argo-rollouts/features/canary/" target="_blank" rel="noopener noreferrer">Argo Rollouts</a> can approximate weights using replica counts. The <a href="https://sre.google/workbook/canarying-releases/" target="_blank" rel="noopener noreferrer">Google SRE Workbook</a> discusses choosing the population and the measurements together.</p>
+        <h2>Give the person on call three choices</h2>
+        <p><strong>Expand.</strong> Enough visits moved successfully to meet the agreed threshold. The old slots reopened, the technicians have room tomorrow and the customers got the right times.</p>
+        <p><strong>Stop.</strong> A technician has two appointments at once. Halt further exposure, find the affected bookings and contact the customers who got conflicting promises.</p>
+        <p><strong>Wait.</strong> Nobody rescheduled, or the query that counts reschedules failed. The result is inconclusive. <a href="https://argoproj.github.io/argo-rollouts/features/analysis/" target="_blank" rel="noopener noreferrer">Argo Rollouts analysis</a> supports pausing for a person to decide what to do next.</p>
+        <p>Agree on the sample and acceptable failure levels before looking at results. If next-day moves happen mostly on Fridays, the right next step might simply be to wait until Friday.</p>
+        <h2>Five percent of users, one shared calendar</h2>
+        <p>A new version that writes an unfamiliar appointment status to the shared database can break the calendar for everyone. Check what the old version will do with that record, including after rollback. The same problem comes up in <a href="blue-green-deployment-business.html">Blue-Green Deployment</a>.</p>
+        <p>Record which visits each version changed. Turning the canary off won’t free an occupied slot or correct a text message. And once the first group passes, keep watching as traffic rises. Ten successful moves tell us very little about the calendar’s busiest hour.</p>
+      </article>
     </main>
     <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>

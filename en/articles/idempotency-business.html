@@ -3,21 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="How to distinguish a payment retry from a new operation: durable keys, concurrent requests, unknown outcomes and recovery tests before release.">
+    <meta name="description" content="Two lamps cost $120 each. Both turn out to be defective. A refund API has to block a duplicate payment for the first lamp and allow the refund for the second.">
     <meta name="author" content="Anton Kurakin">
     <meta name="color-scheme" content="light">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Idempotency: Retry the Request, Not the Payment">
-    <meta property="og:description" content="How to distinguish a payment retry from a new operation: durable keys, concurrent requests, unknown outcomes and recovery tests before release.">
+    <meta property="og:title" content="Testing API idempotency with two identical refunds">
+    <meta property="og:description" content="Two lamps cost $120 each. Both turn out to be defective. A refund API has to block a duplicate payment for the first lamp and allow the refund for the second.">
     <meta property="og:url" content="https://kurakin.pro/en/articles/idempotency-business.html">
     <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
     <meta property="article:published_time" content="2026-08-12">
-    <meta property="article:modified_time" content="2026-10-25">
-    <title>Idempotency: Retry the Request, Not the Payment - Anton Kurakin</title>
+    <meta property="article:modified_time" content="2026-12-28">
+    <title>Testing API idempotency with two identical refunds — Anton Kurakin</title>
     <link rel="canonical" href="https://kurakin.pro/en/articles/idempotency-business.html">
     <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/idempotency-business.html">
     <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/idempotency-business.html">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Idempotency: Retry the Request, Not the Payment","description":"How to distinguish a payment retry from a new operation: durable keys, concurrent requests, unknown outcomes and recovery tests before release.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-10-25","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/idempotency-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Testing API idempotency with two identical refunds","description":"Two lamps cost $120 each. Both turn out to be defective. A refund API has to block a duplicate payment for the first lamp and allow the refund for the second.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/idempotency-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
     <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../../assets/styles.css">
   </head>
@@ -39,33 +39,28 @@
       <header class="article-hero">
         <div class="article-hero-copy">
           <a class="article-back-link" href="/en/architecture/#api">APIs and integrations</a>
-          <p class="article-kicker"><span>3 min read</span><span>·</span><span>Published <time datetime="2026-08-12">12 August 2026</time></span><span>·</span><span>Updated <time datetime="2026-10-25">25 October 2026</time></span></p>
-          <h1>Idempotency: Retry the Request, Not the Payment</h1>
-          <p class="article-summary">A timeout does not establish whether money moved. What must survive between attempts, and which recovery scenarios should the team test?</p>
+          <p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p>
+          <h1>Testing API idempotency with two identical refunds</h1>
+          <p class="article-summary">Two lamps cost $120 each. Both turn out to be defective. A refund API has to block a duplicate payment for the first lamp and allow the refund for the second.</p>
         </div>
       </header>
       <article class="article-content">
-<p>After a payment timeout, the application does not know whether the charge happened. The response may have disappeared after a successful operation. Disabling the Pay button prevents another click, but it does not stop retries by the application, an intermediary or a support operator.</p>
-<p>Idempotency means repeating the same operation does not create an additional intended business effect. It does not guarantee success or require every response to be byte-for-byte identical. The API contract defines how a retry reports the outcome.</p>
-
-<h2>The key identifies intent, not a click</h2>
-<p>A payment attempt needs a durable identifier. The application records it before sending the request and reuses it when recovering a lost connection. Generating another key after each timeout tells the server that this is another operation.</p>
-<p>Identical amounts are not enough to identify duplicates: a customer can legitimately make two purchases of the same value. Conversely, reusing an existing key with a different amount should trigger a mismatch check. Scope the key to the appropriate caller and operation; knowing someone else's key must not grant access to their result. The <a href="https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/" target="_blank" rel="noopener noreferrer">Amazon Builders’ Library discussion</a> explains these distinctions.</p>
-
-<h2>A preliminary lookup is not sufficient</h2>
-<p>Two concurrent requests can both find that a key has not yet been registered. Registration must be atomic, and a processing marker must agree with the local state change it represents. A transaction and a uniqueness constraint can protect that boundary in the application's own database.</p>
-<p>An external charge is not automatically included in that local transaction. When communication fails, preserve an unknown-outcome state, look up the original operation with the provider and retry according to its actual contract. Starting a replacement payment simply because the first request timed out is dangerous.</p>
-<p>Key retention and error handling are provider-specific too. <a href="https://docs.stripe.com/api/idempotent_requests" target="_blank" rel="noopener noreferrer">Stripe's documentation distinguishes its API versions</a>; behaviour observed in one implementation should not be assumed for every payment API.</p>
-
-<h2>Three release checks</h2>
-<ul>
-<li>Lose the response after a successful charge. The retry must resolve the original operation rather than create another.</li>
-<li>Send two copies concurrently. They must not execute the payment independently.</li>
-<li>Replay an old request after its key record has expired. Business-level protection must prevent silently repeating an already completed payment.</li>
-</ul>
-<p>Inspect both the application record and the provider's result. A log message saying “duplicate rejected” is not sufficient evidence. Where the outcome cannot be established automatically, support needs an operation identifier, a reconciliation owner and a clear rule against creating a replacement charge before resolving the first attempt.</p>
-      <p class="series-back">Related reading · <a href="/en/articles/transactional-inbox-business.html">Transactional Inbox: Two Deliveries, One Business Effect</a></p>
-</article>
+        <p>One lamp arrives cracked. A support rep submits a $120 refund, loses the connection and tries again. A week later the customer plugs in the other lamp. It doesn’t work.</p>
+        <p>How much should the store refund? Getting to $240 requires stopping one perfectly plausible $120 request and accepting another that looks almost identical.</p>
+        <p>Idempotency means repeating the same operation does not create an additional intended business effect. It does not guarantee success or require every response to be byte-for-byte identical. The API contract defines how a retry reports the outcome.</p>
+        <h2>Give each refund a name</h2>
+        <p>Save an ID for the first refund before contacting the provider. Every retry for that refund uses the same ID. The second lamp gets a new one. An order number alone would lump both refunds together.</p>
+        <p>Tie each key to the caller and operation. Check that the amount and recipient still match before returning a previous result. A key alone should never grant access to someone else’s refund. The <a href="https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/" target="_blank" rel="noopener noreferrer">Amazon Builders’ Library discussion of idempotent APIs</a> explores how callers communicate intent.</p>
+        <h2>Two reps, two screens</h2>
+        <p>Two concurrent requests can both find that a key has not yet been registered. Registration must be atomic, and a processing marker must agree with the local state change it represents. A transaction and a uniqueness constraint can protect that boundary in the application's own database.</p>
+        <p>There’s a second race. Two reps may independently open cases for the same cracked lamp and generate different keys. The store needs its own rule about how much has already been refunded or committed against that item. Enforce it while reserving the refund amount.</p>
+        <p>The local transaction ends at the store’s database. If the provider’s reply goes missing, keep the outcome open for reconciliation. <a href="https://docs.stripe.com/api/idempotent_requests" target="_blank" rel="noopener noreferrer">Stripe’s idempotency documentation</a> illustrates why key retention and error handling need to be checked against the particular API you use.</p>
+        <h2>Run the test both ways</h2>
+        <ul><li>Drop the reply after a successful refund. Can the rep recover the original result?</li><li>Submit the same request concurrently. Count completed refunds at the provider.</li><li>Replay the request after the provider’s key expires. Does the store’s own record still protect that lamp?</li></ul>
+        <p>If the status is unclear, give support a reference and a person responsible for reconciling the transaction before anyone issues a replacement.</p>
+        <p>Now submit the legitimate refund for the second lamp. It’s easy to build a system that passes every duplicate rejection test. Just never give anybody their money back.</p>
+        <p class="series-back">Related reading · <a href="/en/articles/transactional-inbox-business.html">How a transactional inbox keeps one order from becoming two boxes</a></p>
+      </article>
     </main>
     <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>

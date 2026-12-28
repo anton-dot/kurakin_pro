@@ -3,21 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="When an API Gateway simplifies partner integrations, what it should own, and how a shared entry point can become a bottleneck for engineering teams.">
+    <meta name="description" content="Try moving one shipping partner to a new route. Can the partner keep the same API, and can the store still take orders if the change goes wrong?">
     <meta name="author" content="Anton Kurakin">
     <meta name="color-scheme" content="light">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="API Gateway: One Front Door, Another Responsibility">
-    <meta property="og:description" content="When an API Gateway simplifies partner integrations, what it should own, and how a shared entry point can become a bottleneck for engineering teams.">
+    <meta property="og:title" content="What an API gateway can do when you switch carriers">
+    <meta property="og:description" content="Try moving one shipping partner to a new route. Can the partner keep the same API, and can the store still take orders if the change goes wrong?">
     <meta property="og:url" content="https://kurakin.pro/en/articles/api-gateway-business.html">
     <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
     <meta property="article:published_time" content="2026-08-12">
-    <meta property="article:modified_time" content="2026-10-23">
-    <title>API Gateway: One Front Door, Another Responsibility - Anton Kurakin</title>
+    <meta property="article:modified_time" content="2026-12-28">
+    <title>What an API gateway can do when you switch carriers — Anton Kurakin</title>
     <link rel="canonical" href="https://kurakin.pro/en/articles/api-gateway-business.html">
     <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/api-gateway-business.html">
     <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/api-gateway-business.html">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"API Gateway: One Front Door, Another Responsibility","description":"When an API Gateway simplifies partner integrations, what it should own, and how a shared entry point can become a bottleneck for engineering teams.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-10-23","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/api-gateway-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What an API gateway can do when you switch carriers","description":"Try moving one shipping partner to a new route. Can the partner keep the same API, and can the store still take orders if the change goes wrong?","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/api-gateway-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
     <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../../assets/styles.css">
   </head>
@@ -47,39 +47,28 @@
       <header class="article-hero">
         <div class="article-hero-copy">
           <a class="article-back-link" href="/en/architecture/#api">APIs and integrations</a>
-          <p class="article-kicker"><time datetime="2026-08-12">12 August 2026</time><span>·</span><span>4 min read</span></p>
-          <h1>API Gateway: One Front Door, Another Responsibility</h1>
-          <p class="article-summary">A single entry point can make external integrations more predictable. It can also become the place where every request and every change gets stuck.</p>
+          <p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p>
+          <h1>What an API gateway can do when you switch carriers</h1>
+          <p class="article-summary">Try moving one shipping partner to a new route. Can the partner keep the same API, and can the store still take orders if the change goes wrong?</p>
         </div>
       </header>
 
       <article class="article-content">
-<p>A company has a website, a mobile app and a growing list of partners. Behind them, more services appear. Before long, each external client needs to know where to send requests, how to authenticate and what to change when an internal API moves. Maintaining integrations starts consuming a surprising amount of engineering time.</p>
-<p>An API Gateway may help. But it does not remove complexity from the system; it takes ownership of some of it. The business question is whether that trade-off is worth making.</p>
-<figure class="architecture-illustration"><img src="../../assets/img/api-gateway-architecture.webp" width="1200" height="620" alt="One secure entrance directing client requests to several internal departments" loading="eager" decoding="async"><figcaption>Think of a reception checkpoint. Visitors no longer need to know every room in the building, and common entry rules are applied once. The checkpoint itself, however, must remain reliable.</figcaption></figure>
-<h2>What happens when everyone uses a different entrance?</h2>
-<p>Imagine a partner requesting order data while the mobile app calls catalog, payments and customer-profile APIs. If all those clients depend directly on internal services, a change to service boundaries can trigger work for many external consumers.</p>
-<p>That is not necessarily wrong. A small application may be perfectly fine with one straightforward backend API and no dedicated Gateway. The case becomes stronger as client types, external contracts and duplicated edge concerns grow.</p>
-<h2>What the Gateway actually does</h2>
-<p>A Gateway receives a request at a public interface and routes it towards an internal service. Depending on the product and configuration, it may validate tokens, apply throttling rules, collect technical metrics or hide some details of internal routing.</p>
-<p>The phrase “depending on” matters. Capabilities vary, and adding a common front door does not magically make an API stable. Versioning, contract compatibility and disciplined change management are still required.</p>
-<p>For a partner, the benefit is predictability. The company can alter routing behind a consistent interface rather than forcing every integration to follow internal rearrangements. But if the meaning of the external contract changes, a Gateway cannot make the change disappear.</p>
-<h2>Where the business benefit comes from</h2>
-<p>First, duplicated edge rules can move to a shared place instead of being recreated in every service. Second, onboarding new clients can become easier when routing, limits and common entry requirements are coherent.</p>
-<p>For management, the useful measures are not gateway routes configured. They are partner onboarding time, breaking changes, repeated access-control defects and manual approvals. Those reveal whether the new layer actually reduced the cost of change.</p>
-<p>Ownership is another trade-off. If every new route requires a ticket to an overloaded platform team, a technical solution has created a human queue. Shared standards are valuable; shared manual execution of every small change is not.</p>
-<h2>What should stay behind the front door</h2>
-<p>A Gateway is useful for technical concerns at the boundary. It should not become the universal home of business decisions. Whether a customer may change a particular order can depend on domain data the backend owns. Token validation at the edge does not replace authorisation inside the relevant service.</p>
-<p>Teams may also be tempted to put more response composition, transformations and workflow decisions into the shared Gateway. Eventually it becomes a monolith in front of the microservices. If a mobile app needs a distinct response shape, a Backend for Frontend (BFF) can sometimes be a better boundary than a growing collection of exceptions.</p>
-<h2>You have also created a critical dependency</h2>
-<p>A common entry point sits on the path of many requests. Its failures can affect multiple products. Capacity, latency, high availability, observability and safe configuration changes now need serious attention.</p>
-<p>And the Gateway cannot repair a broken downstream service by itself. It can return a controlled error, shed load or apply a deliberately designed fallback. It cannot pretend a payment succeeded when it did not.</p>
-<h2>When I would add one</h2>
-<p>I would look for an existing problem: many clients coupled to internal topology, the same checks duplicated across APIs, or partner contracts that are costly to maintain whenever the backend changes. Those are reasons to evaluate a Gateway.</p>
-<p>If a small product already has one stable backend interface and little duplicated edge logic, the extra layer may simply become another piece of software to operate.</p>
-<p><strong>A good Gateway reduces the cost of change outside the system. A bad one moves the chaos to the most visible point: the front door.</strong></p>
-<p>For the wider architectural trade-off, see <a href="microservices-business.html">what microservices cost a business</a>.</p>
-</article>
+        <p>“Dear partners, effective Monday we’re splitting our logistics department in two. Please release new versions of your apps accordingly.”</p>
+        <p>Few people would put that on company letterhead. A technical email asking everyone to update three service addresses by Monday can sound perfectly routine.</p>
+        <figure class="architecture-illustration"><img src="../../assets/img/api-gateway-architecture.webp" width="1200" height="620" alt="One secure entrance directing client requests to several internal departments" loading="eager" decoding="async"><figcaption>Think of a reception checkpoint. Visitors no longer need to know every room in the building, and common entry rules are applied once. The checkpoint itself, however, must remain reliable.</figcaption></figure>
+        <h2>Move the route behind a stable address</h2>
+        <p>An API gateway gives partners a public address for shipping requests. Behind that address, the store can route one partner’s traffic to a new delivery service while everyone else keeps using the old one. Depending on the gateway, it can also validate access tokens, enforce traffic limits and collect request metrics.</p>
+        <p>The partner still expects the same answer. Suppose the old service returned a delivery date and the new one returns the date the truck leaves the warehouse. Both dates fit the same field. A successful routing change could leave every partner promising delivery two days early.</p>
+        <p>Agree on the meaning of the date and adapt the response in the shipping service. If the promise itself has changed, work out how to migrate the partners who rely on it.</p>
+        <h2>Where a routing mistake can spread</h2>
+        <p>The website, registers and mobile app may all use the same gateway. A rule intended for a single partner can match a much wider set of requests. So can a rate limit. An entire store might end up sharing one partner’s allowance.</p>
+        <p>Keep the decision about whether a particular customer can reroute a package with the service that knows who owns it and whether it’s left the dock. Checking a token at the gateway answers only part of that question.</p>
+        <h2>Give Monday a dress rehearsal</h2>
+        <p>Change one partner’s route in staging. Place an order at the register, check a delivery from a phone and make a request as a different partner. Roll the rule back. How long did it take, and who had to answer the phone?</p>
+        <p>Count partner releases avoided and time spent waiting for route changes. If every edit sits in the platform team’s inbox for a week, Monday is still a problem. A store with one stable backend may have little reason to add a gateway at all.</p>
+        <p>For the wider architectural trade-off, see <a href="microservices-business.html">what microservices cost a business</a>.</p>
+      </article>
     </main>
 
     <footer class="site-footer">

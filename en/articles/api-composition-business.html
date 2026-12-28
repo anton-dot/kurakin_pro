@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="When to compose responses from several backend services: client latency, partial failures, product contract ownership and the cost of an aggregation layer.">
+  <meta name="description" content="A slow carrier shouldn’t hide an order number. Decide which details can wait, which buttons to disable and how long the app should spend assembling a response.">
   <meta name="author" content="Anton Kurakin">
   <meta name="color-scheme" content="light">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="API Composition: Customers Buy a Product, Not Your Microservices">
-  <meta property="og:description" content="When to compose responses from several backend services: client latency, partial failures, product contract ownership and the cost of an aggregation layer.">
+  <meta property="og:title" content="API composition when part of an order is missing">
+  <meta property="og:description" content="A slow carrier shouldn’t hide an order number. Decide which details can wait, which buttons to disable and how long the app should spend assembling a response.">
   <meta property="og:url" content="https://kurakin.pro/en/articles/api-composition-business.html">
   <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
   <meta property="article:published_time" content="2026-08-12">
-  <meta property="article:modified_time" content="2026-10-25">
-  <title>API Composition: Customers Buy a Product, Not Your Microservices - Anton Kurakin</title>
+  <meta property="article:modified_time" content="2026-12-28">
+  <title>API composition when part of an order is missing — Anton Kurakin</title>
   <link rel="canonical" href="https://kurakin.pro/en/articles/api-composition-business.html">
   <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/api-composition-business.html">
   <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/api-composition-business.html">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"API Composition: Customers Buy a Product, Not Your Microservices","description":"When to compose responses from several backend services: client latency, partial failures, product contract ownership and the cost of an aggregation layer.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-10-25","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/api-composition-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"API composition when part of an order is missing","description":"A slow carrier shouldn’t hide an order number. Decide which details can wait, which buttons to disable and how long the app should spend assembling a response.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/api-composition-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
   <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/styles.css">
 </head>
@@ -32,33 +32,22 @@
   <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/api-composition-business.html">RU</a><a href="api-composition-business.html" aria-current="page">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#api">APIs and integrations</a><p class="article-kicker"><span>3 min read</span> · <time datetime="2026-10-25">Updated 25 October 2026</time></p><h1>API Composition: Customers Buy a Product, Not Your Microservices</h1><p class="article-summary">One order screen needs data from several services. Why shouldn't the client assemble it, and what happens when a dependency fails?</p></div></header>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#api">APIs and integrations</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>API composition when part of an order is missing</h1><p class="article-summary">A slow carrier shouldn’t hide an order number. Decide which details can wait, which buttons to disable and how long the app should spend assembling a response.</p></div></header>
 <article class="article-content">
-<p>A customer opens an order. They expect a total, purchased items, payment status and delivery date. Inside the company, these may belong to four different teams and services. The customer needs one understandable screen, not a guided tour of the backend architecture.</p>
-<p>If the mobile app calls every internal service directly, it has to understand their endpoints, errors and independent changes. That may be called microservice independence on an architecture diagram. To the client team it often looks like doing somebody else's integration work.</p>
-
-
-
-<h2>Compose the product response on the server</h2>
-<p>API Composition moves the assembly work to a dedicated component. The client asks for an order view; the composition layer requests data from the relevant internal services, combines it and returns a contract shaped for that screen or external consumer.</p>
-<p>Some calls can run in parallel, reducing the time a client spends waiting across several network round trips. This can matter on mobile connections. But the internal dependencies have not disappeared. They are now hidden behind a more useful product boundary.</p>
-<p>Composition may live in a <a href="bff-business.html">Backend for Frontend</a>, a dedicated aggregator or sometimes an <a href="api-gateway-business.html">API Gateway</a>. Heavy business orchestration should not automatically become part of the central routing path for every request. The more that central component owns, the more disruptive its failure becomes.</p>
-
-<h2>One dependency failed. What does the customer see?</h2>
-<p>Suppose product recommendations are unavailable on the order page. Annoying, but checkout can continue. Now suppose payment confirmation is missing. Pretending the order is complete would be a very different kind of failure.</p>
-<p>The composition layer needs an explicit distinction between required and optional information. Sometimes a partial response with a clear missing-data state is appropriate. Other times the whole operation must fail rather than make a promise the system cannot verify.</p>
-<p>Deadlines, concurrency limits, tracing of each downstream call and considered fallback behaviour are important. Otherwise one slow dependency holds up the entire response, and troubleshooting becomes guesswork.</p>
-<p>Nor does stitching several responses together provide a consistent snapshot automatically. Payment and shipping may have been queried at different moments. If one atomic view is a hard business requirement, API Composition alone cannot guarantee it.</p>
-
-<h2>Who owns the customer-facing contract?</h2>
-<p>The organisation can recreate the bottleneck it was trying to remove. Clients no longer know the internal services, but every product change now needs approval from the central aggregation team. Seven APIs become one waiting line.</p>
-<p>I would define who owns the external contract, who can change the response and who decides which information is optional during an incident. The aggregator should not quietly take over domain rules such as discounts, refund permissions or payment confirmation.</p>
-
-<h2>When another layer is not worth it</h2>
-<p>If a screen uses one service and a few fields, a separate composition layer adds little. If the problem is merely several queries to one backend, a better endpoint may be sufficient. Measure actual client latency, duplicated orchestration code and coordination overhead before introducing a new component.</p>
-<p>The <a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/gateway-aggregation" target="_blank" rel="noopener noreferrer">Gateway Aggregation pattern</a> from Azure Architecture Center covers similar trade-offs around parallel calls, timeouts, partial responses and the cost of an intermediary.</p>
-<p><strong>API Composition earns its keep when the customer gets a coherent journey and the company can change internal services without dragging every client along. But hiding complexity is not removing it: somebody still has to operate it and own the outcome.</strong></p>
-</article>
+        <p>A customer calls the store to ask for an order number. “We can’t reach the trucking company right now.”</p>
+        <p>The store assigned that number yesterday. What on earth does the trucking company have to do with it?</p>
+        <p>The mobile app waits for five replies before it draws the screen. The order number, total and address are already sitting in memory. The fifth reply is a delivery estimate, and the truck is making better time than the estimate.</p>
+        <h2>Sketch the screen with a missing piece</h2>
+        <p>With API composition the app makes one request for an order view. A server component fetches the pieces, runs independent calls in parallel where possible and assembles the response. Somebody still has to decide what belongs on a half-finished screen.</p>
+        <ul><li><strong>Order or access check missing.</strong> Don’t disclose the order.</li><li><strong>Carrier unavailable.</strong> Show the authorized order details. Mark the delivery estimate unavailable.</li><li><strong>Payment status unknown.</strong> Hold off on offering another payment. “Unpaid,” “processing” and “couldn’t check” need distinct values.</li></ul>
+        <h2>Spend 600 milliseconds once</h2>
+        <p>Suppose the team allows 600 milliseconds for the whole response. Getting the order and confirming access take 140. Anything that depends on those results has less than 460 milliseconds left once you allow for assembling and sending the response. Giving each service another 600 quietly changes the deal.</p>
+        <p>Composition may live in a <a href="bff-business.html">Backend for Frontend</a>, a dedicated aggregator or sometimes an <a href="api-gateway-business.html">API Gateway</a>. Heavy business orchestration should not automatically become part of the central routing path for every request. The more that central component owns, the more disruptive its failure becomes.</p>
+        <p>The pieces can also reflect different moments in time. If the customer taps a button to change the order, recheck the current state in the service responsible for the change.</p>
+        <h2>Try it on a phone</h2>
+        <p>In a test environment, delay the carrier by five seconds. Read the order number aloud to a colleague. Now restore the carrier and delay the payment service. Watch the screen closely. Did the Pay button flash even once?</p>
+        <p>For a screen that draws on one database, improving one endpoint may be cheaper than adding a service. For several independent sources, the Azure Architecture Center’s <a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/gateway-aggregation" target="_blank" rel="noopener noreferrer">Gateway Aggregation pattern</a> discusses the cost of the extra hop and how to handle partial responses.</p>
+      </article>
 </main>
 <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body>

@@ -3,21 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="When a BFF helps mobile and web clients move independently, where presentation logic belongs and why domain rules should not be duplicated.">
+    <meta name="description" content="A driver needs the right entrance. A dispatcher needs a day’s route history. Can a dedicated mobile backend get each of them the right answer faster?">
     <meta name="author" content="Anton Kurakin">
     <meta name="color-scheme" content="light">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Backend for Frontend: When One API Does Not Fit Every Screen">
-    <meta property="og:description" content="When a BFF helps mobile and web clients move independently, where presentation logic belongs and why domain rules should not be duplicated.">
+    <meta property="og:title" content="When does a mobile app need a backend for frontend?">
+    <meta property="og:description" content="A driver needs the right entrance. A dispatcher needs a day’s route history. Can a dedicated mobile backend get each of them the right answer faster?">
     <meta property="og:url" content="https://kurakin.pro/en/articles/bff-business.html">
     <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
     <meta property="article:published_time" content="2026-08-12">
-    <meta property="article:modified_time" content="2026-10-24">
-    <title>Backend for Frontend: When One API Does Not Fit Every Screen - Anton Kurakin</title>
+    <meta property="article:modified_time" content="2026-12-28">
+    <title>When does a mobile app need a backend for frontend? — Anton Kurakin</title>
     <link rel="canonical" href="https://kurakin.pro/en/articles/bff-business.html">
     <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/bff-business.html">
     <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/bff-business.html">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Backend for Frontend: When One API Does Not Fit Every Screen","description":"When a BFF helps mobile and web clients move independently, where presentation logic belongs and why domain rules should not be duplicated.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-10-24","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/bff-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"When does a mobile app need a backend for frontend?","description":"A driver needs the right entrance. A dispatcher needs a day’s route history. Can a dedicated mobile backend get each of them the right answer faster?","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/bff-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
     <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../../assets/styles.css">
   </head>
@@ -36,24 +36,21 @@
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/bff-business.html">RU</a><a href="bff-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#api">APIs and integrations</a><p class="article-kicker"><span>3 min read</span> · <time datetime="2026-10-24">Updated 24 October 2026</time></p><h1>Backend for Frontend: When One API Does Not Fit Every Screen</h1><p class="article-summary">One screen makes too many calls; another receives too much data. When does a dedicated Backend for Frontend beat a universal API?</p></div></header>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#api">APIs and integrations</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>When does a mobile app need a backend for frontend?</h1><p class="article-summary">A driver needs the right entrance. A dispatcher needs a day’s route history. Can a dedicated mobile backend get each of them the right answer faster?</p></div></header>
       <article class="article-content">
-<p>A mobile app opens an order screen and makes several requests in sequence. The web version presents the same order differently and needs additional details. The team keeps stretching one universal API until it contains conditions for mobile, web and partner clients.</p>
-<p>A Backend for Frontend, or BFF, is a layer shaped around the needs of a particular client experience. That can be useful. It is not an invitation to copy the entire business model for every interface.</p>
-<h2>What does the screen actually need?</h2>
-<p>On mobile, response size, round trips and perceived load time matter. An internal web portal may need richer tables, filters and analytics. If one API sends too much data or forces clients to assemble views through many calls, a dedicated BFF can simplify the journey.</p>
-<p>It can aggregate data, shape responses and hide parts of the internal service structure. Core rules — whether an order can be refunded, which discount is allowed and who may change its status — should still live in the appropriate domain services.</p>
-<h2>Does the team gain speed or another queue?</h2>
-<p>In a good arrangement, the product team owns its BFF and can change an interface without waiting for every consumer of a shared API. In a bad one, it creates another central team that must approve every field.</p>
-<p>Ownership matters as much as deployment. Who maintains the BFF, who investigates latency, and who protects compatibility for older app versions?</p>
-<h2>It is not the same as an API Gateway</h2>
-<p>An <a href="api-gateway-business.html">API Gateway</a> usually handles shared external concerns such as routing, common access checks and request limits. A BFF is concerned with the needs of a particular frontend. The two can coexist, but neither automatically requires the other.</p>
-<p>A BFF should not become the only place where critical authorisation is checked. The service performing a protected business operation still needs to enforce its own access rules.</p>
-<h2>When a shared API is the better deal</h2>
-<p>If mobile and web use largely the same flows and neither response size nor client coordination is a problem, extra BFFs create more components to test and operate.</p>
-<p>I would begin with the screens themselves. How many requests do they make? How much unwanted data do they receive? How often do separate client teams block one another? Then decide whether another layer will genuinely help.</p>
-<p><strong>A BFF is valuable when it lets the team change the customer experience faster without scattering the same business rules across several places.</strong></p>
-</article>
+        <p>The driver has one free hand, one bar of service and a building with three identical entrances. The phone is busy downloading the entire day’s route history. The entrance number comes in the next request.</p>
+        <p>At dispatch, somebody is trying to figure out why two vans ended up in the same courtyard. The route history is exactly what they need.</p>
+        <h2>Give each screen its own view</h2>
+        <p>A backend for frontend, or BFF, is a server component tailored to one kind of client. The mobile team could use it to put the entrance, delivery instructions and available actions into one small response. The dispatch screen can request routes, driver assignments and exceptions together.</p>
+        <p>Both screens can offer a way to mark a delivery complete. The service responsible for delivery still decides whether that’s allowed and what proof is required. Duplicating that rule in two BFFs gives a driver and a dispatcher two ways to disagree about the same package.</p>
+        <p>An <a href="api-gateway-business.html">API Gateway</a> usually handles shared external concerns such as routing, common access checks and request limits. A BFF is concerned with the needs of a particular frontend. The two can coexist, but neither automatically requires the other.</p>
+        <h2>Did we save a trip over the cellular network?</h2>
+        <p>Say the phone makes four requests in sequence. At 200 milliseconds of network round-trip time each, that’s 800 milliseconds before the servers do any work. A single mobile request could save three of those trips.</p>
+        <p>The BFF still has to fetch the data. If it waits for a slow route history service before sending the entrance number, we’ve moved the wait to a server. Measure the time until a driver sees the entrance on a weak connection. Include the cost of the extra server hop and the size of the response.</p>
+        <h2>Who owns the next change?</h2>
+        <p>A mobile team that frequently changes what the app needs may welcome control over its own backend. That team also gets another component to test, deploy and support when a delivery goes wrong.</p>
+        <p>If the two screens are otherwise similar, I’d try one small change first. Put the entrance number in the first response the driver already gets.</p>
+      </article>
     </main>
     <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>

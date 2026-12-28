@@ -3,21 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A purchase straddles two return policies. Which version should retrieval supply to the model?">
+    <meta name="description" content="A customer ordered in March and took delivery in April. Both versions of the return policy are genuine. Which date did the AI assistant use to find the right one?">
     <meta name="author" content="Anton Kurakin">
     <meta name="color-scheme" content="light">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Why RAG cites yesterday’s policy and how to test it">
-    <meta property="og:description" content="A purchase straddles two return policies. Which version should retrieval supply to the model?">
+    <meta property="og:title" content="Why RAG found the wrong return policy">
+    <meta property="og:description" content="A customer ordered in March and took delivery in April. Both versions of the return policy are genuine. Which date did the AI assistant use to find the right one?">
     <meta property="og:url" content="https://kurakin.pro/en/articles/rag-business.html">
     <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
     <meta property="article:published_time" content="2026-08-12">
-    <meta property="article:modified_time" content="2026-12-16">
-    <title>Why RAG cites yesterday’s policy and how to test it — Anton Kurakin</title>
+    <meta property="article:modified_time" content="2026-12-28">
+    <title>Why RAG found the wrong return policy — Anton Kurakin</title>
     <link rel="canonical" href="https://kurakin.pro/en/articles/rag-business.html">
     <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/rag-business.html">
     <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/rag-business.html">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Why RAG cites yesterday’s policy and how to test it","description":"A purchase straddles two return policies. Which version should retrieval supply to the model?","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/en/articles/rag-business.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Why RAG found the wrong return policy","description":"A customer ordered in March and took delivery in April. Both versions of the return policy are genuine. Which date did the AI assistant use to find the right one?","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":"https://kurakin.pro/en/articles/rag-business.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
     <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../../assets/styles.css">
   </head>
@@ -36,40 +36,29 @@
       <div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/rag-business.html">RU</a><a href="rag-business.html" aria-current="page">EN</a></div>
     </header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#ai">AI architecture</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-16">Updated Dec 16, 2026</time> <span>5 min read</span></p><h1>Why RAG cites yesterday’s policy and how to test it</h1><p class="article-summary">A purchase straddles two return policies. Which version should retrieval supply to the model?</p></div></header>
-      <article class="article-content"><p>The store changes its return window from thirty days to fourteen in April. A customer orders in March, receives the parcel in April and writes today. Which event selects the policy? If the store cannot answer, an engineer will end up inventing a sales condition.</p>
-<figure class="architecture-illustration"><img src="../../assets/img/rag-architecture.svg" width="1440" height="900" alt="A company archive passes selected documents through an access-control gate to a language model, which prepares an answer for a user" loading="eager" decoding="async"><figcaption>Think of RAG as an assistant checking an archive before answering. It can only use what retrieval finds and what the user is allowed to read. A better model cannot recover a document that never made it into the context.</figcaption></figure>
-<h2>The model does not need to memorise your company</h2>
-<p>Retrieval-Augmented Generation searches external information before generating a response. For a company assistant, the sources might include policies, contracts, product documentation and a knowledge base.</p>
-<p>Documents are typically prepared in advance: split into chunks, associated with their source, version and permissions, and placed in a search index. When a question arrives, relevant passages are retrieved and supplied to the language model alongside the user's request.</p>
-<p>Search might use keywords, semantic similarity or both. <a href="vector-search-business.html">Vector search</a> is useful when people phrase the same question differently. But a strong semantic match can still be the wrong evidence. An older policy may look extremely relevant to a question about today's rules.</p>
-<p>Keeping information outside the model makes updates easier than retraining for every policy change. It does not make freshness automatic. The index must be refreshed, obsolete chunks retired and the new version made retrievable.</p>
-<h2>A wrong answer can have several different causes</h2>
-<p>Consider a question about the refund terms of a particular contract. The assistant can fail in at least three ways:</p>
-<ul>
-<li>It retrieves the general terms instead of the customer's specific agreement.</li>
-<li>It retrieves the right agreement but omits a key exception or effective date when assembling context.</li>
-<li>It receives the necessary context and still interprets it incorrectly.</li>
-</ul>
-<p>The customer sees the same symptom: a bad answer. The engineering work is different in every case. First inspect ranking and retrieval, then document preparation and the <a href="context-window-business.html">context supplied to the model</a>, and finally how the model uses that evidence.</p>
-<p>This is why I would not judge a RAG system by overall chatbot satisfaction alone. Build a test set from real questions with verified answers. Measure whether retrieval finds the necessary sources and whether the generated response actually agrees with them. Microsoft's <a href="https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/rag-evaluators" target="_blank" rel="noopener noreferrer">RAG evaluation guidance</a> separates these concerns for good reason.</p>
-<h2>Permissions belong in retrieval, not in a polite instruction</h2>
-<p>Imagine restricted HR documents indexed beside public company policies. An employee asks a question, retrieval picks a confidential passage and the model paraphrases it. The leak has already happened before anyone evaluates the tone of the answer.</p>
-<p>Access controls have to be enforced on the retrieved material before it reaches the model. Permissions should follow document chunks, and changes or deletions in the source must propagate to the index. Telling the LLM not to disclose confidential content is not an access-control system.</p>
-<p>Retrieved documents also contain untrusted text. A sentence inside a document telling the assistant to ignore its rules must remain source material, not become a higher-priority instruction. The <a href="https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html" target="_blank" rel="noopener noreferrer">OWASP RAG Security Cheat Sheet</a> covers these risks across ingestion, indexing and retrieval.</p>
-<h2>Who owns the truth in the knowledge base?</h2>
-<p>Even excellent search cannot fix an organisation that has no agreed version of a policy. If three departments publish contradictory guidance, the assistant cannot decide which one has authority merely by comparing embeddings.</p>
-<p>Before launch, assign ownership of source material, define versioning rules and decide how quickly updates and removals must reach retrieval. Deleted or newly restricted documents should not survive indefinitely in a derived index.</p>
-<p>Users should be able to open the source they are shown, with a meaningful date and reference. If the evidence is inadequate, saying that the answer was not found is better than guessing. A citation does not itself prove correctness: an answer may cite the right document and still misunderstand it.</p>
-<h2>When retrieval adds more work than value</h2>
-<p>Not every AI feature needs RAG. A small, stable set of instructions may fit in a verified prompt context. A live product price or stock count is better obtained from a structured API than from yesterday's indexed spreadsheet.</p>
-<p>RAG makes sense where answers depend on a substantial collection of changing, largely unstructured knowledge. I would start with real user questions, approved information sources and clear acceptance criteria before choosing a vector database or a framework.</p>
-<p><strong>RAG does not turn a disorganised archive into reliable knowledge. It makes document quality, search quality and access governance part of the quality of the AI product.</strong></p>
-<h2>Four envelopes for acceptance testing</h2>
-<p>Use current terms alone, then add an old file with the same name, then a future revision. In the last envelope leave only files a trainee cannot read.</p>
-<p>Ask as two different employees. Record retrieved versions and cited clauses. Move the order date across the boundary. Verify restricted text never reaches the model for the trainee.</p>
-<p>The <a href="https://arxiv.org/abs/2005.11401">original RAG paper</a> combines retrieval and generation. Diagnose them separately. If the clause arrived, check <a href="/en/articles/context-window-business.html">where it landed</a>. Otherwise start with dates and permissions.</p>
-<p class="series-back"><a href="/en/ai/">All articles on AI</a></p></article>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#ai">AI architecture</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>3 min read</span></p><h1>Why RAG found the wrong return policy</h1><p class="article-summary">A customer ordered in March and took delivery in April. Both versions of the return policy are genuine. Which date did the AI assistant use to find the right one?</p></div></header>
+      <article class="article-content">
+        <p>Open a folder and save a file called “Return policy FINAL.” Now add “Return policy FINAL (2).” Congratulations. You’ve just made the company assistant’s acceptance test considerably harder than another hundred frequently asked questions would have.</p>
+        <p>Suppose a store offers extended returns. The old terms allow 45 days. The new terms allow 30 for orders placed on or after April 1. A customer orders on March 31 and picks up the item on April 3. How many days should the assistant give them?</p>
+        <figure class="architecture-illustration"><img src="../../assets/img/rag-architecture.svg" width="1440" height="900" alt="A company archive passes selected documents through an access-control gate to a language model, which prepares an answer for a user" loading="eager" decoding="async"><figcaption>Think of RAG as an assistant checking an archive before answering. It can only use what retrieval finds and what the user is allowed to read. A better model cannot recover a document that never made it into the context.</figcaption></figure>
+        <h2>Give search the fact that matters</h2>
+        <p>Retrieval-augmented generation (RAG) lets an assistant look up external material before it writes an answer. For this purchase, the useful search inputs include the program, the order date and the customer’s eligibility. A search for the most recent policy would land on a perfectly genuine document and give the customer 15 fewer days.</p>
+        <p>Search might use keywords, semantic similarity or both. <a href="vector-search-business.html">Vector search</a> is useful when people phrase the same question differently. But a strong semantic match can still be the wrong evidence. An older policy may look extremely relevant to a question about today's rules.</p>
+        <p>Keep the effective dates, source, permissions and version attached to the passages you index. Give someone responsibility for retiring obsolete copies and distinguishing rules that still apply to earlier purchases.</p>
+        <h2>Where did the 15 days go?</h2>
+        <ul><li>Search returned the store’s general terms instead of the extended return agreement.</li><li>Search found the right agreement, but the passage sent to the model left out the transition date.</li><li>The model saw everything it needed and used the pickup date anyway.</li></ul>
+        <p>Inspect the retrieved versions first. Then examine the <a href="context-window-business.html">context the model actually received</a>, including where the relevant clause landed. Finally, compare the answer with that clause. <a href="https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/rag-evaluators" target="_blank" rel="noopener noreferrer">Microsoft’s evaluation guidance</a> separates retrieval quality from the quality of the generated response.</p>
+        <h2>Who can open the source?</h2>
+        <p>Access controls have to be enforced on the retrieved material before it reaches the model. Permissions should follow document chunks, and changes or deletions in the source must propagate to the index. Telling the LLM not to disclose confidential content is not an access-control system.</p>
+        <p>Retrieved documents also contain untrusted text. A sentence inside a document telling the assistant to ignore its rules must remain source material, not become a higher-priority instruction. The <a href="https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html" target="_blank" rel="noopener noreferrer">OWASP RAG Security Cheat Sheet</a> covers these risks across ingestion, indexing and retrieval.</p>
+        <p>Let an authorized reader open the cited passage and check the version. If the store already has a precise eligibility calculation, use it for the decision. Retrieval can still help explain the result.</p>
+        <h2>Four envelopes for the acceptance test</h2>
+        <p>Start with the current policy alone. Add an older file with the same name. Add a future revision. In the last envelope, leave only documents a trainee can’t read.</p>
+        <p>Run the questions with two employee accounts. Check that restricted material never reaches the model for the trainee. If no applicable document is available, the assistant should say what it couldn’t verify.</p>
+        <p>Then put two orders side by side. Same April 3 pickup. March 31 gets 45 days. April 1 gets 30. Ask to see which date went into the search. That usually settles the matter faster than debating the model’s intelligence.</p>
+        <p>The <a href="https://arxiv.org/abs/2005.11401">original RAG paper</a> brings retrieval and generation together. When investigating a complaint, check retrieval separately from the <a href="/en/articles/context-window-business.html">model’s context window</a> and its final answer.</p>
+        <p class="series-back"><a href="/en/ai/">All articles on AI</a></p>
+      </article>
     </main>
     <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>

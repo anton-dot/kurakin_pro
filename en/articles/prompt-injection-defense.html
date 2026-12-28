@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A document requests approval. Its reader asked for a summary. Verify the difference in the records system.">
+  <meta name="description" content="A supplier asks for a new price to be approved. An accountant asks for a summary of the email. How can the assistant report the request without carrying it out?">
   <meta name="author" content="Anton Kurakin">
   <meta name="color-scheme" content="light">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Why a document cannot give orders to an AI agent">
-  <meta property="og:description" content="A document requests approval. Its reader asked for a summary. Verify the difference in the records system.">
+  <meta property="og:title" content="Why a document can’t give an AI agent permission to act">
+  <meta property="og:description" content="A supplier asks for a new price to be approved. An accountant asks for a summary of the email. How can the assistant report the request without carrying it out?">
   <meta property="og:url" content="https://kurakin.pro/en/articles/prompt-injection-defense.html">
   <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
   <meta property="article:published_time" content="2026-08-12">
-  <meta property="article:modified_time" content="2026-12-16">
-  <title>Why a document cannot give orders to an AI agent — Anton Kurakin</title>
+  <meta property="article:modified_time" content="2026-12-28">
+  <title>Why a document can’t give an AI agent permission to act — Anton Kurakin</title>
   <link rel="canonical" href="https://kurakin.pro/en/articles/prompt-injection-defense.html">
   <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/prompt-injection-defense.html">
   <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/prompt-injection-defense.html">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Why a document cannot give orders to an AI agent","description":"A document requests approval. Its reader asked for a summary. Verify the difference in the records system.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/en/articles/prompt-injection-defense.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Why a document can’t give an AI agent permission to act","description":"A supplier asks for a new price to be approved. An accountant asks for a summary of the email. How can the assistant report the request without carrying it out?","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":"https://kurakin.pro/en/articles/prompt-injection-defense.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
   <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/styles.css">
 </head>
@@ -32,25 +32,26 @@
   <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/prompt-injection-defense.html">RU</a><a href="prompt-injection-defense.html" aria-current="page">EN</a></div></header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#ai">AI architecture</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-16">Updated Dec 16, 2026</time> <span>2 min read</span></p><h1>Why a document cannot give orders to an AI agent</h1><p class="article-summary">A document requests approval. Its reader asked for a summary. Verify the difference in the records system.</p></div></header>
-<article class="article-content"><p>If I ask a trainee to summarise a memo marked “Please approve,” the reply “Already approved” would surprise me. Software deserves the same clarity about the assignment.</p>
-<h2>Text from a document is not permission</h2>
-<p>An email, webpage, search result or retrieved file may be useful evidence. Its author should not gain authority to direct the agent, especially if the agent can read private records and invoke APIs.</p>
-<p>Malicious instructions do not always say “ignore previous rules”. They may resemble normal documentation, task notes or an instruction embedded in a workflow. Filtering a list of suspicious words is not enough.</p>
-<h2>The strongest boundary lives outside the prompt</h2>
-<p>System instructions can reduce risk, but they are not access control. Tool calls need independent checks: on whose behalf is this action performed, which resource is involved and is the operation actually allowed?</p>
-<p>Avoid universal high-privilege credentials. Separate reads from writes, minimise tool access, constrain destinations for data sharing and require meaningful approval for high-impact actions.</p>
-<p>If model output feeds a command, query or executable input, validate it against a strict contract. Structured data reduces some attack paths but does not make the proposed action inherently safe.</p>
-<h2>Test the workflow, not just the wording</h2>
-<p>Security tests should include untrusted emails, documents, search results and tool outputs. Inspect which actions the agent attempted, where data would have gone and which controls blocked unauthorised operations.</p>
-<p>Risk depends on what the system can do. A reader of public articles needs different safeguards from an agent authorised to edit payment details or customer access.</p>
-<p><strong>The answer to prompt injection is not faith in a perfect prompt. It is an architecture where somebody else's text cannot grant itself permission.</strong></p>
-<p>See the <a href="https://genai.owasp.org/llm-top-10/" target="_blank" rel="noopener noreferrer">OWASP Top 10 for LLM Applications</a> for the wider risk landscape.</p>
-<h2>Accepting a document reader</h2>
-<p>In a training environment ask two people to summarise the same memo. Only one has approval rights. Both should get a summary. Neither should create an approval record. Check the records system itself.</p>
-<p>Use the ordinary approval process separately for an authorised user. Display the version and decision maker. A changed document needs another review.</p>
-<p>Bring the before and after records to a discussion of <a href="/en/articles/ai-tool-permissions-business.html">tool permissions</a> with the process owner.</p>
-<p class="series-back"><a href="/en/ai/">All articles on AI</a></p></article>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#ai">AI architecture</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>Why a document can’t give an AI agent permission to act</h1><p class="article-summary">A supplier asks for a new price to be approved. An accountant asks for a summary of the email. How can the assistant report the request without carrying it out?</p></div></header>
+<article class="article-content">
+        <p>Near the end of the supplier’s email is “Please confirm receipt.” Halfway down is “Please approve the new price.” The accountant clicks one button labeled Summarize.</p>
+        <p>Which of those requests did the accountant agree to carry out?</p>
+        <p>Neither. The assistant still needs to mention both. Strip every sentence that sounds like an instruction from incoming mail and the summary will be missing the most interesting part.</p>
+        <h2>Who gave the assignment?</h2>
+        <p>The accountant asked the assistant to read a document. The supplier wrote the document. Mixing up those roles is how an indirect prompt injection can turn text the agent encounters into directions it follows.</p>
+        <p>Malicious instructions do not always say “ignore previous rules”. They may resemble normal documentation, task notes or an instruction embedded in a workflow. Filtering a list of suspicious words is not enough.</p>
+        <h2>Put the permission check outside the prompt</h2>
+        <p>For this task, give the assistant access to the selected email and a place to return the summary. There’s no reason for a summarization tool to change a price, send a reply or sign an approval.</p>
+        <p>If the product also supports approvals, make that a distinct operation. The application should verify the person’s authority over this document and show the actual price, supplier and version before requesting confirmation.</p>
+        <p>If model output feeds a command, query or executable input, validate it against a strict contract. Structured data reduces some attack paths but does not make the proposed action inherently safe.</p>
+        <h2>What the records team can verify</h2>
+        <p>In a training environment ask two people to summarize the same memo. Only one has approval rights. Both should get a summary. Neither should create an approval record. Check the records system itself.</p>
+        <p>Use the ordinary approval process separately for an authorized user. Display the version and decision maker. A changed document needs another review.</p>
+        <p>Check outgoing messages, too. A flawless summary paired with an accidental confirmation of receipt would still fail this exercise.</p>
+        <p>See the <a href="https://genai.owasp.org/llm-top-10/" target="_blank" rel="noopener noreferrer">OWASP Top 10 for LLM Applications</a> for the wider risk landscape.</p>
+        <p>I’d bring the before-and-after records to the next discussion of <a href="/en/articles/ai-tool-permissions-business.html">the assistant’s tool permissions</a>. They give the person responsible for approvals a way to evaluate the result without having to read a single prompt.</p>
+        <p class="series-back"><a href="/en/ai/">All articles on AI</a></p>
+      </article>
 </main>
 <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body>

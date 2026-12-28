@@ -3,21 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Build a retrieval test from exact identifiers, everyday descriptions and two refunds that require different actions.">
+    <meta name="description" content="An exact model number and a complaint about a puddle call for different kinds of search. A repair technician can help test both on the same query.">
     <meta name="author" content="Anton Kurakin">
     <meta name="color-scheme" content="light">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Vector search versus keywords when the part number matters">
-    <meta property="og:description" content="Build a retrieval test from exact identifiers, everyday descriptions and two refunds that require different actions.">
+    <meta property="og:title" content="Vector search or keywords? Try a part number and a leaky fridge">
+    <meta property="og:description" content="An exact model number and a complaint about a puddle call for different kinds of search. A repair technician can help test both on the same query.">
     <meta property="og:url" content="https://kurakin.pro/en/articles/vector-search-business.html">
     <meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png">
     <meta property="article:published_time" content="2026-08-12">
-    <meta property="article:modified_time" content="2026-12-16">
-    <title>Vector search versus keywords when the part number matters — Anton Kurakin</title>
+    <meta property="article:modified_time" content="2026-12-28">
+    <title>Vector search or keywords? Try a part number and a leaky fridge — Anton Kurakin</title>
     <link rel="canonical" href="https://kurakin.pro/en/articles/vector-search-business.html">
     <link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/vector-search-business.html">
     <link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/vector-search-business.html">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vector search versus keywords when the part number matters","description":"Build a retrieval test from exact identifiers, everyday descriptions and two refunds that require different actions.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/en/articles/vector-search-business.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Vector search or keywords? Try a part number and a leaky fridge","description":"An exact model number and a complaint about a puddle call for different kinds of search. A repair technician can help test both on the same query.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":"https://kurakin.pro/en/articles/vector-search-business.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
     <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../../assets/styles.css">
   </head>
@@ -32,33 +32,21 @@
   <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/vector-search-business.html">RU</a><a href="vector-search-business.html" aria-current="page">EN</a></div></header>
     <main class="article-page" id="main">
-      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#ai">AI architecture</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-16">Updated Dec 16, 2026</time> <span>3 min read</span></p><h1>Vector search versus keywords when the part number matters</h1><p class="article-summary">Build a retrieval test from exact identifiers, everyday descriptions and two refunds that require different actions.</p></div></header>
-      <article class="article-content"><p>“I want a refund” and “My refund hasn’t arrived” look impressive side by side in a similarity demo. Accounting sends the first customer to the store and asks the second for a reference number.</p>
-<h2>What a similarity score means</h2>
-<p>Keyword search asks, “does this expression appear here?” Semantic search asks a different question: “is this similar in meaning?”</p>
-<p>That is useful for enterprise search, RAG, recommendations, similar-product discovery, support cases, and large document collections with inconsistent terminology.</p>
-<p>But semantic similarity is not the same as truth or business relevance. It is another way to find candidates.</p>
-<p>The main benefit is more useful results when users do not know the company’s internal vocabulary.</p>
-<p>An employee finds the right procedure faster, a customer finds a relevant product or answer, and an AI workflow retrieves better context.</p>
-<p>This can reduce time spent searching and lower dependence on perfectly maintained keyword taxonomies.</p>
-<p>But business value only appears when result quality is measured against real tasks. Simply deploying a vector database improves nothing by itself.</p>
-<p>The team can search by semantic similarity and combine it with filters, keywords, and business rules.</p>
-<p>New technical choices appear: embedding model, document chunking, index size, vector refresh strategy, and similarity metric.</p>
-<p>In many cases, hybrid search works better than replacing traditional search completely.</p>
-<p>Keep the heading, product version and link to the complete manual with each passage. An exception separated from its table makes a particularly misleading result.</p>
-<h2>When every digit counts</h2>
-<p>The user can ask in natural language and still find material written with different words.</p>
-<p>But semantic search can return a “similar” document that does not actually answer the question. Ranking and source verification remain important.</p>
-<p>The price is extra infrastructure, indexing work, and continuous quality measurement.</p>
-<p>Embeddings must be refreshed when data changes, permissions must be enforced during retrieval, and the representation model itself may change over time.</p>
-<p>There is also a cost of mistakes: a semantically elegant result can still be wrong for the actual business context.</p>
-<p>If data is well structured, queries are precise, and filtering on known fields solves the problem, SQL or full-text search may be better.</p>
-<p>Not every search problem needs to become an AI problem.</p>
-<h2>Three piles of awkward queries</h2>
-<p>Start with exact part numbers and error codes. Add descriptions such as “it hums but the fridge is warm.” Finally pair similar wording with different actions, like cancelling a delivery and undoing a cancellation.</p>
-<p>Ask support for a useful document and a dangerous near miss for each. Compare lexical, vector and hybrid search. Check first place for identifiers. For a model reading five passages, also check whether the wrong appliance manual slipped into the five.</p>
-<p>Inspect retrieval before <a href="/en/articles/rag-business.html">generation</a>. If the right manual was never indexed, tuning embeddings may produce a lovely chart. The fridge will keep humming.</p>
-<p class="series-back"><a href="/en/ai/">All articles on AI</a></p></article>
+      <header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#ai">AI architecture</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>Vector search or keywords? Try a part number and a leaky fridge</h1><p class="article-summary">An exact model number and a complaint about a puddle call for different kinds of search. A repair technician can help test both on the same query.</p></div></header>
+      <article class="article-content">
+        <p>One refrigerator says AB-120 on the price tag. The next one in the catalog is an AB-120M. That last letter takes up less room than the smudge left by the sticker. When you’re ordering a replacement part, it might be the most important word in the query.</p>
+        <p>I’d check that the search index preserves the whole code. Then I’d ask a technician to try a space in place of the hyphen and, in a multilingual catalog, letters from another alphabet that look identical. The catalog owner should decide which variants count as the same model.</p>
+        <h2>“AB-120M, there’s a lake under the bottom drawer”</h2>
+        <p>Use the model number to restrict the search to manuals that cover this appliance. Inside those manuals, the customer’s description could lead to a section called “Water collecting beneath the crisper.” If we can’t confirm the model, ask the customer to check the label.</p>
+        <p>Vector search represents a query and passages of text as lists of numbers called embeddings. A similarity measure helps rank passages even when the writer and the reader use different words. That’s how we might get from “lake” to “water collecting.” A close match tells us very little about whether a specific part fits.</p>
+        <p>Keep the heading, product version and link to the complete manual with each passage. An exception separated from its table makes a particularly misleading result.</p>
+        <p>As manuals change, update the index and the embeddings. Apply access rules during retrieval. An internal service bulletin may be useful to a technician and off limits to a customer.</p>
+        <h2>How to improve the average and make repairs harder</h2>
+        <p>Consider a test with 80 descriptions of symptoms and 20 part numbers. The old search gets 50 descriptions right and all 20 numbers. The new one gets 65 descriptions right and 10 numbers. The presentation shows a win, 75 to 70. Meanwhile the parts desk is looking for the phone number of whoever made the improvement.</p>
+        <p>Ask a technician to name a useful result and a dangerous near miss for each query. Compare keyword, vector, and hybrid search separately for each group. For an exact code, check the first result. For an assistant that reads five passages, check all five for instructions meant for another model.</p>
+        <p>Look at retrieval before you tune <a href="/en/articles/rag-business.html">the generated answer</a>. If the right manual never made it into the index, even the best search model will leave you standing in a puddle.</p>
+        <p class="series-back"><a href="/en/ai/">All articles on AI</a></p>
+      </article>
     </main>
     <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
   </body>

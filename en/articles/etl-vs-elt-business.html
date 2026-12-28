@@ -4,21 +4,21 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Choose ETL or ELT through returns reporting: privacy boundaries, source history, incomplete loads, reproducible metrics and processing cost." name="description"/>
+<meta content="The customer received $300. The returns report shows $600. Where should the team transform the data to catch the error and make a rerun possible?" name="description"/>
 <meta content="Anton Kurakin" name="author"/>
 <meta content="light" name="color-scheme"/>
 <meta content="article" property="og:type"/>
-<meta content="ETL vs ELT: Should Data Be Transformed Before or After Loading?" property="og:title"/>
-<meta content="Choose ETL or ELT through returns reporting: privacy boundaries, source history, incomplete loads, reproducible metrics and processing cost." property="og:description"/>
+<meta content="ETL or ELT? Follow the jacket that got refunded twice on paper" property="og:title"/>
+<meta content="The customer received $300. The returns report shows $600. Where should the team transform the data to catch the error and make a rerun possible?" property="og:description"/>
 <meta content="https://kurakin.pro/en/articles/etl-vs-elt-business.html" property="og:url"/>
 <meta content="https://kurakin.pro/assets/img/article-notes.png" property="og:image"/>
 <meta content="2026-08-13" property="article:published_time"/>
-<meta content="2026-11-05" property="article:modified_time"/>
-<title>ETL vs ELT: Should Data Be Transformed Before or After Loading? - Anton Kurakin</title>
+<meta content="2026-12-28" property="article:modified_time"/>
+<title>ETL or ELT? Follow the jacket that got refunded twice on paper — Anton Kurakin</title>
 <link href="https://kurakin.pro/en/articles/etl-vs-elt-business.html" rel="canonical"/>
 <link href="https://kurakin.pro/ru/articles/etl-vs-elt-business.html" hreflang="ru" rel="alternate"/>
 <link href="https://kurakin.pro/en/articles/etl-vs-elt-business.html" hreflang="en" rel="alternate"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"ETL vs ELT: Should Data Be Transformed Before or After Loading?","description":"Choose ETL or ELT through returns reporting: privacy boundaries, source history, incomplete loads, reproducible metrics and processing cost.","inLanguage":"en","datePublished":"2026-08-13","dateModified":"2026-11-05","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/etl-vs-elt-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"ETL or ELT? Follow the jacket that got refunded twice on paper","description":"The customer received $300. The returns report shows $600. Where should the team transform the data to catch the error and make a rerun possible?","inLanguage":"en","datePublished":"2026-08-13","dateModified":"2026-12-28","mainEntityOfPage":{"@type":"WebPage","@id":"https://kurakin.pro/en/articles/etl-vs-elt-business.html"},"author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
 <link href="../../assets/img/logo-icon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/styles.css" rel="stylesheet"/>
 </head>
@@ -37,31 +37,24 @@
 <div aria-label="Language selection" class="lang-switcher"><a href="../../ru/articles/etl-vs-elt-business.html">RU</a><a aria-current="page" href="etl-vs-elt-business.html">EN</a></div>
 </header>
 <main class="article-page" id="main">
-<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#analytics">Data and analytics</a><p class="article-kicker"><span><time datetime="2026-08-13">13 August 2026</time></span><span>·</span><span>5 min read</span><span>·</span><span>Updated <time datetime="2026-11-05">5 November 2026</time></span></p><h1>ETL vs ELT: Should Data Be Transformed Before or After Loading?</h1><p class="article-summary">Refunds reconcile in the payment system but not in the retailer’s report. What should happen before loading, and what evidence must remain available for a recalculation?</p></div></header>
-<article class="article-content"><p>An online retailer asks for the true cost of returns. Sales records the order amount, the payment provider records the refund, and the warehouse records when the goods come back. Combining those tables without agreeing on what each row means produces a polished report and a potentially wrong answer.</p>
-<p>The data team must decide where to clean and combine the information: before loading it into the analytics environment, or after. That is the practical difference between ETL and ELT. It changes the cost of reprocessing, the treatment of sensitive data and whether the original evidence is still available when someone challenges a number.</p>
-<h2>Start with the business question, not the pipeline</h2>
-<p>ETL stands for Extract, Transform, Load. Data is transformed before being loaded into its target analytical environment. ELT stands for Extract, Load, Transform: source information is loaded first and models are built inside the target platform. These are processing sequences, not mutually exclusive product categories. A real architecture can use both.</p>
-<p>Consider a partial return from an order containing several items. The customer requests the refund on Monday, the warehouse receives the item on Thursday, and the payment provider transfers the money on Friday. Which date belongs in the monthly report? The answer depends on what the metric is supposed to represent. Neither ETL nor ELT makes that decision.</p>
-<p>Define the unit of measurement and the identifiers used to join records before designing the process. A returned item, a refund transaction and an order are not the same thing. Joining at the wrong level can multiply the same refund. A row-count check may still pass, so reconciliation needs concrete transactions and amounts.</p>
-<h2>Some transformations should happen before loading</h2>
-<p>Not everything is appropriate for a raw analytics zone. If an original field contains personal information that the analytical workload has no reason to retain, remove or protect it before transferring the data to another environment. Access restrictions and retention requirements apply before a technically convenient copy gets created.</p>
-<p>ETL can standardize currencies, verify mandatory identifiers and reject records that cannot be interpreted safely. That helps when the target must never receive certain unprocessed fields. The trade-off is information loss: a faulty transformation may discard a transaction that later turns out to matter. Recovery then depends on whether an authorized source copy exists elsewhere.</p>
-<p>A company can keep original records in a restricted source environment while sending approved, transformed facts to a reporting system. That is a legitimate design even if it does not fit neatly into a vendor's preferred ETL-versus-ELT diagram. What matters is knowing who owns each copy and why it exists.</p>
-<h2>Loading before transforming can preserve options</h2>
-<p>ELT becomes useful when questions change more quickly than source systems. Today the retailer needs return cost by product category; next month it may investigate delays between warehouse receipt and refund. Keeping appropriate source facts in a governed landing area can avoid requesting another historical extraction from each operational team.</p>
-<p>But “load first” does not mean “make everything available to everyone.” The landing zone still needs source identification, extraction times, completeness checks, permissions and a retention policy. Curated models need definitions and tests of their own. The <a href="https://docs.getdbt.com/docs/build/data-tests" rel="noopener noreferrer" target="_blank">dbt documentation on data tests</a> describes checks such as uniqueness and relationships that can be maintained alongside transformations.</p>
-<p>The tests must reflect the meaning of the model. A unique return identifier may prevent a duplicate, but it does not prove that the refund amount is correct. The team still needs reconciliation with the payment source and a policy for manual adjustments. Versioning the transformation matters too: if last month's report changes after a model update, somebody needs to explain why.</p>
-<h2>A half-loaded period should never look final</h2>
-<p>Suppose payment data arrives, but the warehouse feed is late. The result can suggest an unexpected surge in losses or a shortage of confirmed returns. Consumers must know when a reporting period is complete. A table that exists is not necessarily a report that is ready.</p>
-<p>Reliable reruns need stable identifiers, duplicate handling and explicit rules for corrections. A canceled return should change the prepared result appropriately rather than merely adding another unexplained row. Data freshness also deserves its own check. <a href="https://docs.getdbt.com/docs/deploy/source-freshness" rel="noopener noreferrer" target="_blank">dbt's source freshness guidance</a> distinguishes freshness monitoring from whether every downstream calculation succeeded.</p>
-<p>If source data is unreliable, moving transformations into a more powerful warehouse only produces unreliable numbers faster. Before adding capacity, identify recurring causes: incompatible identifiers, unapproved corrections or ambiguous event dates.</p>
-<h2>Compare the complete operating cost</h2>
-<p>ETL uses resources before loading and can reduce the volume of target data. ELT uses the analytical platform's compute and often keeps more history available for new models. Costs include repeated processing, data transfer, query execution, storage and the engineering work needed to maintain these processes. A low price per gigabyte is not a complete comparison.</p>
-<p>There is also portability. A complex transformation implemented entirely in one analytical engine can be expensive to move elsewhere. That dependency may be perfectly reasonable when the benefits are clear; it should simply be part of the decision rather than dismissed as irrelevant because ELT is fashionable.</p>
-<p>For this retailer, run both plausible designs against the same return history. Compare final amounts, time to a trustworthy report, recovery after a failed job, access boundaries and the cost of recalculation. A governed landing zone with ELT may be valuable when many questions are still evolving. A stable, narrowly defined report may be better served by earlier transformation. The winner is the process that produces an explainable number on demand, not the one with the more modern acronym.</p>
-<p class="series-back">Related reading · <a href="/en/articles/data-quality-business.html">Data Quality: Why Bad Data Is an Architecture Problem, Not Only an Analyst Problem</a></p>
-</article>
+<header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#analytics">Data and analytics</a><p class="article-kicker"><time datetime="2026-08-13">Published Aug 13, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>ETL or ELT? Follow the jacket that got refunded twice on paper</h1><p class="article-summary">The customer received $300. The returns report shows $600. Where should the team transform the data to catch the error and make a rerun possible?</p></div></header>
+<article class="article-content">
+        <p>A customer returns a $300 jacket and gets exactly $300 back. The returns report says the store lost $600. The most comforting explanation for the reporting team would be that Accounting paid twice.</p>
+        <p>Unfortunately for that theory, there’s one payment.</p>
+        <h2>One jacket, two warehouse rows</h2>
+        <p>The warehouse records receipt on Monday and inspection on Tuesday. Both rows carry the same return ID. Join them to the payment on that ID and the $300 appears twice.</p>
+        <p>Decide what one row of the report represents. For a total by return, sum distinct payment transactions for each return, then join the result to one row of warehouse information per return. Keep the detailed inspection history available separately.</p>
+        <p>Now refund two items in separate $150 payments. Removing duplicates by amount would lose half the money. The payment ID does the work here.</p>
+        <h2>Which side of the load should do the work?</h2>
+        <p>With ETL, extract, transform and load, the team can validate records, strip unnecessary personal details and prepare one row per return before loading the reporting store. If Tuesday’s inspection disappears from the only retained data, investigating next quarter’s question will require another trip to the warehouse system.</p>
+        <p>With ELT, extract, load and transform, load the permitted source records first and build the report inside the analytical system. The team can revisit the join without collecting the history again. Limit access to the original rows, identify each source and extraction time and set a retention period.</p>
+        <p>The <a href="https://docs.getdbt.com/docs/build/data-tests" rel="noopener noreferrer" target="_blank">dbt documentation on data tests</a> cover checks such as uniqueness and relationships. Test both the payment IDs and the promised one-row-per-return result.</p>
+        <h2>Half a load is a dangerous report</h2>
+        <p>If the warehouse file arrives and the payment batch fails midway, leave the last complete report available with its timestamp. Restart the batch without doubling payments already loaded. <a href="https://docs.getdbt.com/docs/deploy/source-freshness" rel="noopener noreferrer" target="_blank">dbt's source freshness guidance</a> explains how to check whether sources are current. Compare the finished totals with the payment records separately.</p>
+        <h2>Give both teams the same request</h2>
+        <p>Recalculate last quarter using the day the store received each item instead of the day it refunded the customer. Show the reconciliation, cost of rerunning the work and which source systems had to be called again. Now there’s something useful to put in the budget meeting.</p>
+        <p class="series-back">Related reading · <a href="/en/articles/data-quality-business.html">How to catch bad shipping data before customers get the bill</a></p>
+      </article>
 </main>
 <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer>
 </body>

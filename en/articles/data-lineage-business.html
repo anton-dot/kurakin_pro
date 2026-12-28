@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="When one metric passes through five systems, three transformations, and several teams, debating whether it is correct becomes expensive. Data Lineage shows the path of data from source to the business decision built on top of it.">
+<meta name="description" content="Operations counted 1,240 deliveries in May. The director’s presentation says 1,216. Following the figure back to the orders reveals a third answer.">
 <meta name="author" content="Anton Kurakin"><meta name="color-scheme" content="light">
-<meta property="og:type" content="article"><meta property="og:title" content="Data Lineage: Why It Matters to Know Where a Number Came From"><meta property="og:description" content="When one metric passes through five systems, three transformations, and several teams, debating whether it is correct becomes expensive. Data Lineage shows the path of data from source to the business decision built on top of it."><meta property="og:url" content="https://kurakin.pro/en/articles/data-lineage-business.html"><meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png"><meta property="article:published_time" content="2026-08-12"><meta property="article:modified_time" content="2026-12-16">
-<title>Data Lineage: Why It Matters to Know Where a Number Came From — Anton Kurakin</title>
+<meta property="og:type" content="article"><meta property="og:title" content="Data lineage and the 24 deliveries missing from slide eight"><meta property="og:description" content="Operations counted 1,240 deliveries in May. The director’s presentation says 1,216. Following the figure back to the orders reveals a third answer."><meta property="og:url" content="https://kurakin.pro/en/articles/data-lineage-business.html"><meta property="og:image" content="https://kurakin.pro/assets/img/article-notes.png"><meta property="article:published_time" content="2026-08-12"><meta property="article:modified_time" content="2026-12-28">
+<title>Data lineage and the 24 deliveries missing from slide eight — Anton Kurakin</title>
 <link rel="canonical" href="https://kurakin.pro/en/articles/data-lineage-business.html"><link rel="alternate" hreflang="ru" href="https://kurakin.pro/ru/articles/data-lineage-business.html"><link rel="alternate" hreflang="en" href="https://kurakin.pro/en/articles/data-lineage-business.html">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Data Lineage: Why It Matters to Know Where a Number Came From","description":"When one metric passes through five systems, three transformations, and several teams, debating whether it is correct becomes expensive. Data Lineage shows the path of data from source to the business decision built on top of it.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-16","mainEntityOfPage":"https://kurakin.pro/en/articles/data-lineage-business.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Data lineage and the 24 deliveries missing from slide eight","description":"Operations counted 1,240 deliveries in May. The director’s presentation says 1,216. Following the figure back to the orders reveals a third answer.","inLanguage":"en","datePublished":"2026-08-12","dateModified":"2026-12-28","mainEntityOfPage":"https://kurakin.pro/en/articles/data-lineage-business.html","author":{"@type":"Person","name":"Anton Kurakin","url":"https://kurakin.pro/"},"image":"https://kurakin.pro/assets/img/article-notes.png"}</script>
 <link rel="icon" href="../../assets/img/logo-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/styles.css">
 </head>
 <body data-page="article" data-lang="en"><a class="skip-link" href="#main">Skip to content</a>
@@ -19,31 +19,22 @@
   <a href="/en/architecture/" aria-current="page">Architecture</a>
   <a href="/en/#contact">Contact</a>
 </nav><div class="lang-switcher" aria-label="Language selection"><a href="../../ru/articles/data-lineage-business.html">RU</a><a href="data-lineage-business.html" aria-current="page">EN</a></div></header>
-<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#analytics">Data and analytics</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-16">Updated Dec 16, 2026</time> <span>3 min read</span></p><h1>Data Lineage: Why It Matters to Know Where a Number Came From</h1><p class="article-summary">When one metric passes through five systems, three transformations, and several teams, debating whether it is correct becomes expensive. Data Lineage shows the path of data from source to the business decision built on top of it.</p></div></header>
+<main class="article-page" id="main"><header class="article-hero"><div class="article-hero-copy"><a class="article-back-link" href="/en/architecture/#analytics">Data and analytics</a><p class="article-kicker"><time datetime="2026-08-12">Published Aug 12, 2026</time> <time class="updated" datetime="2026-12-28">Updated Dec 28, 2026</time> <span>2 min read</span></p><h1>Data lineage and the 24 deliveries missing from slide eight</h1><p class="article-summary">Operations counted 1,240 deliveries in May. The director’s presentation says 1,216. Following the figure back to the orders reveals a third answer.</p></div></header>
 <article class="article-content">
-<p>One number in a board deck needs fixing. The colleague who copied it from Excel in March is on holiday. The deck is due in ninety minutes.</p><p>In a simple system, data origin is obvious: one database, one report. In a larger company, one number can come from several sources, be cleaned, joined, recalculated, and then appear in dozens of marts, dashboards, and models.</p>
-<p>While everything works, that chain attracts little attention. The problem begins when a metric suddenly changes, a source stops updating, or a team wants to rename a field that half the analytics platform quietly depends on.</p>
-<h2>Where did this total come from?</h2>
-<p>Data Lineage describes where data came from, which transformations it passed through, and which reports, models, or processes depend on it.</p>
-<p>It is more than a table catalog. The value appears when the company can answer two questions: “Why does this number look like this?” and “What will break if we change the source?”</p>
-<h2>Finding the owner of a transformation</h2>
-<p>The business gets greater trust in data and a lower cost of mistakes. When a metric looks suspicious, investigation no longer starts with ten messages asking who knows how it is calculated.</p>
-<p>Lineage also makes change impact visible before the change happens. If a source is retired, changes format, or changes a business rule, dependent reports and processes can be identified before they begin producing wrong results.</p>
-<p>This reduces the risk of decisions built on corrupted data. The more a company drives pricing, inventory, marketing, or risk through analytics, the more expensive unknown metric origins become.</p>
-<p>Data engineers and analysts can localize problems faster. Instead of manually walking through SQL, pipelines, and BI dashboards, they have a dependency map.</p>
-<p>Teams can change schemas and transformations more safely because downstream consumers are visible before deployment.</p>
-<p>Lineage also helps expose duplicated logic. If several marts calculate the same metric differently, the point where their logic diverges becomes easier to find.</p>
-<p>Customers may never see Data Lineage directly, but they feel the effects of data quality. A wrong price, limit, recommendation, or update delay often begins far away from the customer interface.</p>
-<p>The faster the company can understand where data went wrong, the less time that error survives in the product.</p>
-<h2>Where the trail goes cold</h2>
-<p>Lineage has to be collected and maintained. Automation helps, but it does not explain the business meaning of every transformation. Useful lineage still requires metadata, ownership, and discipline.</p>
-<p>Too much detail can also become expensive noise. A temporary staging table and a metric used in a financial decision do not need the same level of tracking.</p>
-<p>There is also a risk of false confidence. A dependency graph shows the path of data; it does not prove that the business logic along that path is correct.</p>
-<h2>When is Data Lineage unnecessary?</h2>
-<p>If the analytics environment is small, sources are few, and one team understands all dependencies, a full lineage platform may be excessive.</p>
-<p>The need grows with the number of sources, teams, reports, compliance requirements, and the business cost of incorrect data.</p>
-<h2>What should we ask before investing in it?</h2>
-<ul><li>Which metrics are truly critical to business decisions?</li><li>How long does it take today to find the cause of a wrong number?</li><li>Can we see downstream impact before changing a source?</li><li>Who owns the data and can explain its business meaning?</li><li>What level of lineage detail is actually worth the cost?</li></ul>
-<p>Ask someone outside the reporting team to reproduce a number. Start documenting at the first step that requires a phone call.</p><p class="series-back">Related reading · <a href="/en/articles/semantic-layer-business.html">Semantic Layer: Why One Business Metric Should Not Be Calculated Ten Different Ways</a></p>
-</article></main>
+        <p>There’s one number left to fix on slide eight. Optimistic estimate, two minutes. Realistic estimate, whenever the person who knows the spreadsheet gets back from vacation.</p>
+        <p>Data lineage gives the rest of us a way to trace a figure through the steps that produced it. Let’s start at the end.</p>
+        <h2>Walk backward from the slide</h2>
+        <p>The slide says 1,216 deliveries in May. The delivery team’s report says 1,240. The discrepancy is exactly 24, the number of returns processed in May.</p>
+        <p>Open the workbook. Someone copied the slide figure from a tab called “For the director.” The formula subtracts May returns from May deliveries. Expand the returns in the pivot table until you can see the order numbers.</p>
+        <p>Nine of those orders arrived in April. Fifteen arrived in May.</p>
+        <h2>There’s a third number</h2>
+        <p>If the director wants May deliveries minus returns processed that month, 1,216 is right. The label needs work.</p>
+        <p>If the question is how many May deliveries had stayed with customers through May 31, subtract just the fifteen. Assuming one return per order and no other adjustments, the answer is <strong>1,225</strong>. And for a discussion of how many deliveries the drivers completed, the original 1,240 still has a good case.</p>
+        <p>Keep the question with the calculation. A diagram showing which spreadsheet feeds which slide won’t explain why somebody subtracted April’s orders.</p>
+        <h2>Follow those nine orders forward</h2>
+        <p>Record the source, reporting period, filters, formula version and refresh time at each step. Include the manual copy into the presentation. A system that automatically tracks database queries may lose the trail the moment somebody opens a spreadsheet.</p>
+        <p>Now find the other readers of the “For the director” tab. The figure may already be in the calculation for the May shift bonus. Check what that calculation is supposed to measure before replacing it anywhere.</p>
+        <p>Pick a number from your last report and ask someone who didn’t prepare it to reproduce it. When they say “For this part we’ll have to ask…,” you’ve found a good place to start documenting.</p>
+        <p class="series-back">Related reading · <a href="/en/articles/semantic-layer-business.html">How many active customers do we have? A semantic layer in five orders</a></p>
+      </article></main>
 <footer class="site-footer"><p>© 2026 Anton Kurakin.</p><a href="/en/architecture/">IT Architecture for Everyone</a></footer></body></html>
